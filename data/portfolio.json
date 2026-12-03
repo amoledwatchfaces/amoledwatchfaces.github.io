@@ -4186,7 +4186,7 @@
     },
     {
         "id": "awfpixelface",
-        "appName": "Pixel",
+        "appName": "Lumen",
         "packageName": "com.watchfacestudio.awfpixelface",
         "isWatchFace": true,
         "isAvailable": true,
@@ -4198,7 +4198,7 @@
         "pushToken": "SIQyrA3+MlxkoqvSPVySqj0S1pUG78wcYaSVKk119RY=:MS4wLjA=",
         "releaseDate": "Sep 7, 2021",
         "lastUpdated": "Dec 3, 2026",
-        "shortDescription": "Minimal, customizable & battery friendly pixel style watch face for Wear OS.",
+        "shortDescription": "Clean minimal digital watch face with gyro aurora glow & 6 complications.",
         "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1792713599
