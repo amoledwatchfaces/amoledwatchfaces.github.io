@@ -4195,9 +4195,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": false,
-        "pushToken": "vLFdz6wYu8HKRxf3CvarU62V5F7L/mjz1VgPyTQTLww=:MS4wLjA=",
+        "pushToken": "SIQyrA3+MlxkoqvSPVySqj0S1pUG78wcYaSVKk119RY=:MS4wLjA=",
         "releaseDate": "Sep 7, 2021",
-        "lastUpdated": "Aug 4, 2026",
+        "lastUpdated": "Dec 3, 2026",
         "shortDescription": "Minimal, customizable & battery friendly pixel style watch face for Wear OS.",
         "onSale": false,
         "discount": 0.7,
@@ -4238,7 +4238,7 @@
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "True black background and battery friendly watch face for Wear OS",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1796774399
     },
     {
