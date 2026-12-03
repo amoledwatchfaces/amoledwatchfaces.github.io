@@ -409,7 +409,7 @@
     },
     {
         "id": "pixelAnalog2",
-        "appName": "Pixel Analog 2",
+        "appName": "Lumen Analog 2",
         "packageName": "com.amoledwatchfaces.pixelAnalog2",
         "isWatchFace": true,
         "isAvailable": true,
@@ -2454,7 +2454,7 @@
     },
     {
         "id": "pixeloled",
-        "appName": "Pixel OLED",
+        "appName": "Lumen OLED",
         "packageName": "com.amoledwatchfaces.pixeloled",
         "isWatchFace": true,
         "isAvailable": true,
@@ -2466,7 +2466,7 @@
         "pushToken": "iRSHFJYOqPnvcPRW74dLPUJchuguj0cKmv92NNJRBPM=:MS4wLjA=",
         "releaseDate": "Nov 25, 2022",
         "lastUpdated": "Aug 4, 2026",
-        "shortDescription": "Material You (Pixel style) Watch face for Wear OS with custom complications",
+        "shortDescription": "Material You (Pixel style) Watch face for Wear OS",
         "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1792367999
@@ -3263,7 +3263,7 @@
     },
     {
         "id": "awfpixelanalog",
-        "appName": "Pixel Analog",
+        "appName": "Lumen Analog",
         "packageName": "com.watchfacestudio.awfpixelanalog",
         "isWatchFace": true,
         "isAvailable": true,
@@ -3275,7 +3275,7 @@
         "pushToken": "x5GgXTt/dtoVFy8cp6TzvylIoFvEYvXSWniDSc+AxpA=:MS4wLjA=",
         "releaseDate": "Feb 16, 2022",
         "lastUpdated": "Aug 4, 2026",
-        "shortDescription": "True black analog watch face with pixel perfect design for Wear OS",
+        "shortDescription": "True black analog watch face with pure black background for Wear OS",
         "onSale": true,
         "discount": 0.4,
         "saleEndTime": 1796255999
