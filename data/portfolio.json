@@ -268,7 +268,7 @@
         "hasAltImages": true,
         "pushToken": "bG341G7NiKvjfE87uwuV0VaXFBenyP43GFuoAmFJrPs=:MS4wLjA=",
         "releaseDate": "May 25, 2026",
-        "lastUpdated": "Aug 8, 2026",
+        "lastUpdated": "Aug 9, 2026",
         "shortDescription": "Designed with a native Wear OS aesthetic. Customizable & battery friendly.",
         "onSale": false,
         "discount": 0.4,
@@ -762,9 +762,9 @@
         "releaseDate": "Apr 22, 2025",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Highly customizable watch face. Themes, complications, clock fonts and more.",
-        "onSale": false,
-        "discount": 0.3,
-        "saleEndTime": 1791331199
+        "onSale": true,
+        "discount": 0.5,
+        "saleEndTime": 1797033599
     },
     {
         "id": "military",
@@ -2156,7 +2156,7 @@
         "shortDescription": "Hybrid watch face with large digital clock and 8 custom complication slots.",
         "onSale": true,
         "discount": 0.7,
-        "saleEndTime": 1796601599
+        "saleEndTime": 1796515199
     },
     {
         "id": "photowatchface",
@@ -2340,9 +2340,9 @@
         "releaseDate": "Feb 1, 2023",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Info Brick inspired watch face. Battery friendly & Customizable.",
-        "onSale": false,
-        "discount": 1,
-        "saleEndTime": 1791331199
+        "onSale": true,
+        "discount": 0.5,
+        "saleEndTime": 1796947199
     },
     {
         "id": "circuit",
@@ -2957,7 +2957,7 @@
         "releaseDate": "May 17, 2022",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Fitness digital watch face for Wear OS. Gradient colors. Battery friendly.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1796342399
     },
@@ -3090,7 +3090,7 @@
         "releaseDate": "Apr 8, 2022",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Classic Watch face with 4 custom complications. Customizable. Battery friendly.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1796342399
     },
@@ -3278,7 +3278,7 @@
         "hasAltImages": false,
         "pushToken": "iFmY3tLHTcRzAGQLH5I5un7U0xbVnki4RJlmigthGXk=:MS4wLjA=",
         "releaseDate": "Feb 16, 2022",
-        "lastUpdated": "Dec 4, 2026",
+        "lastUpdated": "Aug 4, 2026",
         "shortDescription": "True black analog watch face with pure black background for Wear OS",
         "onSale": false,
         "discount": 0.4,
