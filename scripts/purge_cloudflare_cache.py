@@ -8,8 +8,10 @@ import os
 import sys
 import re
 import json
+import time
 import subprocess
 import urllib.request
+import urllib.error
 
 
 def main():
@@ -164,6 +166,7 @@ def main():
         return
 
     chunk_size = 30
+    max_retries = 3
     for i in range(0, len(url_list), chunk_size):
         chunk = url_list[i:i + chunk_size]
         payload = json.dumps({'files': chunk}).encode('utf-8')
@@ -176,16 +179,29 @@ def main():
             },
             method='POST'
         )
-        try:
-            with urllib.request.urlopen(req) as resp:
-                res = json.loads(resp.read().decode('utf-8'))
-                print(f"Batch purge result: {res.get('success')}")
-                if not res.get('success'):
-                    print("Purge errors:", res.get('errors'))
+        for attempt in range(1, max_retries + 1):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    res = json.loads(resp.read().decode('utf-8'))
+                    print(f"Batch purge result: {res.get('success')}")
+                    if not res.get('success'):
+                        print("Purge errors:", res.get('errors'))
+                        sys.exit(1)
+                    break
+            except (urllib.error.URLError, TimeoutError, OSError) as err:
+                is_retryable = True
+                if isinstance(err, urllib.error.HTTPError) and 400 <= err.code < 500 and err.code != 429:
+                    is_retryable = False
+                if is_retryable and attempt < max_retries:
+                    delay = 2 ** attempt
+                    print(f"Purge request failed (attempt {attempt}/{max_retries}): {err}. Retrying in {delay}s...")
+                    time.sleep(delay)
+                else:
+                    print(f"Purge request failed: {err}")
                     sys.exit(1)
-        except Exception as err:
-            print(f"Purge request failed: {err}")
-            sys.exit(1)
+            except Exception as err:
+                print(f"Purge request failed: {err}")
+                sys.exit(1)
 
     print("Selective Cloudflare cache purge completed successfully!")
 
