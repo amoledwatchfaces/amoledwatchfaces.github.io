@@ -1726,7 +1726,7 @@
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "See everything at a GLANCE. Perfect look on Pixel Watch & lot of information.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1796947199
     },
     {
@@ -3276,9 +3276,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": false,
-        "pushToken": "x5GgXTt/dtoVFy8cp6TzvylIoFvEYvXSWniDSc+AxpA=:MS4wLjA=",
+        "pushToken": "iFmY3tLHTcRzAGQLH5I5un7U0xbVnki4RJlmigthGXk=:MS4wLjA=",
         "releaseDate": "Feb 16, 2022",
-        "lastUpdated": "Aug 4, 2026",
+        "lastUpdated": "Dec 4, 2026",
         "shortDescription": "True black analog watch face with pure black background for Wear OS",
         "onSale": false,
         "discount": 0.4,
@@ -3676,7 +3676,7 @@
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "True black background, health oriented digital watch face for Wear OS.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1796947199
     },
     {
@@ -4261,7 +4261,7 @@
         "lastUpdated": "Oct 27, 2026",
         "shortDescription": "True black background, battery friendly digital watch face with gradient colors.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1796947199
     },
     {
@@ -4337,7 +4337,7 @@
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "True black background & battery friendly Watch face for Wear OS",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1796947199
     },
     {
