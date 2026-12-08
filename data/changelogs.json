@@ -1,0 +1,14 @@
+{
+    "updates": [
+        {
+            "id": "verge",
+            "version": "1.0.6",
+            "date": "Dec 8, 2026",
+            "timestamp": 1796732566,
+            "changes": [
+                "Added Wear OS 7 (WFF 5) support",
+                "Watch Face Catalog All-Access Pass compatibility"
+            ]
+        }
+    ]
+}
