@@ -39,7 +39,8 @@
         "onSale": false,
         "discount": 0.2,
         "saleEndTime": 1796428799,
-        "version": "1.0.7"
+        "version": "1.0.7",
+        "pushTokenWff5": "cIX75AaNdNUol5BHvUmJGy3C6r4TCfqWBTrgrwkhMBI=:MS4wLjA="
     },
     {
         "id": "zodiac",
