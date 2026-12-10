@@ -798,14 +798,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": false,
-        "pushToken": "xIvZS5Hw0CfXYLBvKTF16CB5dWkCJTPSoq51VCFKHZ0=:MS4wLjA=",
+        "pushToken": "GXO7il91viDxB2q2TJtMYA7aNp+2N6N85I2WCGZ3318=:MS4wLjA=",
         "releaseDate": "Apr 22, 2025",
-        "lastUpdated": "Aug 4, 2026",
+        "lastUpdated": "Dec 10, 2026",
         "shortDescription": "Highly customizable watch face. Themes, complications, clock fonts and more.",
         "onSale": true,
         "discount": 0.5,
         "saleEndTime": 1797033599,
-        "version": "1.0.5"
+        "version": "1.0.6"
     },
     {
         "id": "military",
