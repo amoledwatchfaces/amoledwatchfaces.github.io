@@ -139,14 +139,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "wwLpeQXD9GJJ4XBFsGyKXr06ATFmLFDbj4LQINRyrAM=:MS4wLjA=",
+        "pushToken": "Czc/m7XvpKpsEb75s1e2VefZhdGZXd3YlrXUs/ch08A=:MS4wLjA=",
         "releaseDate": "Oct 2, 2026",
-        "lastUpdated": "Oct 5, 2026",
+        "lastUpdated": "Dec 10, 2026",
         "shortDescription": "Simple, modern, material 3 analog watch face with animated ambient mode.",
         "onSale": true,
         "discount": 0.5,
         "saleEndTime": 1797551999,
-        "version": "1.0.4"
+        "version": "1.0.5"
     },
     {
         "id": "adventurer2",
