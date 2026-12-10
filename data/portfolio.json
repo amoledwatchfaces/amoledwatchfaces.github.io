@@ -32,14 +32,14 @@
         "hasWeather": true,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "xdOJSYmjIiqKlezaY8IpM/QpjzKTisp4kfXn9T2Ti1E=:MS4wLjA=",
+        "pushToken": "9UteulCKtsTCPwDNoiEY2Q0ic3gwzTyvf3MhAf8ebOk=:MS4wLjA=",
         "releaseDate": "Nov 27, 2026",
-        "lastUpdated": "Nov 28, 2026",
+        "lastUpdated": "Dec 10, 2026",
         "shortDescription": "Sleek dot-matrix digital dial for Wear OS. Pure black, crisp & data-driven.",
         "onSale": false,
         "discount": 0.2,
         "saleEndTime": 1796428799,
-        "version": "1.0.6"
+        "version": "1.0.7"
     },
     {
         "id": "zodiac",
