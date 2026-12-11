@@ -1,6 +1,15 @@
 {
     "updates": [
         {
+            "id": "scout",
+            "version": "1.0.1",
+            "date": "Dec 11, 2026",
+            "timestamp": 1796974580,
+            "changes": [
+                "Initial Release"
+            ]
+        },
+        {
             "id": "nothing",
             "version": "1.0.7",
             "date": "Dec 10, 2026",
