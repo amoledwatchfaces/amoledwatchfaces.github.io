@@ -12,12 +12,12 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "8SQGhOH9eKrM8sP0XEz9sEwlTpFj6ar+P2yQGsK1avc=:MS4wLjA=",
+        "pushToken": "gUKBKdWsrhW6oX1BLk05GHLp1UuHPamcv1oaFOIO3zM=:MS4wLjA=",
         "releaseDate": "Dec 11, 2026",
         "lastUpdated": "Dec 11, 2026",
         "shortDescription": "Modern analog field watch face with 60 multi-tone themes, 9 hands & 10 presets.",
         "onSale": true,
-        "version": "1.0.1",
+        "version": "1.0.2",
         "discount": 0.2,
         "saleEndTime": 1797638399,
         "pushTokenWff5": "UPQ/bmTQRtsbFMXRajx4x1VIKzeoBjqLklNSJ8UFKCw=:MS4wLjA="
@@ -1642,7 +1642,7 @@
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Digital OLED watch face. 7 segment font. 6 custom complications. Optimized.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.1.1"
     },
@@ -1702,7 +1702,7 @@
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Boost productivity with this sleek, battery-friendly & customizable watch face.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.1.6"
     },
@@ -2608,7 +2608,7 @@
         "lastUpdated": "Dec 4, 2026",
         "shortDescription": "Material You (Pixel style) Watch face for Wear OS",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.1.7"
     },
@@ -3756,7 +3756,7 @@
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "True black background TRON inspired digital watch face for Wear OS",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.4.3"
     },
