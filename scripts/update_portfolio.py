@@ -107,6 +107,23 @@ def fetch_play_store_data(package_name):
     }
 
 
+def _is_newer_date(new_str, old_str):
+    """Return True if new_str is a later date than old_str (format 'Mon D, YYYY').
+    Only lets 'lastUpdated' move forward, so a lagging Play Store listing never
+    overwrites a newer date set by a manual APK/pushToken update."""
+    from datetime import datetime
+    fmt = '%b %d, %Y'
+    try:
+        new_dt = datetime.strptime(new_str.strip(), fmt)
+    except (ValueError, AttributeError):
+        return False
+    try:
+        old_dt = datetime.strptime((old_str or '').strip(), fmt)
+    except ValueError:
+        return True  # missing/invalid existing date: accept Play Store value
+    return new_dt > old_dt
+
+
 def update_portfolio(dry_run=False):
     normalized_path = os.path.abspath(PORTFOLIO_PATH)
     if not os.path.exists(normalized_path):
@@ -175,7 +192,7 @@ def update_portfolio(dry_run=False):
 
         # 1. Check lastUpdated
         new_updated = res.get('last_updated')
-        if new_updated and new_updated != item.get('lastUpdated'):
+        if new_updated and new_updated != item.get('lastUpdated') and _is_newer_date(new_updated, item.get('lastUpdated')):
             print(f"[{app_name}] Updated date changed: '{item.get('lastUpdated')}' -> '{new_updated}'")
             item['lastUpdated'] = new_updated
             changes_detected = True
