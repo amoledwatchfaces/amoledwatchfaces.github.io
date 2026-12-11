@@ -19,7 +19,8 @@
         "onSale": true,
         "version": "1.0.1",
         "discount": 0.2,
-        "saleEndTime": 1797638399
+        "saleEndTime": 1797638399,
+        "pushTokenWff5": "UPQ/bmTQRtsbFMXRajx4x1VIKzeoBjqLklNSJ8UFKCw=:MS4wLjA="
     },
     {
         "id": "nothing",
