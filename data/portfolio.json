@@ -4,7 +4,7 @@
         "appName": "Scout",
         "packageName": "com.amoledwatchfaces.scout",
         "isWatchFace": true,
-        "isAvailable": false,
+        "isAvailable": true,
         "isAvailableOnGithub": false,
         "isOpenSource": false,
         "isFree": false,
@@ -13,11 +13,13 @@
         "isTrialEnabled": false,
         "hasAltImages": true,
         "pushToken": "",
-        "releaseDate": "Dec 3, 2026",
+        "releaseDate": "Dec 11, 2026",
         "lastUpdated": "Dec 3, 2026",
         "shortDescription": "Modern analog field watch face with 60 multi-tone themes, 9 hands & 10 presets.",
-        "onSale": false,
-        "version": "1.0.1"
+        "onSale": true,
+        "version": "1.0.1",
+        "discount": 0.2,
+        "saleEndTime": 1797638399
     },
     {
         "id": "nothing",
