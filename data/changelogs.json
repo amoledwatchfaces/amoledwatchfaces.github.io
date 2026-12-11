@@ -4,7 +4,7 @@
             "id": "scout",
             "version": "1.0.2",
             "date": "Dec 11, 2026",
-            "timestamp": 1797019751,
+            "timestamp": 1797019768,
             "changes": [
                 "added Hourly Index Boolean Configuration"
             ]
