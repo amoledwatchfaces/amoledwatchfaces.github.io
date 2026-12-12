@@ -807,7 +807,7 @@
         "releaseDate": "Apr 22, 2025",
         "lastUpdated": "Dec 10, 2026",
         "shortDescription": "Highly customizable watch face. Themes, complications, clock fonts and more.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797033599,
         "version": "1.0.6"
@@ -2389,9 +2389,9 @@
         "releaseDate": "Feb 28, 2023",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "High quality Wear OS Watch face. Pixel perfect design & battery friendly.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.5,
-        "saleEndTime": 1793404799,
+        "saleEndTime": 1797724799,
         "version": "1.1.8"
     },
     {
@@ -2469,7 +2469,7 @@
         "releaseDate": "Feb 1, 2023",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Info Brick inspired watch face. Battery friendly & Customizable.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797033599,
         "version": "1.1.6"
@@ -2529,9 +2529,9 @@
         "releaseDate": "Jan 3, 2023",
         "lastUpdated": "Nov 22, 2026",
         "shortDescription": "Premium Wear OS watch face. Analog & modern design. Fully customizable.",
-        "onSale": false,
-        "discount": 0.7,
-        "saleEndTime": 1793404799,
+        "onSale": true,
+        "discount": 0.5,
+        "saleEndTime": 1797724799,
         "version": "1.5.1"
     },
     {
