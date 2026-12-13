@@ -309,9 +309,9 @@
         "releaseDate": "May 11, 2026",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Sleek analog watch face featuring dynamic date rings and custom complications.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.5,
-        "saleEndTime": 1793491199,
+        "saleEndTime": 1797811199,
         "version": "1.0.4"
     },
     {
@@ -3079,7 +3079,7 @@
         "releaseDate": "Jun 4, 2022",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Tactical Wear OS watch face. Digital time. Background Dimmer. True black BG.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797119999,
         "version": "1.1.9"
