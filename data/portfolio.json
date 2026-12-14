@@ -747,7 +747,7 @@
         "releaseDate": "May 21, 2025",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Modern, tactical watch face with 8 custom complication slots and unique themes.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797206399,
         "version": "1.1.3"
@@ -827,9 +827,9 @@
         "releaseDate": "Apr 9, 2025",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Own-designed LCD digital clock font plus many color and style customizations.",
-        "onSale": false,
-        "discount": 0.4,
-        "saleEndTime": 1792108799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1797897599,
         "version": "1.1.0"
     },
     {
@@ -1045,9 +1045,9 @@
         "releaseDate": "Dec 16, 2024",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Track current weather and 10-hour forecasts in a minimal analog design.",
-        "onSale": false,
-        "discount": 0.4,
-        "saleEndTime": 1792108799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1797897599,
         "version": "1.0.6"
     },
     {
@@ -1125,9 +1125,9 @@
         "releaseDate": "Oct 27, 2024",
         "lastUpdated": "Oct 27, 2026",
         "shortDescription": "Analog watch face with customizable themes, watch hands, and complications.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792108799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1797897599,
         "version": "1.1.5"
     },
     {
@@ -1185,9 +1185,9 @@
         "releaseDate": "Sep 15, 2024",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Your personal information hub with 6 customizable complications & many themes.",
-        "onSale": false,
-        "discount": 1,
-        "saleEndTime": 1792108799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1797897599,
         "version": "1.0.7"
     },
     {
@@ -1463,7 +1463,7 @@
         "releaseDate": "Apr 22, 2024",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Customizable Outlined Fonts. Watch Face Format. Battery friendly Digital Clock.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797206399,
         "version": "1.3.3"
@@ -2965,7 +2965,7 @@
         "releaseDate": "Jun 29, 2022",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "Premium Wear OS watch face. Customizable, hi-res and battery friendly.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797206399,
         "version": "1.2.3"
@@ -3735,7 +3735,7 @@
         "releaseDate": "Dec 8, 2021",
         "lastUpdated": "Aug 4, 2026",
         "shortDescription": "True black background, pixel perfect fitness watch face for Wear OS.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797206399,
         "version": "1.5.7"
