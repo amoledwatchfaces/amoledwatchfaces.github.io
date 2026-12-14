@@ -2345,14 +2345,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": false,
-        "pushToken": "8dt35Uv7LJFUL+m1ldbMakiGTajCFeziZOpPZPnxu2k=:MS4wLjA=",
+        "pushToken": "lTx8J7mgtspSvqBBMC+TeIki5ke0OQkEHfdpJurhwXg=:MS4wLjA=",
         "releaseDate": "Mar 30, 2023",
-        "lastUpdated": "Dec 7, 2026",
+        "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Battery friendly Wear OS watch face. Many color styles & custom complications.",
         "onSale": false,
         "discount": 1,
         "saleEndTime": 1795305599,
-        "version": "1.3.3"
+        "version": "1.3.4"
     },
     {
         "id": "guard",
