@@ -69,7 +69,7 @@
     <h1>Privacy Policy - Watch Face Catalog</h1>
     <!--
     <p class="tagline">Explore and try premium watch faces for Wear OS</p>-->
-    <p class="muted" style="font-size: 0.9rem; margin-bottom: 32px;">Last Updated: May 20, 2024</p>
+    <p class="muted" style="font-size: 0.9rem; margin-bottom: 32px;">Last Updated: December 14, 2026</p>
 
     <div class="card">
       <h3>Privacy Ethos</h3>
@@ -89,7 +89,7 @@
     </div>
 
     <h2 id="data-access">Data Access &amp; Permissions</h2>
-    <p>The following permissions and services are used to provide the catalog and trial features:</p>
+    <p>The following permissions and services are used to provide the catalog, trial, and All-Access Pass features:</p>
 
     <div class="card" style="padding: 16px;">
       <div class="table-wrap">
@@ -104,42 +104,70 @@
           <tbody>
             <tr>
               <td><code>INTERNET</code></td>
-              <td>Used to fetch the latest watch face catalog, trial metadata, and receive push notifications.</td>
-              <td>Catalog updates &amp; Firebase Cloud Messaging.</td>
+              <td>Used to fetch the latest watch face catalog, changelogs, watch face APKs, and receive push notifications.</td>
+              <td>Catalog updates, watch face delivery &amp; Firebase Cloud Messaging.</td>
             </tr>
             <tr>
               <td><code>POST_NOTIFICATIONS</code></td>
-              <td>Allows the app to send you notifications about new releases and promotions (requires your explicit
-                consent).</td>
-              <td>New release and promotion alerts.</td>
+              <td>Allows the app to send you notifications about new releases, watch face updates, and promotions (requires your explicit consent).</td>
+              <td>New release, update &amp; promotion alerts.</td>
             </tr>
             <tr>
               <td><code>Firebase Cloud Messaging (FCM)</code></td>
-              <td>A service by Google used to deliver push notifications. It uses unique registration tokens to route
-                messages to your device.</td>
+              <td>A service by Google used to deliver push notifications. It uses unique registration tokens to route messages to your device.</td>
               <td>App Announcements &amp; Promotions.</td>
+            </tr>
+            <tr>
+              <td><code>Google Play Billing</code></td>
+              <td>Processes All-Access Pass subscriptions and optional one-time tips directly through Google Play.</td>
+              <td>All-Access Pass &amp; Tip Jar.</td>
+            </tr>
+            <tr>
+              <td><code>Wear OS Data Layer</code></td>
+              <td>Communicates locally between your phone and paired Wear OS watch to transfer watch faces and sync subscription and installed watch face status.</td>
+              <td>Wear OS Companion Sync &amp; Watch Face Push.</td>
             </tr>
           </tbody>
         </table>
       </div>
     </div>
 
+    <h2 id="in-app-purchases">In-App Purchases &amp; Subscriptions</h2>
+    <div class="card">
+      <p>
+        Watch Face Catalog offers an optional <strong>All-Access Pass</strong> subscription and optional one-time
+        <strong>Tip Jar</strong> purchases. All transactions, renewals, cancellations, and refunds are processed
+        exclusively by <strong>Google Play Billing</strong>.
+      </p>
+      <ul>
+        <li><strong>No Payment Data Collected:</strong> amoledwatchfaces™ never accesses, collects, or stores your
+          credit card, billing address, or financial account details.</li>
+        <li><strong>On-Device Entitlement Verification:</strong> The app checks your active subscription status locally
+          using the Google Play Billing Library and syncs only your entitlement status to your paired Wear OS watch so
+          you can install and switch watch faces seamlessly.</li>
+      </ul>
+    </div>
+
     <h2 id="data-sharing">Data Sharing &amp; External Services</h2>
-    <p>We use <strong>Google Firebase</strong> (Cloud Messaging, Firestore, and Storage) to power the app's catalog and
-      notification features. Google may collect certain device information and identifiers as part of these services.
-      For more information, please see <a href="https://policies.google.com/privacy" target="_blank"
-        rel="noopener">Google’s Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy"
-        target="_blank" rel="noopener">Firebase Privacy and Security</a> documentation.</p>
+    <p>We use <strong>Google Firebase (Cloud Messaging)</strong> for optional push notifications, <strong>Google Play
+      Services &amp; Google Play Billing</strong> for in-app purchases, in-app reviews, and Wear OS connectivity, and
+      static hosting via <strong>GitHub / Cloudflare</strong> to deliver catalog metadata, changelogs, and watch face
+      packages. Google may collect certain device information and identifiers as part of its services. For more
+      information, please see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s
+      Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy" target="_blank"
+      rel="noopener">Firebase Privacy and Security</a> documentation.</p>
 
     <h2 id="data-storage">Data Storage &amp; Retention</h2>
     <div class="card">
       <ul>
-        <li><strong>Local Storage:</strong> Your notification preferences and trial history are stored privately on your
-          device using Android DataStore.</li>
+        <li><strong>Local Storage:</strong> Your notification preferences, favorites, trial history, and update check
+          settings are stored privately on your device using Android DataStore.</li>
+        <li><strong>On-Device Watch Cache:</strong> On Wear OS, recently installed watch face packages and thumbnails
+          are cached locally in the companion app's private storage for fast offline switching.</li>
         <li><strong>FCM Tokens:</strong> Registration tokens for notifications are managed by Google Firebase and are
           used solely for message delivery.</li>
-        <li><strong>Uninstall:</strong> All local configurations are deleted by the Android system when you uninstall
-          the app.</li>
+        <li><strong>Uninstall:</strong> All local configurations and cached files are deleted by the Android / Wear OS
+          system when you uninstall the app.</li>
       </ul>
     </div>
 
