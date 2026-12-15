@@ -1,6 +1,15 @@
 {
     "updates": [
         {
+            "id": "landscapes",
+            "version": "1.0.0",
+            "date": "Dec 15, 2026",
+            "timestamp": 1797335861,
+            "changes": [
+                "Initial Release"
+            ]
+        },
+        {
             "id": "nova",
             "version": "1.0.8",
             "date": "Dec 15, 2026",
