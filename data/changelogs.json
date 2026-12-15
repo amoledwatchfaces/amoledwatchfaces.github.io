@@ -1,13 +1,23 @@
 {
     "updates": [
         {
+            "id": "nova",
+            "version": "1.0.8",
+            "date": "Dec 15, 2026",
+            "timestamp": 1797332461,
+            "changes": [
+                "added back Night Mode configuration",
+                "fixed ambient mode on Galaxy Watches (One UI9)"
+            ]
+        },
+        {
             "id": "react",
             "version": "1.3.4",
             "date": "Dec 14, 2026",
             "timestamp": 1797272308,
             "changes": [
                 "fixed digital clock font kerning",
-				"added 5 new color themes"
+                "added 5 new color themes"
             ]
         },
         {
