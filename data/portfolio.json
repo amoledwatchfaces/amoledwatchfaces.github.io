@@ -17,7 +17,8 @@
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Digital Wear OS watch face with 45 landscapes, live weather & day-night sky.",
         "onSale": false,
-        "version": "1.0.0"
+        "version": "1.0.0",
+        "pushTokenWff5": "x3cLaXPLEr2bQ/Oz6Msdk6100BnYZLcHVSNOoy7dYcA=:MS4wLjA="
     },
     {
         "id": "scout",
