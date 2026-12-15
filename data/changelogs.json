@@ -4,7 +4,7 @@
             "id": "landscapes",
             "version": "1.0.1",
             "date": "Dec 15, 2026",
-            "timestamp": 1797370024,
+            "timestamp": 1797370044,
             "changes": [
                 "fixed glitch in Arc Complications LONG_TEXT layouts"
             ]
