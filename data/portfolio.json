@@ -1,5 +1,25 @@
 [
     {
+        "id": "landscapes",
+        "appName": "Landscapes",
+        "packageName": "com.amoledwatchfaces.landscapes",
+        "isWatchFace": true,
+        "isAvailable": false,
+        "isAvailableOnGithub": false,
+        "isOpenSource": false,
+        "isFree": false,
+        "isAnalog": false,
+        "hasWeather": true,
+        "isTrialEnabled": false,
+        "hasAltImages": true,
+        "pushToken": "",
+        "releaseDate": "Dec 15, 2026",
+        "lastUpdated": "Dec 15, 2026",
+        "shortDescription": "Digital Wear OS watch face with 45 landscapes, live weather & day-night sky.",
+        "onSale": false,
+        "version": "1.0.0"
+    },
+    {
         "id": "scout",
         "appName": "Scout",
         "packageName": "com.amoledwatchfaces.scout",
