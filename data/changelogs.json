@@ -2,6 +2,15 @@
     "updates": [
         {
             "id": "landscapes",
+            "version": "1.0.1",
+            "date": "Dec 15, 2026",
+            "timestamp": 1797370024,
+            "changes": [
+                "fixed glitch in Arc Complications LONG_TEXT layouts"
+            ]
+        },
+        {
+            "id": "landscapes",
             "version": "1.0.0",
             "date": "Dec 15, 2026",
             "timestamp": 1797335896,
