@@ -12,12 +12,12 @@
         "hasWeather": true,
         "isTrialEnabled": false,
         "hasAltImages": true,
-        "pushToken": "Os0wOxlpGYKDaH286FT+7NMIu4cqnmCjQ5FhcxXVqNs=:MS4wLjA=",
+        "pushToken": "pxzXbFsAvE10a3ampFu/cLhUahdOvGJ4NUOGSc6xoc4=:MS4wLjA=",
         "releaseDate": "Dec 15, 2026",
         "lastUpdated": "Dec 17, 2026",
         "shortDescription": "Digital Wear OS watch face with 45 landscapes, live weather & day-night sky.",
         "onSale": false,
-        "version": "1.0.1",
+        "version": "1.0.2",
         "pushTokenWff5": "eOdhVYRzDKPv0SZ0p/SXh0ZsfmYCMEjqwnQCgNefYmM=:MS4wLjA="
     },
     {
