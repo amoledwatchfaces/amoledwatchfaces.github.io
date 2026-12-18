@@ -192,7 +192,8 @@
         "onSale": false,
         "discount": 0.4,
         "saleEndTime": 1796255999,
-        "version": "1.0.6"
+        "version": "1.0.6",
+        "pushTokenWff5": "y8ts+qBLmnmCSuYORDi+epyP+6fKy8wNVo46LFi+odk=:MS4wLjA="
     },
     {
         "id": "ultra2",
