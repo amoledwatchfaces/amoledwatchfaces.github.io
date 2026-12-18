@@ -185,14 +185,15 @@
         "hasWeather": true,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "91Dvdlz+jo1Un/WTcVn0tc2nVsMRSsqma7Xk+U1lRFk=:MS4wLjA=",
+        "pushToken": "E7Ofre+nzr/59OeDRSD95PyaYrHvSBROub4P2q6wDqE=:MS4wLjA=",
         "releaseDate": "Sep 18, 2026",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 18, 2026",
         "shortDescription": "The original Adventurer watch face, redesigned with Material 3 Expressive.",
         "onSale": false,
         "discount": 0.4,
         "saleEndTime": 1796255999,
-        "version": "1.0.5"
+        "version": "1.0.6",
+        "pushTokenWff5": "y8ts+qBLmnmCSuYORDi+epyP+6fKy8wNVo46LFi+odk=:MS4wLjA="
     },
     {
         "id": "ultra2",
