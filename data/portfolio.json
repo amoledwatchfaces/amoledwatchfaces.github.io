@@ -35,7 +35,7 @@
         "hasAltImages": true,
         "pushToken": "gUKBKdWsrhW6oX1BLk05GHLp1UuHPamcv1oaFOIO3zM=:MS4wLjA=",
         "releaseDate": "Dec 11, 2026",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 16, 2026",
         "shortDescription": "Modern analog field watch face with 60 multi-tone themes, 9 hands & 10 presets.",
         "onSale": true,
         "version": "1.0.2",
@@ -168,7 +168,7 @@
         "releaseDate": "Oct 2, 2026",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Simple, modern, material 3 analog watch face with animated ambient mode.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797551999,
         "version": "1.0.5",
@@ -2946,9 +2946,9 @@
         "releaseDate": "Jul 14, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "\"Casio\" style Wear OS retro digital battery friendly and customizable watch face",
-        "onSale": false,
-        "discount": 1,
-        "saleEndTime": 1792108799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798243199,
         "version": "1.1.8"
     },
     {
@@ -3856,7 +3856,7 @@
         "releaseDate": "Nov 25, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Sport & fitness digital watch face designed for active lifestyles.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797551999,
         "version": "1.5.4"
@@ -3976,9 +3976,9 @@
         "releaseDate": "Nov 10, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Digital, true black background and customizable watch face for Wear OS.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.7,
-        "saleEndTime": 1792108799,
+        "saleEndTime": 1798243199,
         "version": "1.2.10"
     },
     {
@@ -4116,9 +4116,9 @@
         "releaseDate": "Oct 20, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background classic and customizable analog watch face for Wear OS.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.7,
-        "saleEndTime": 1792108799,
+        "saleEndTime": 1798243199,
         "version": "1.4.2"
     },
     {
@@ -4156,9 +4156,9 @@
         "releaseDate": "Oct 12, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background and sporty digital watch face for Wear OS.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.7,
-        "saleEndTime": 1792108799,
+        "saleEndTime": 1798243199,
         "version": "1.4.2"
     },
     {
@@ -4392,7 +4392,7 @@
         "releaseDate": "Sep 18, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background and battery friendly digital watch face for Wear OS.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797551999,
         "version": "1.3.8"
@@ -4572,7 +4572,7 @@
         "releaseDate": "Aug 26, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background sporty & battery friendly Watch face for Wear OS",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797551999,
         "version": "1.4.7"
