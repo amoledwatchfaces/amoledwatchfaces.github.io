@@ -1603,9 +1603,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "1SMZ6cg8vvOqBHjE4fdTN0RzJ2Q/+BZDVSsE+CVfyek=:MS4wLjA=",
         "releaseDate": "Mar 7, 2024",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Simple analog watch face inspired by Watch Face Format loading screen.",
         "onSale": false,
         "version": "1.1.1"
