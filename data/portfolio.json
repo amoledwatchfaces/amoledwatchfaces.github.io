@@ -412,7 +412,7 @@
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Highly customizable material design watch face with 8 custom complications.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1798329599,
         "version": "1.0.4"
     },
@@ -1348,7 +1348,7 @@
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Customizable Material You watch face. 8 complications, watch hand styles & more!",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1798329599,
         "version": "1.1.4"
     },
@@ -1624,7 +1624,7 @@
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Analog Watch Face Format watch face. Clean & Customizable design. Gradient Arcs.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1798329599,
         "version": "1.2.6"
     },
@@ -2253,9 +2253,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "mnfrzEi19sKyzojmNO4uUN0/JH23Gx45htPp9TQcD94=:MS4wLjA=",
         "releaseDate": "May 1, 2023",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Material design watch face for Wear OS devices. Battery friendly & customizable.",
         "onSale": false,
         "version": "1.3.7"
@@ -2650,7 +2650,7 @@
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Big gradient digital hours. Progress bar minutes & seconds. Premium feel.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1798329599,
         "version": "1.1.3"
     },
@@ -2888,7 +2888,7 @@
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Gradient animated Wear OS watch face with big digital font & true black BG",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1798329599,
         "version": "1.1.1"
     },
