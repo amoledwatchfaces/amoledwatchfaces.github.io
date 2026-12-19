@@ -2177,9 +2177,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "mR29e5ZvgdDJwyV48A9j6U+YvzsNFRTbgXmFNVpb4zw=:MS4wLjA=",
         "releaseDate": "May 25, 2023",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Enhanced version of Pixel Pacific face. Works on any Wear OS API 28+ device.",
         "onSale": false,
         "version": "1.1.4"
