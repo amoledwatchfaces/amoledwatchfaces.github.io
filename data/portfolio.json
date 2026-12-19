@@ -2313,9 +2313,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "61bAj24kx7xq7LG7feImH8ejPIEp2xQVQnigH9CBipI=:MS4wLjA=",
         "releaseDate": "Apr 12, 2023",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Photo Image watch face! Choose one of 10 photos or use a photo complication.",
         "onSale": false,
         "version": "1.1.2"
