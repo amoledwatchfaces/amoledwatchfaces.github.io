@@ -3538,9 +3538,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "YCTIjdAoO7xtmmctzHu9V6Nm2SschAge/bbAp2Is9xQ=:MS4wLjA=",
         "releaseDate": "Feb 7, 2022",
-        "lastUpdated": "Dec 15, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Simple, black background digital watch face with a wave seconds hand for Wear OS",
         "onSale": false,
         "version": "1.8.9"
