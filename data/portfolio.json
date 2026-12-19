@@ -37,7 +37,7 @@
         "releaseDate": "Dec 11, 2026",
         "lastUpdated": "Dec 16, 2026",
         "shortDescription": "Modern analog field watch face with 60 multi-tone themes, 9 hands & 10 presets.",
-        "onSale": true,
+        "onSale": false,
         "version": "1.0.2",
         "discount": 0.2,
         "saleEndTime": 1797638399,
@@ -230,7 +230,7 @@
         "releaseDate": "Aug 7, 2026",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Simple and stylish watch face with large digital clock and custom complications.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797638399,
         "version": "1.0.8",
@@ -411,9 +411,9 @@
         "releaseDate": "Mar 10, 2026",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Highly customizable material design watch face with 8 custom complications.",
-        "onSale": false,
-        "discount": 0.4,
-        "saleEndTime": 1792799999,
+        "onSale": true,
+        "discount": 1.0,
+        "saleEndTime": 1798329599,
         "version": "1.0.4"
     },
     {
@@ -1087,7 +1087,7 @@
         "releaseDate": "Dec 3, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Hourly and daily weather forecast, current condition, temperature, UV and more!",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.4,
         "saleEndTime": 1797638399,
         "version": "1.1.9"
@@ -1107,7 +1107,7 @@
         "releaseDate": "Nov 23, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Custom complications, sleek design, time modes and endless style options.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797638399,
         "version": "1.0.7"
@@ -1167,9 +1167,9 @@
         "releaseDate": "Oct 10, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Sleek, modern, and feature packed watch face. Mix colors, fonts & complications!",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792195199,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798329599,
         "version": "1.2.4"
     },
     {
@@ -1347,9 +1347,9 @@
         "releaseDate": "Jul 16, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Customizable Material You watch face. 8 complications, watch hand styles & more!",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792454399,
+        "onSale": true,
+        "discount": 1.0,
+        "saleEndTime": 1798329599,
         "version": "1.1.4"
     },
     {
@@ -1425,9 +1425,9 @@
         "releaseDate": "May 19, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Don't settle, create your perfect classic watch face. Use 60+ colors & themes.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792540799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798329599,
         "version": "1.1.0"
     },
     {
@@ -1623,9 +1623,9 @@
         "releaseDate": "Feb 29, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Analog Watch Face Format watch face. Clean & Customizable design. Gradient Arcs.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792627199,
+        "onSale": true,
+        "discount": 1.0,
+        "saleEndTime": 1798329599,
         "version": "1.2.6"
     },
     {
@@ -1663,7 +1663,7 @@
         "releaseDate": "Feb 12, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Digital OLED watch face. 7 segment font. 6 custom complications. Optimized.",
-        "onSale": true,
+        "onSale": false,
         "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.1.1"
@@ -1723,7 +1723,7 @@
         "releaseDate": "Jan 15, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Boost productivity with this sleek, battery-friendly & customizable watch face.",
-        "onSale": true,
+        "onSale": false,
         "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.1.6"
@@ -2019,9 +2019,9 @@
         "releaseDate": "Aug 16, 2023",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Productivity watch face with 6 custom complications & pure black background.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792281599,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798329599,
         "version": "1.0.10"
     },
     {
@@ -2629,7 +2629,7 @@
         "releaseDate": "Nov 25, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Material You (Pixel style) Watch face for Wear OS",
-        "onSale": true,
+        "onSale": false,
         "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.1.7"
@@ -2649,9 +2649,9 @@
         "releaseDate": "Nov 18, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Big gradient digital hours. Progress bar minutes & seconds. Premium feel.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792367999,
+        "onSale": true,
+        "discount": 1.0,
+        "saleEndTime": 1798329599,
         "version": "1.1.3"
     },
     {
@@ -2687,9 +2687,9 @@
         "releaseDate": "Nov 8, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Health & Fitness related Watch face. Customizable # Battery friendly.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792367999,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798329599,
         "version": "1.1.7"
     },
     {
@@ -2767,9 +2767,9 @@
         "releaseDate": "Oct 14, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Wear OS watch face with big digital time. Battery friendly. Small app size.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792540799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798329599,
         "version": "1.1.3"
     },
     {
@@ -2847,9 +2847,9 @@
         "releaseDate": "Aug 21, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Modern & unique analog Wear OS watch face. Battery friendly & customizable.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792540799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798329599,
         "version": "1.1.7"
     },
     {
@@ -2867,9 +2867,9 @@
         "releaseDate": "Aug 15, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Fitness Watch face with two RANGED_VALUE custom complications. Battery friendly.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792540799,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1798329599,
         "version": "1.1.7"
     },
     {
@@ -2887,9 +2887,9 @@
         "releaseDate": "Aug 10, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Gradient animated Wear OS watch face with big digital font & true black BG",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792367999,
+        "onSale": true,
+        "discount": 1.0,
+        "saleEndTime": 1798329599,
         "version": "1.1.1"
     },
     {
@@ -2967,7 +2967,7 @@
         "releaseDate": "Jul 6, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Simple Wear OS watch face with custom complications. Battery and OLED friendly.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797638399,
         "version": "1.2.1"
@@ -3777,7 +3777,7 @@
         "releaseDate": "Dec 7, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background TRON inspired digital watch face for Wear OS",
-        "onSale": true,
+        "onSale": false,
         "discount": 1,
         "saleEndTime": 1797638399,
         "version": "1.4.3"
@@ -4197,7 +4197,7 @@
         "releaseDate": "Oct 11, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background hybrid and customizable watch face for Wear OS watches.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797638399,
         "version": "1.4.2"
@@ -4433,7 +4433,7 @@
         "releaseDate": "Sep 9, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background and battery friendly analog watch face for Wear OS.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797638399,
         "version": "1.5.8"
@@ -4453,7 +4453,7 @@
         "releaseDate": "Sep 7, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Clean minimal digital watch face with gyro aurora glow & 6 complications.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.4,
         "saleEndTime": 1797638399,
         "version": "1.7.1"
@@ -4633,7 +4633,7 @@
         "releaseDate": "Aug 19, 2021",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background, sporty and battery friendly watch face for Wear OS.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797638399,
         "version": "1.5.2"
