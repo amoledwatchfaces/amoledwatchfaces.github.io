@@ -3543,7 +3543,8 @@
         "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Simple, black background digital watch face with a wave seconds hand for Wear OS",
         "onSale": false,
-        "version": "1.8.9"
+        "version": "1.8.9",
+        "pushTokenWff5": "CGD1Xl6n9xw5iR0qYrMlJrgMj6/jTXSeALeQu93qtZk=:MS4wLjA="
     },
     {
         "id": "awfdashboardA",
