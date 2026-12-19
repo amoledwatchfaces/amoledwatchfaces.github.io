@@ -1365,9 +1365,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "wrPu9D/UL90mdC0Om7HlSh2vmdA7t5tdyZCRyh8Ojb4=:MS4wLjA=",
         "releaseDate": "Jul 2, 2024",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Binary-coded sexagesimal watch face design. Tap to reveal digital clock!",
         "onSale": false,
         "version": "1.0.10"
