@@ -84,7 +84,8 @@
         "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Geometric watch face featuring dynamic time hands & dual time zone support.",
         "onSale": false,
-        "version": "1.0.0"
+        "version": "1.0.0",
+        "pushTokenWff5": "JbpVBuxBSTyjjxGTk0zXo6xSe047ZxsZlmAfSKf0xQk=:MS4wLjA="
     },
     {
         "id": "verge",
