@@ -3009,7 +3009,8 @@
         "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Battery friendly, digital Wear OS watch face with custom complications.",
         "onSale": false,
-        "version": "1.6.1"
+        "version": "1.6.1",
+        "pushTokenWff5": "Ul58r+GdhxCu+he7Z9pS6t9XikK+WcxCfloGclZv+hE=:MS4wLjA="
     },
     {
         "id": "catalyst",
