@@ -3498,9 +3498,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "vAM5ItYdFIHzw7uJnncqEKmRn+atkxjvJz/7SFWXxJo=:MS4wLjA=",
         "releaseDate": "Feb 15, 2022",
-        "lastUpdated": "Dec 15, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Simple and minimal digital watch face with a thin, modern font for Wear OS.",
         "onSale": false,
         "version": "1.7.5"
