@@ -948,10 +948,11 @@
         "hasAltImages": true,
         "pushToken": "",
         "releaseDate": "Feb 24, 2025",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Highly readable, minimal watch face with a few custom complication slots.",
         "onSale": false,
-        "version": "1.0.4"
+        "version": "1.0.4",
+        "pushTokenWff5": "PPEIZh7FXM8Mi5uOgHB9wEJ2s6koksAaSwxrOivgcOo=:MS4wLjA="
     },
     {
         "id": "ultra",
