@@ -2667,9 +2667,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "SmjleALtK49NwB1u9Mu4vgwr9try3q9An/YWGNS2KHk=:MS4wLjA=",
         "releaseDate": "Nov 15, 2022",
-        "lastUpdated": "Dec 15, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Simple, analog Wear OS watch face.",
         "onSale": false,
         "version": "1.1.8"
