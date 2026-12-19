@@ -548,9 +548,9 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "",
+        "pushToken": "l5xm+60tMc32nR7rrPXS70sk6V/1I6IyapgVW73Pxn0=:MS4wLjA=",
         "releaseDate": "Sep 29, 2025",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 19, 2026",
         "shortDescription": "Simple, minimal, and highly customizable material 3 expressive watch face.",
         "onSale": false,
         "version": "1.0.3"
