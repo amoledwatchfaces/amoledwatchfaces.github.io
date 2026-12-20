@@ -1901,7 +1901,7 @@
         "hasAltImages": false,
         "pushToken": "",
         "releaseDate": "Oct 15, 2023",
-        "lastUpdated": "Nov 12, 2026",
+        "lastUpdated": "Dec 16, 2026",
         "shortDescription": "Weather related custom complications for Wear OS. UV, Hi-Lo, AQI and more!",
         "onSale": false,
         "version": "2.9.7"
@@ -2413,7 +2413,7 @@
         "releaseDate": "Feb 28, 2023",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "High quality Wear OS Watch face. Pixel perfect design & battery friendly.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797724799,
         "version": "1.1.8"
@@ -2553,7 +2553,7 @@
         "releaseDate": "Jan 3, 2023",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Premium Wear OS watch face. Analog & modern design. Fully customizable.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797724799,
         "version": "1.5.1"
@@ -2789,9 +2789,9 @@
         "releaseDate": "Sep 30, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Wear OS watch face with a large weather complication and big digital clock.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.7,
-        "saleEndTime": 1792713599,
+        "saleEndTime": 1798415999,
         "version": "1.1.9"
     },
     {
@@ -2829,9 +2829,9 @@
         "releaseDate": "Aug 28, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Fitness oriented watch face for wearable devices with Wear OS. Battery friendly.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.7,
-        "saleEndTime": 1792627199,
+        "saleEndTime": 1798415999,
         "version": "1.1.7"
     },
     {
@@ -4219,7 +4219,7 @@
         "hasAltImages": false,
         "pushToken": "",
         "releaseDate": "Oct 10, 2021",
-        "lastUpdated": "Oct 20, 2026",
+        "lastUpdated": "Dec 16, 2026",
         "shortDescription": "Wear OS custom complication for Phone Battery level (%). Add to any Watch face!",
         "onSale": false,
         "version": "] as String\n\n        buildConfigField("
