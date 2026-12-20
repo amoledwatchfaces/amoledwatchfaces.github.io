@@ -6,7 +6,7 @@
       "label": "Galaxy Watch (40mm)",
       "match": {
         "manufacturers": ["samsung"],
-        "models": ["SM-R930*", "SM-R935*", "SM-L300*", "SM-L305*", "SM-L320*", "SM-L325*"],
+        "models": ["SM-R930*", "SM-R935*", "SM-L300*", "SM-L305*", "SM-L320*", "SM-L325*", "SM-L340*", "SM-L345*"],
         "displayNamePatterns": ["galaxy\\s*watch\\s*[6789]"],
         "maxScreenWidthPx": 440
       },
@@ -18,7 +18,7 @@
       "label": "Galaxy Watch (44mm)",
       "match": {
         "manufacturers": ["samsung"],
-        "models": ["SM-R940*", "SM-R945*", "SM-L310*", "SM-L315*", "SM-L330*", "SM-L335*"],
+        "models": ["SM-R940*", "SM-R945*", "SM-L310*", "SM-L315*", "SM-L330*", "SM-L335*", "SM-L350*", "SM-L355*"],
         "displayNamePatterns": ["galaxy\\s*watch\\s*[6789]"],
         "minScreenWidthPx": 441
       },
