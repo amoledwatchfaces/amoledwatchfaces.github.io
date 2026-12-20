@@ -408,14 +408,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "DA1XoETVVEBH3VRfYX7v4ee91JoEDta7SpkFh88EWho=:MS4wLjA=",
+        "pushToken": "sL7e8FRy3wTs6kNwC2otQqKZSs16pXJXSdSdZxg3CUY=:MS4wLjA=",
         "releaseDate": "Mar 10, 2026",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 20, 2026",
         "shortDescription": "Highly customizable material design watch face with 8 custom complications.",
         "onSale": true,
         "discount": 1,
         "saleEndTime": 1798329599,
-        "version": "1.0.4"
+        "version": "1.0.5"
     },
     {
         "id": "rugged2",
