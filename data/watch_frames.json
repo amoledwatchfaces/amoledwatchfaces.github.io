@@ -1,52 +1,56 @@
 {
-  "version": 1,
+  "version": 2,
   "frames": [
     {
-      "id": "galaxy_watch_40",
-      "label": "Galaxy Watch (40mm)",
+      "id": "galaxy_watch_ultra2",
+      "label": "Galaxy Watch Ultra (47mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-L705*", "SM-L715*", "SM-L725*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*ultra"]
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=2",
+      "screenFraction": 0.7234,
+      "variants": [
+        {
+          "id": "titanium_silver",
+          "label": "Titanium Silver",
+          "swatchColor": "#B8BDC4",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=2",
+          "screenFraction": 0.7234
+        },
+        {
+          "id": "titanium_gray",
+          "label": "Titanium Gray",
+          "swatchColor": "#42464D",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_graphite_44.webp?v=2",
+          "screenFraction": 0.7234
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch9_40",
+      "label": "Galaxy Watch9 (40mm)",
       "match": {
         "manufacturers": ["samsung"],
         "models": ["SM-L340*", "SM-L345*"],
         "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
         "maxScreenWidthPx": 440
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40.webp",
-      "screenFraction": 0.648
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40.webp?v=2",
+      "screenFraction": 0.7234
     },
     {
-      "id": "galaxy_watch_44",
-      "label": "Galaxy Watch (44mm)",
+      "id": "galaxy_watch9_44",
+      "label": "Galaxy Watch9 (44mm)",
       "match": {
         "manufacturers": ["samsung"],
         "models": ["SM-L350*", "SM-L355*"],
         "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
         "minScreenWidthPx": 441
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp",
-      "screenFraction": 0.7055,
-      "variants": [
-        {
-          "id": "silver",
-          "label": "Silver",
-          "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp",
-          "screenFraction": 0.7055
-        },
-        {
-          "id": "titanium_silver",
-          "label": "Titanium Silver",
-          "swatchColor": "#B8BDC4",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp",
-          "screenFraction": 0.6835
-        },
-        {
-          "id": "titanium_graphite",
-          "label": "Titanium Graphite",
-          "swatchColor": "#42464D",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_graphite_44.webp",
-          "screenFraction": 0.6835
-        }
-      ]
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=2",
+      "screenFraction": 0.7234
     }
   ]
 }
