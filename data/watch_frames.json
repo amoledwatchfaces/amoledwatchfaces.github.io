@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -169,8 +169,12 @@
       "label": "Galaxy Watch8 Classic (46mm)",
       "match": {
         "manufacturers": ["samsung"],
-        "models": ["SM-L500*", "SM-L505*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*8\\s*classic"]
+        "models": [
+          "SM-L500*", "SM-L505*",
+          "SM-R950*", "SM-R955*", "SM-R960*", "SM-R965*",
+          "SM-R880*", "SM-R885*", "SM-R890*", "SM-R895*"
+        ],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*\\d*\\s*classic"]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=2",
       "screenFraction": 0.6753,
@@ -310,8 +314,15 @@
       "label": "Galaxy Watch7",
       "match": {
         "manufacturers": ["samsung"],
-        "models": ["SM-L300*", "SM-L305*", "SM-L310*", "SM-L315*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*7"]
+        "models": [
+          "SM-L300*", "SM-L305*", "SM-L310*", "SM-L315*",
+          "SM-R930*", "SM-R935*", "SM-R940*", "SM-R945*",
+          "SM-R900*", "SM-R905*", "SM-R910*", "SM-R915*",
+          "SM-R920*", "SM-R925*",
+          "SM-R860*", "SM-R861*", "SM-R865*", "SM-R870*", "SM-R875*",
+          "SM-L*", "SM-R*"
+        ],
+        "displayNamePatterns": ["galaxy\\s*watch"]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch7_green.webp?v=1",
       "screenFraction": 0.713,
