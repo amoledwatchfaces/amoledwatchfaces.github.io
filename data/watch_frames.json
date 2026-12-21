@@ -1,13 +1,13 @@
 {
-  "version": 8,
+  "version": 9,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
-      "label": "Galaxy Watch Ultra (47mm)",
+      "label": "Galaxy Watch Ultra 2 (47mm)",
       "match": {
         "manufacturers": ["samsung"],
-        "models": ["SM-L705*", "SM-L715*", "SM-L725*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*ultra"]
+        "models": ["SM-L715*", "SM-L725*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*ultra\\s*2"]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=3",
       "screenFraction": 0.7234,
@@ -251,6 +251,90 @@
           "screenFraction": 0.5962,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.006
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch_ultra",
+      "label": "Galaxy Watch Ultra (47mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-L705*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*ultra(?!\\s*2)"]
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/ultra_titanium_gray.webp?v=1",
+      "screenFraction": 0.716,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.006,
+      "variants": [
+        {
+          "id": "titanium_gray",
+          "label": "Titanium Gray",
+          "swatchColor": "#42464D",
+          "url": "https://amoledwatchfaces.com/assets/frames/ultra_titanium_gray.webp?v=1",
+          "screenFraction": 0.716,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        },
+        {
+          "id": "titanium_silver",
+          "label": "Titanium Silver",
+          "swatchColor": "#B8BDC4",
+          "url": "https://amoledwatchfaces.com/assets/frames/ultra_titanium_silver.webp?v=1",
+          "screenFraction": 0.716,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        },
+        {
+          "id": "titanium_white",
+          "label": "Titanium White",
+          "swatchColor": "#ECEEF0",
+          "url": "https://amoledwatchfaces.com/assets/frames/ultra_titanium_white.webp?v=1",
+          "screenFraction": 0.716,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        },
+        {
+          "id": "titanium_blue",
+          "label": "Titanium Blue",
+          "swatchColor": "#2C425B",
+          "url": "https://amoledwatchfaces.com/assets/frames/ultra_titanium_blue.webp?v=1",
+          "screenFraction": 0.716,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch7",
+      "label": "Galaxy Watch7",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-L300*", "SM-L305*", "SM-L310*", "SM-L315*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*7"]
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch7_green.webp?v=1",
+      "screenFraction": 0.713,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.036,
+      "variants": [
+        {
+          "id": "green",
+          "label": "Green",
+          "swatchColor": "#3F4F44",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch7_green.webp?v=1",
+          "screenFraction": 0.713,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.036
+        },
+        {
+          "id": "silver",
+          "label": "Silver",
+          "swatchColor": "#D6D8DC",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch7_silver.webp?v=1",
+          "screenFraction": 0.713,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.036
         }
       ]
     }
