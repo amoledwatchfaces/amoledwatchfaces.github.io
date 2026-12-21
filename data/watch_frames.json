@@ -49,14 +49,14 @@
         "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
         "minScreenWidthPx": 441
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=2",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=3",
       "screenFraction": 0.7234,
       "variants": [
         {
           "id": "silver",
           "label": "Silver",
           "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=2",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=3",
           "screenFraction": 0.7234
         },
         {
