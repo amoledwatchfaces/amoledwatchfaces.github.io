@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -9,21 +9,21 @@
         "models": ["SM-L705*", "SM-L715*", "SM-L725*"],
         "displayNamePatterns": ["galaxy\\s*watch\\s*ultra"]
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=2",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=3",
       "screenFraction": 0.7234,
       "variants": [
         {
           "id": "titanium_silver",
           "label": "Titanium Silver",
           "swatchColor": "#B8BDC4",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=2",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=3",
           "screenFraction": 0.7234
         },
         {
           "id": "titanium_gray",
           "label": "Titanium Gray",
           "swatchColor": "#42464D",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_graphite_44.webp?v=2",
+          "url": "https://amoledwatchfaces.com/assets/frames/ultra2_titanium_graphite_47.webp?v=1",
           "screenFraction": 0.7234
         }
       ]
@@ -37,7 +37,7 @@
         "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
         "maxScreenWidthPx": 440
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40.webp?v=3",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40_hq.webp?v=1",
       "screenFraction": 0.7234,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.035,
@@ -46,7 +46,7 @@
           "id": "graphite",
           "label": "Graphite",
           "swatchColor": "#3C4047",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40.webp?v=3",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40_hq.webp?v=1",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.035
@@ -55,7 +55,7 @@
           "id": "cream",
           "label": "Cream",
           "swatchColor": "#E8DFD1",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_cream_40.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_cream_40.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.035
@@ -71,7 +71,7 @@
         "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
         "minScreenWidthPx": 441
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=4",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44_hq.webp?v=1",
       "screenFraction": 0.7234,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.032,
@@ -80,7 +80,7 @@
           "id": "silver",
           "label": "Silver",
           "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=4",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44_hq.webp?v=1",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.032
@@ -89,7 +89,7 @@
           "id": "graphite",
           "label": "Graphite",
           "swatchColor": "#3C4047",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_44.webp?v=2",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_44_hq.webp?v=1",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.032
@@ -105,7 +105,7 @@
         "displayNamePatterns": ["galaxy\\s*watch\\s*8(?!\\s*classic)"],
         "maxScreenWidthPx": 440
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=1",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=2",
       "screenFraction": 0.7234,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.038,
@@ -114,7 +114,7 @@
           "id": "graphite",
           "label": "Graphite",
           "swatchColor": "#3C4047",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.038
@@ -123,7 +123,7 @@
           "id": "silver",
           "label": "Silver",
           "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_40.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_40.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.038
@@ -139,7 +139,7 @@
         "displayNamePatterns": ["galaxy\\s*watch\\s*8(?!\\s*classic)"],
         "minScreenWidthPx": 441
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=1",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=2",
       "screenFraction": 0.7234,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.035,
@@ -148,7 +148,7 @@
           "id": "silver",
           "label": "Silver",
           "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.035
@@ -157,7 +157,7 @@
           "id": "graphite",
           "label": "Graphite",
           "swatchColor": "#3C4047",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_44.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_44.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.035
@@ -172,7 +172,7 @@
         "models": ["SM-L500*", "SM-L505*"],
         "displayNamePatterns": ["galaxy\\s*watch\\s*8\\s*classic"]
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=1",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=2",
       "screenFraction": 0.6753,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.015,
@@ -181,7 +181,7 @@
           "id": "black",
           "label": "Black",
           "swatchColor": "#2A2D32",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=2",
           "screenFraction": 0.6753,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.015
@@ -190,7 +190,7 @@
           "id": "white",
           "label": "White",
           "swatchColor": "#EAECEF",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_white.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_white.webp?v=2",
           "screenFraction": 0.6753,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.015
