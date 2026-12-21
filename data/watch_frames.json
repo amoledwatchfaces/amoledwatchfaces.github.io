@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -169,12 +169,8 @@
       "label": "Galaxy Watch8 Classic (46mm)",
       "match": {
         "manufacturers": ["samsung"],
-        "models": [
-          "SM-L500*", "SM-L505*",
-          "SM-R950*", "SM-R955*", "SM-R960*", "SM-R965*",
-          "SM-R880*", "SM-R885*", "SM-R890*", "SM-R895*"
-        ],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*\\d*\\s*classic"]
+        "models": ["SM-L500*", "SM-L505*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*8\\s*classic"]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=2",
       "screenFraction": 0.6753,
@@ -310,13 +306,139 @@
       ]
     },
     {
+      "id": "galaxy_watch6_40",
+      "label": "Galaxy Watch6 (40mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-R930*", "SM-R935*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*6(?!\\s*classic)"],
+        "maxScreenWidthPx": 450
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=1",
+      "screenFraction": 0.599,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.036,
+      "variants": [
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "swatchColor": "#3C4047",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=1",
+          "screenFraction": 0.599,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.036
+        },
+        {
+          "id": "gold",
+          "label": "Gold",
+          "swatchColor": "#DFC6A2",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_gold_40.webp?v=1",
+          "screenFraction": 0.599,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.036
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch6_44",
+      "label": "Galaxy Watch6 (44mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-R940*", "SM-R945*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*6(?!\\s*classic)"],
+        "minScreenWidthPx": 451
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=1",
+      "screenFraction": 0.67,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.033,
+      "variants": [
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "swatchColor": "#3C4047",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=1",
+          "screenFraction": 0.67,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.033
+        },
+        {
+          "id": "silver",
+          "label": "Silver",
+          "swatchColor": "#D6D8DC",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_silver_44.webp?v=1",
+          "screenFraction": 0.67,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.033
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch6_classic_43",
+      "label": "Galaxy Watch6 Classic (43mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-R950*", "SM-R955*", "SM-R880*", "SM-R885*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*[46]\\s*classic"],
+        "maxScreenWidthPx": 450
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_43.webp?v=1",
+      "screenFraction": 0.595,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.006,
+      "variants": [
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#2A2D32",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_43.webp?v=1",
+          "screenFraction": 0.595,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        },
+        {
+          "id": "silver",
+          "label": "Silver",
+          "swatchColor": "#D6D8DC",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_silver_43.webp?v=1",
+          "screenFraction": 0.595,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch6_classic_47",
+      "label": "Galaxy Watch6 Classic (47mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-R960*", "SM-R965*", "SM-R890*", "SM-R895*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*[46]\\s*classic"],
+        "minScreenWidthPx": 451
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_47.webp?v=1",
+      "screenFraction": 0.661,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.006,
+      "variants": [
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#2A2D32",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_47.webp?v=1",
+          "screenFraction": 0.661,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        }
+      ]
+    },
+    {
       "id": "galaxy_watch7",
       "label": "Galaxy Watch7",
       "match": {
         "manufacturers": ["samsung"],
         "models": [
           "SM-L300*", "SM-L305*", "SM-L310*", "SM-L315*",
-          "SM-R930*", "SM-R935*", "SM-R940*", "SM-R945*",
           "SM-R900*", "SM-R905*", "SM-R910*", "SM-R915*",
           "SM-R920*", "SM-R925*",
           "SM-R860*", "SM-R861*", "SM-R865*", "SM-R870*", "SM-R875*",
