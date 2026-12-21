@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -229,28 +229,34 @@
         "models": ["XT2647*", "moto watch ultra*", "Moto Watch Ultra*"],
         "displayNamePatterns": ["moto\\s*watch\\s*ultra"]
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_black_beauty.webp?v=1",
-      "screenFraction": 0.5962,
+      "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_black_beauty.webp?v=2",
+      "screenFraction": 0.5167,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.006,
+      "bandFade": true,
+      "bandFadePercent": 18,
       "variants": [
         {
           "id": "black_beauty",
           "label": "Black Beauty",
           "swatchColor": "#242629",
-          "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_black_beauty.webp?v=1",
-          "screenFraction": 0.5962,
+          "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_black_beauty.webp?v=2",
+          "screenFraction": 0.5167,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.006
+          "outerStrokeFraction": 0.006,
+          "bandFade": true,
+          "bandFadePercent": 18
         },
         {
           "id": "mountain_view",
           "label": "Mountain View",
           "swatchColor": "#7A8C84",
-          "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_mountain_view.webp?v=1",
-          "screenFraction": 0.5962,
+          "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_mountain_view.webp?v=2",
+          "screenFraction": 0.5167,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.006
+          "outerStrokeFraction": 0.006,
+          "bandFade": true,
+          "bandFadePercent": 18
         }
       ]
     },
