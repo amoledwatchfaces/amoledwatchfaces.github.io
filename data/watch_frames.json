@@ -1,13 +1,20 @@
 {
-  "version": 15,
+  "version": 16,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
       "label": "Galaxy Watch Ultra 2 (47mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-L715*", "SM-L725*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*ultra\\s*2"]
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-L715*",
+          "SM-L725*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*ultra\\s*2"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch9_titanium_silver_44.webp?v=3",
       "screenFraction": 0.7234,
@@ -32,9 +39,16 @@
       "id": "galaxy_watch9_40",
       "label": "Galaxy Watch9 (40mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-L340*", "SM-L345*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-L340*",
+          "SM-L345*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*9"
+        ],
         "maxScreenWidthPx": 440
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40_hq.webp?v=1",
@@ -49,7 +63,9 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40_hq.webp?v=1",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.035
+          "outerStrokeFraction": 0.035,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "cream",
@@ -58,17 +74,28 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch9_cream_40.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.035
+          "outerStrokeFraction": 0.035,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch9_44",
       "label": "Galaxy Watch9 (44mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-L350*", "SM-L355*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-L350*",
+          "SM-L355*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*9"
+        ],
         "minScreenWidthPx": 441
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44_hq.webp?v=1",
@@ -83,7 +110,9 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44_hq.webp?v=1",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.032
+          "outerStrokeFraction": 0.032,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "graphite",
@@ -92,17 +121,28 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_44_hq.webp?v=1",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.032
+          "outerStrokeFraction": 0.032,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch8_40",
       "label": "Galaxy Watch8 (40mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-L320*", "SM-L325*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*8(?!\\s*classic)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-L320*",
+          "SM-L325*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*8(?!\\s*classic)"
+        ],
         "maxScreenWidthPx": 440
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=2",
@@ -117,7 +157,9 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.038
+          "outerStrokeFraction": 0.038,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "silver",
@@ -126,17 +168,28 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_40.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.038
+          "outerStrokeFraction": 0.038,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch8_44",
       "label": "Galaxy Watch8 (44mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-L330*", "SM-L335*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*8(?!\\s*classic)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-L330*",
+          "SM-L335*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*8(?!\\s*classic)"
+        ],
         "minScreenWidthPx": 441
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=2",
@@ -151,7 +204,9 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.035
+          "outerStrokeFraction": 0.035,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "graphite",
@@ -160,17 +215,28 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_44.webp?v=2",
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.035
+          "outerStrokeFraction": 0.035,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch8_classic",
       "label": "Galaxy Watch8 Classic (46mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-L500*", "SM-L505*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*8\\s*classic"]
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-L500*",
+          "SM-L505*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*8\\s*classic"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=2",
       "screenFraction": 0.6753,
@@ -201,9 +267,17 @@
       "id": "xiaomi_watch_5",
       "label": "Xiaomi Watch 5",
       "match": {
-        "manufacturers": ["xiaomi"],
-        "models": ["M2501W1*", "M2502W1*", "Xiaomi Watch 5*"],
-        "displayNamePatterns": ["xiaomi\\s*watch\\s*5"]
+        "manufacturers": [
+          "xiaomi"
+        ],
+        "models": [
+          "M2501W1*",
+          "M2502W1*",
+          "Xiaomi Watch 5*"
+        ],
+        "displayNamePatterns": [
+          "xiaomi\\s*watch\\s*5"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/xiaomi_watch_5.webp?v=2",
       "screenFraction": 0.696,
@@ -217,17 +291,29 @@
           "url": "https://amoledwatchfaces.com/assets/frames/xiaomi_watch_5.webp?v=2",
           "screenFraction": 0.696,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.026
+          "outerStrokeFraction": 0.026,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "moto_watch_ultra",
       "label": "Moto Watch Ultra",
       "match": {
-        "manufacturers": ["motorola"],
-        "models": ["XT2647*", "moto watch ultra*", "Moto Watch Ultra*"],
-        "displayNamePatterns": ["moto\\s*watch\\s*ultra"]
+        "manufacturers": [
+          "motorola"
+        ],
+        "models": [
+          "XT2647*",
+          "moto watch ultra*",
+          "Moto Watch Ultra*"
+        ],
+        "displayNamePatterns": [
+          "moto\\s*watch\\s*ultra"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_black_beauty.webp?v=2",
       "screenFraction": 0.5167,
@@ -245,7 +331,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.006,
           "bandFade": true,
-          "bandFadePercent": 18
+          "bandFadePercent": 18,
+          "screenOverlay": true,
+          "screenOverlayPercent": 5
         },
         {
           "id": "mountain_view",
@@ -256,17 +344,27 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.006,
           "bandFade": true,
-          "bandFadePercent": 18
+          "bandFadePercent": 18,
+          "screenOverlay": true,
+          "screenOverlayPercent": 5
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 5
     },
     {
       "id": "galaxy_watch_ultra",
       "label": "Galaxy Watch Ultra (47mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-L705*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*ultra(?!\\s*2)"]
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-L705*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*ultra(?!\\s*2)"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/ultra_titanium_gray.webp?v=1",
       "screenFraction": 0.716,
@@ -315,9 +413,16 @@
       "id": "galaxy_watch6_40",
       "label": "Galaxy Watch6 (40mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R930*", "SM-R935*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*6(?!\\s*classic)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R930*",
+          "SM-R935*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*6(?!\\s*classic)"
+        ],
         "maxScreenWidthPx": 450
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=1",
@@ -332,7 +437,9 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=1",
           "screenFraction": 0.599,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.036
+          "outerStrokeFraction": 0.036,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "gold",
@@ -341,17 +448,28 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch6_gold_40.webp?v=1",
           "screenFraction": 0.599,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.036
+          "outerStrokeFraction": 0.036,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch6_44",
       "label": "Galaxy Watch6 (44mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R940*", "SM-R945*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*6(?!\\s*classic)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R940*",
+          "SM-R945*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*6(?!\\s*classic)"
+        ],
         "minScreenWidthPx": 451
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=1",
@@ -366,7 +484,9 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=1",
           "screenFraction": 0.67,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.033
+          "outerStrokeFraction": 0.033,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "silver",
@@ -375,17 +495,28 @@
           "url": "https://amoledwatchfaces.com/assets/frames/watch6_silver_44.webp?v=1",
           "screenFraction": 0.67,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.033
+          "outerStrokeFraction": 0.033,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch6_classic_43",
       "label": "Galaxy Watch6 Classic (43mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R950*", "SM-R955*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*6\\s*classic"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R950*",
+          "SM-R955*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*6\\s*classic"
+        ],
         "maxScreenWidthPx": 450
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_43.webp?v=1",
@@ -417,9 +548,16 @@
       "id": "galaxy_watch6_classic_47",
       "label": "Galaxy Watch6 Classic (47mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R960*", "SM-R965*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*6\\s*classic"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R960*",
+          "SM-R965*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*6\\s*classic"
+        ],
         "minScreenWidthPx": 451
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_47.webp?v=1",
@@ -442,9 +580,16 @@
       "id": "galaxy_watch5_40",
       "label": "Galaxy Watch5 (40mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R900*", "SM-R905*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*5(?!\\s*pro)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R900*",
+          "SM-R905*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*5(?!\\s*pro)"
+        ],
         "maxScreenWidthPx": 420
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch5_graphite_40.webp?v=1",
@@ -463,7 +608,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.028,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "silver",
@@ -474,17 +621,28 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.028,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch5_44",
       "label": "Galaxy Watch5 (44mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R910*", "SM-R915*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*5(?!\\s*pro)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R910*",
+          "SM-R915*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*5(?!\\s*pro)"
+        ],
         "minScreenWidthPx": 421
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch5_graphite_44.webp?v=1",
@@ -503,7 +661,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.036,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "sapphire",
@@ -514,17 +674,28 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.036,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch5_pro",
       "label": "Galaxy Watch5 Pro (45mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R920*", "SM-R925*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*5\\s*pro"]
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R920*",
+          "SM-R925*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*5\\s*pro"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch5pro_black_titanium.webp?v=1",
       "screenFraction": 0.661,
@@ -542,7 +713,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.025,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "gray_titanium",
@@ -553,17 +726,29 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.025,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch4_40",
       "label": "Galaxy Watch4 (40mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R860*", "SM-R861*", "SM-R865*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*(4(?!\\s*classic)|fe)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R860*",
+          "SM-R861*",
+          "SM-R865*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*(4(?!\\s*classic)|fe)"
+        ],
         "maxScreenWidthPx": 420
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch4_black_40.webp?v=1",
@@ -582,7 +767,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.056,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "silver",
@@ -593,17 +780,28 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.056,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch4_44",
       "label": "Galaxy Watch4 (44mm)",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R870*", "SM-R875*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*4(?!\\s*classic)"],
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R870*",
+          "SM-R875*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*4(?!\\s*classic)"
+        ],
         "minScreenWidthPx": 421
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch4_black_44.webp?v=1",
@@ -622,7 +820,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.062,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "green",
@@ -633,7 +833,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.062,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "silver",
@@ -644,17 +846,30 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.062,
           "bandFade": true,
-          "bandFadePercent": 10
+          "bandFadePercent": 10,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     },
     {
       "id": "galaxy_watch4_classic",
       "label": "Galaxy Watch4 Classic",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": ["SM-R880*", "SM-R885*", "SM-R890*", "SM-R895*"],
-        "displayNamePatterns": ["galaxy\\s*watch\\s*4\\s*classic"]
+        "manufacturers": [
+          "samsung"
+        ],
+        "models": [
+          "SM-R880*",
+          "SM-R885*",
+          "SM-R890*",
+          "SM-R895*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch\\s*4\\s*classic"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch4_classic_black.webp?v=1",
       "screenFraction": 0.608,
@@ -691,12 +906,20 @@
       "id": "galaxy_watch7",
       "label": "Galaxy Watch7",
       "match": {
-        "manufacturers": ["samsung"],
-        "models": [
-          "SM-L300*", "SM-L305*", "SM-L310*", "SM-L315*",
-          "SM-L*", "SM-R*"
+        "manufacturers": [
+          "samsung"
         ],
-        "displayNamePatterns": ["galaxy\\s*watch"]
+        "models": [
+          "SM-L300*",
+          "SM-L305*",
+          "SM-L310*",
+          "SM-L315*",
+          "SM-L*",
+          "SM-R*"
+        ],
+        "displayNamePatterns": [
+          "galaxy\\s*watch"
+        ]
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch7_green.webp?v=2",
       "screenFraction": 0.713,
@@ -714,7 +937,9 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.036,
           "bandFade": true,
-          "bandFadePercent": 6
+          "bandFadePercent": 6,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         },
         {
           "id": "silver",
@@ -725,9 +950,13 @@
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.036,
           "bandFade": true,
-          "bandFadePercent": 6
+          "bandFadePercent": 6,
+          "screenOverlay": true,
+          "screenOverlayPercent": 2
         }
-      ]
+      ],
+      "screenOverlay": true,
+      "screenOverlayPercent": 2
     }
   ]
 }
