@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -425,7 +425,7 @@
         ],
         "maxScreenWidthPx": 450
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=1",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=2",
       "screenFraction": 0.599,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.036,
@@ -434,27 +434,33 @@
           "id": "graphite",
           "label": "Graphite",
           "swatchColor": "#3C4047",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_40.webp?v=2",
           "screenFraction": 0.599,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.036,
           "screenOverlay": true,
-          "screenOverlayPercent": 2
+          "screenOverlayPercent": 2,
+          "bandFade": true,
+          "bandFadePercent": 12
         },
         {
           "id": "gold",
           "label": "Gold",
           "swatchColor": "#DFC6A2",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch6_gold_40.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_gold_40.webp?v=2",
           "screenFraction": 0.599,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.036,
           "screenOverlay": true,
-          "screenOverlayPercent": 2
+          "screenOverlayPercent": 2,
+          "bandFade": true,
+          "bandFadePercent": 12
         }
       ],
       "screenOverlay": true,
-      "screenOverlayPercent": 2
+      "screenOverlayPercent": 2,
+      "bandFade": true,
+      "bandFadePercent": 12
     },
     {
       "id": "galaxy_watch6_44",
@@ -472,7 +478,7 @@
         ],
         "minScreenWidthPx": 451
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=1",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=2",
       "screenFraction": 0.67,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.033,
@@ -481,27 +487,33 @@
           "id": "graphite",
           "label": "Graphite",
           "swatchColor": "#3C4047",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_graphite_44.webp?v=2",
           "screenFraction": 0.67,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.033,
           "screenOverlay": true,
-          "screenOverlayPercent": 2
+          "screenOverlayPercent": 2,
+          "bandFade": true,
+          "bandFadePercent": 12
         },
         {
           "id": "silver",
           "label": "Silver",
           "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch6_silver_44.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_silver_44.webp?v=2",
           "screenFraction": 0.67,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.033,
           "screenOverlay": true,
-          "screenOverlayPercent": 2
+          "screenOverlayPercent": 2,
+          "bandFade": true,
+          "bandFadePercent": 12
         }
       ],
       "screenOverlay": true,
-      "screenOverlayPercent": 2
+      "screenOverlayPercent": 2,
+      "bandFade": true,
+      "bandFadePercent": 12
     },
     {
       "id": "galaxy_watch6_classic_43",
@@ -519,7 +531,7 @@
         ],
         "maxScreenWidthPx": 450
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_43.webp?v=1",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_43.webp?v=2",
       "screenFraction": 0.595,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.006,
@@ -528,21 +540,27 @@
           "id": "black",
           "label": "Black",
           "swatchColor": "#2A2D32",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_43.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_43.webp?v=2",
           "screenFraction": 0.595,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.006
+          "outerStrokeFraction": 0.006,
+          "bandFade": true,
+          "bandFadePercent": 12
         },
         {
           "id": "silver",
           "label": "Silver",
           "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_silver_43.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_silver_43.webp?v=2",
           "screenFraction": 0.595,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.006
+          "outerStrokeFraction": 0.006,
+          "bandFade": true,
+          "bandFadePercent": 12
         }
-      ]
+      ],
+      "bandFade": true,
+      "bandFadePercent": 12
     },
     {
       "id": "galaxy_watch6_classic_47",
@@ -560,7 +578,7 @@
         ],
         "minScreenWidthPx": 451
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_47.webp?v=1",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_47.webp?v=2",
       "screenFraction": 0.661,
       "outerStrokeColor": "#111111",
       "outerStrokeFraction": 0.006,
@@ -569,12 +587,16 @@
           "id": "black",
           "label": "Black",
           "swatchColor": "#2A2D32",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_47.webp?v=1",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch6_classic_black_47.webp?v=2",
           "screenFraction": 0.661,
           "outerStrokeColor": "#111111",
-          "outerStrokeFraction": 0.006
+          "outerStrokeFraction": 0.006,
+          "bandFade": true,
+          "bandFadePercent": 12
         }
-      ]
+      ],
+      "bandFade": true,
+      "bandFadePercent": 12
     },
     {
       "id": "galaxy_watch5_40",
