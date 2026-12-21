@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -218,6 +218,39 @@
           "screenFraction": 0.696,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.026
+        }
+      ]
+    },
+    {
+      "id": "moto_watch_ultra",
+      "label": "Moto Watch Ultra",
+      "match": {
+        "manufacturers": ["motorola"],
+        "models": ["XT2647*", "moto watch ultra*", "Moto Watch Ultra*"],
+        "displayNamePatterns": ["moto\\s*watch\\s*ultra"]
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_black_beauty.webp?v=1",
+      "screenFraction": 0.5962,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.006,
+      "variants": [
+        {
+          "id": "black_beauty",
+          "label": "Black Beauty",
+          "swatchColor": "#242629",
+          "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_black_beauty.webp?v=1",
+          "screenFraction": 0.5962,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
+        },
+        {
+          "id": "mountain_view",
+          "label": "Mountain View",
+          "swatchColor": "#7A8C84",
+          "url": "https://amoledwatchfaces.com/assets/frames/moto_watch_ultra_mountain_view.webp?v=1",
+          "screenFraction": 0.5962,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.006
         }
       ]
     }
