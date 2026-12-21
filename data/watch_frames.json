@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -93,6 +93,107 @@
           "screenFraction": 0.7234,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.032
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch8_40",
+      "label": "Galaxy Watch8 (40mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-L320*", "SM-L325*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*8(?!\\s*classic)"],
+        "maxScreenWidthPx": 440
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=1",
+      "screenFraction": 0.7234,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.038,
+      "variants": [
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "swatchColor": "#3C4047",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_40.webp?v=1",
+          "screenFraction": 0.7234,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.038
+        },
+        {
+          "id": "silver",
+          "label": "Silver",
+          "swatchColor": "#D6D8DC",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_40.webp?v=1",
+          "screenFraction": 0.7234,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.038
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch8_44",
+      "label": "Galaxy Watch8 (44mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-L330*", "SM-L335*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*8(?!\\s*classic)"],
+        "minScreenWidthPx": 441
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=1",
+      "screenFraction": 0.7234,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.035,
+      "variants": [
+        {
+          "id": "silver",
+          "label": "Silver",
+          "swatchColor": "#D6D8DC",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_silver_44.webp?v=1",
+          "screenFraction": 0.7234,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.035
+        },
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "swatchColor": "#3C4047",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_graphite_44.webp?v=1",
+          "screenFraction": 0.7234,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.035
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch8_classic",
+      "label": "Galaxy Watch8 Classic (46mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-L500*", "SM-L505*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*8\\s*classic"]
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=1",
+      "screenFraction": 0.6753,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.015,
+      "variants": [
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#2A2D32",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_black.webp?v=1",
+          "screenFraction": 0.6753,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.015
+        },
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#EAECEF",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch8_classic_white.webp?v=1",
+          "screenFraction": 0.6753,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.015
         }
       ]
     }
