@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -433,14 +433,131 @@
       ]
     },
     {
+      "id": "galaxy_watch5_40",
+      "label": "Galaxy Watch5 (40mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-R900*", "SM-R905*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*5(?!\\s*pro)"],
+        "maxScreenWidthPx": 420
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch5_graphite_40.webp?v=1",
+      "screenFraction": 0.638,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.028,
+      "bandFade": true,
+      "bandFadePercent": 10,
+      "variants": [
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "swatchColor": "#3C4047",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch5_graphite_40.webp?v=1",
+          "screenFraction": 0.638,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.028,
+          "bandFade": true,
+          "bandFadePercent": 10
+        },
+        {
+          "id": "silver",
+          "label": "Silver",
+          "swatchColor": "#D6D8DC",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch5_silver_40.webp?v=1",
+          "screenFraction": 0.638,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.028,
+          "bandFade": true,
+          "bandFadePercent": 10
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch5_44",
+      "label": "Galaxy Watch5 (44mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-R910*", "SM-R915*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*5(?!\\s*pro)"],
+        "minScreenWidthPx": 421
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch5_graphite_44.webp?v=1",
+      "screenFraction": 0.655,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.036,
+      "bandFade": true,
+      "bandFadePercent": 10,
+      "variants": [
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "swatchColor": "#3C4047",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch5_graphite_44.webp?v=1",
+          "screenFraction": 0.655,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.036,
+          "bandFade": true,
+          "bandFadePercent": 10
+        },
+        {
+          "id": "sapphire",
+          "label": "Sapphire",
+          "swatchColor": "#4A6582",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch5_sapphire_44.webp?v=1",
+          "screenFraction": 0.655,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.036,
+          "bandFade": true,
+          "bandFadePercent": 10
+        }
+      ]
+    },
+    {
+      "id": "galaxy_watch5_pro",
+      "label": "Galaxy Watch5 Pro (45mm)",
+      "match": {
+        "manufacturers": ["samsung"],
+        "models": ["SM-R920*", "SM-R925*"],
+        "displayNamePatterns": ["galaxy\\s*watch\\s*5\\s*pro"]
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/watch5pro_black_titanium.webp?v=1",
+      "screenFraction": 0.661,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.025,
+      "bandFade": true,
+      "bandFadePercent": 10,
+      "variants": [
+        {
+          "id": "black_titanium",
+          "label": "Black Titanium",
+          "swatchColor": "#2B2D30",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch5pro_black_titanium.webp?v=1",
+          "screenFraction": 0.661,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.025,
+          "bandFade": true,
+          "bandFadePercent": 10
+        },
+        {
+          "id": "gray_titanium",
+          "label": "Gray Titanium",
+          "swatchColor": "#7C8086",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch5pro_gray_titanium.webp?v=1",
+          "screenFraction": 0.661,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.025,
+          "bandFade": true,
+          "bandFadePercent": 10
+        }
+      ]
+    },
+    {
       "id": "galaxy_watch7",
       "label": "Galaxy Watch7",
       "match": {
         "manufacturers": ["samsung"],
         "models": [
           "SM-L300*", "SM-L305*", "SM-L310*", "SM-L315*",
-          "SM-R900*", "SM-R905*", "SM-R910*", "SM-R915*",
-          "SM-R920*", "SM-R925*",
           "SM-R860*", "SM-R861*", "SM-R865*", "SM-R870*", "SM-R875*",
           "SM-L*", "SM-R*"
         ],
