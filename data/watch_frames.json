@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -194,6 +194,30 @@
           "screenFraction": 0.6753,
           "outerStrokeColor": "#111111",
           "outerStrokeFraction": 0.015
+        }
+      ]
+    },
+    {
+      "id": "xiaomi_watch_5",
+      "label": "Xiaomi Watch 5",
+      "match": {
+        "manufacturers": ["xiaomi"],
+        "models": ["M2501W1*", "M2502W1*", "Xiaomi Watch 5*"],
+        "displayNamePatterns": ["xiaomi\\s*watch\\s*5"]
+      },
+      "url": "https://amoledwatchfaces.com/assets/frames/xiaomi_watch_5.webp?v=1",
+      "screenFraction": 0.696,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.026,
+      "variants": [
+        {
+          "id": "silver",
+          "label": "Stainless Steel",
+          "swatchColor": "#C8CCD2",
+          "url": "https://amoledwatchfaces.com/assets/frames/xiaomi_watch_5.webp?v=1",
+          "screenFraction": 0.696,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.026
         }
       ]
     }
