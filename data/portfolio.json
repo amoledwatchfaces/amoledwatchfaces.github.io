@@ -211,9 +211,9 @@
         "releaseDate": "Aug 26, 2026",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Sleek, highly customizable watch face. Inspired by Galaxy Watch Ultra 2 Analog.",
-        "onSale": false,
-        "discount": 0.3,
-        "saleEndTime": 1792799999,
+        "onSale": true,
+        "discount": 0.4,
+        "saleEndTime": 1798502399,
         "version": "1.0.8"
     },
     {
@@ -332,7 +332,7 @@
         "releaseDate": "May 11, 2026",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Sleek analog watch face featuring dynamic date rings and custom complications.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797811199,
         "version": "1.0.4"
