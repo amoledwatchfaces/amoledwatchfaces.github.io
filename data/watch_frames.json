@@ -50,7 +50,23 @@
         "minScreenWidthPx": 441
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=2",
-      "screenFraction": 0.7234
+      "screenFraction": 0.7234,
+      "variants": [
+        {
+          "id": "silver",
+          "label": "Silver",
+          "swatchColor": "#D6D8DC",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=2",
+          "screenFraction": 0.7234
+        },
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "swatchColor": "#3C4047",
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_44.webp?v=1",
+          "screenFraction": 0.7234
+        }
+      ]
     }
   ]
 }
