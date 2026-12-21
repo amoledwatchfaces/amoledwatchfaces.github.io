@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "frames": [
     {
       "id": "galaxy_watch_ultra2",
@@ -38,7 +38,9 @@
         "maxScreenWidthPx": 440
       },
       "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_40.webp?v=2",
-      "screenFraction": 0.7234
+      "screenFraction": 0.7234,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.021
     },
     {
       "id": "galaxy_watch9_44",
@@ -49,22 +51,28 @@
         "displayNamePatterns": ["galaxy\\s*watch\\s*9"],
         "minScreenWidthPx": 441
       },
-      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=3",
+      "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=4",
       "screenFraction": 0.7234,
+      "outerStrokeColor": "#111111",
+      "outerStrokeFraction": 0.018,
       "variants": [
         {
           "id": "silver",
           "label": "Silver",
           "swatchColor": "#D6D8DC",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=3",
-          "screenFraction": 0.7234
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_silver_44.webp?v=4",
+          "screenFraction": 0.7234,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.018
         },
         {
           "id": "graphite",
           "label": "Graphite",
           "swatchColor": "#3C4047",
-          "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_44.webp?v=1",
-          "screenFraction": 0.7234
+          "url": "https://amoledwatchfaces.com/assets/frames/watch9_graphite_44.webp?v=2",
+          "screenFraction": 0.7234,
+          "outerStrokeColor": "#111111",
+          "outerStrokeFraction": 0.018
         }
       ]
     }
