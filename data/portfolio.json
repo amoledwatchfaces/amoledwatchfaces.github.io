@@ -272,9 +272,9 @@
         "releaseDate": "Jul 3, 2026",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Circular layout with 8 customizable complications. Simple, clean, and effective.",
-        "onSale": false,
-        "discount": 1,
-        "saleEndTime": 1792799999,
+        "onSale": true,
+        "discount": 0.4,
+        "saleEndTime": 1798588799,
         "version": "1.0.6"
     },
     {
@@ -730,9 +730,9 @@
         "releaseDate": "Jun 8, 2025",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Inspired by Nature. A unique, colorful, and customizable watch face.",
-        "onSale": false,
-        "discount": 0.3,
-        "saleEndTime": 1792799999,
+        "onSale": true,
+        "discount": 0.4,
+        "saleEndTime": 1798588799,
         "version": "1.0.8"
     },
     {
@@ -850,7 +850,7 @@
         "releaseDate": "Apr 9, 2025",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Own-designed LCD digital clock font plus many color and style customizations.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797897599,
         "version": "1.1.0"
@@ -870,9 +870,9 @@
         "releaseDate": "Apr 2, 2025",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "A unique and customizable watch face which rotates its layout every minute.",
-        "onSale": false,
-        "discount": 0.3,
-        "saleEndTime": 1792799999,
+        "onSale": true,
+        "discount": 0.4,
+        "saleEndTime": 1798588799,
         "version": "1.0.8"
     },
     {
@@ -1069,7 +1069,7 @@
         "releaseDate": "Dec 16, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Track current weather and 10-hour forecasts in a minimal analog design.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797897599,
         "version": "1.0.6"
@@ -1149,7 +1149,7 @@
         "releaseDate": "Oct 27, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Analog watch face with customizable themes, watch hands, and complications.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797897599,
         "version": "1.1.5"
@@ -1209,7 +1209,7 @@
         "releaseDate": "Sep 15, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Your personal information hub with 6 customizable complications & many themes.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797897599,
         "version": "1.0.7"
@@ -1921,9 +1921,9 @@
         "releaseDate": "Oct 11, 2023",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "7 custom complications. Battery Friendly. Hybrid design. Multiple themes.",
-        "onSale": false,
-        "discount": 1,
-        "saleEndTime": 1792799999,
+        "onSale": true,
+        "discount": 0.4,
+        "saleEndTime": 1798588799,
         "version": "1.1.10"
     },
     {
