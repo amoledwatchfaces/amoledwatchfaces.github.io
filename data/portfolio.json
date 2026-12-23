@@ -279,7 +279,7 @@
     },
     {
         "id": "zenith",
-        "appName": "Zenith",
+        "appName": "Native",
         "packageName": "com.amoledwatchfaces.zenith",
         "isWatchFace": true,
         "isAvailable": true,
