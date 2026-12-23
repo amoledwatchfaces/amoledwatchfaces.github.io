@@ -2,6 +2,15 @@
     "updates": [
         {
             "id": "zenith",
+            "version": "1.1.1",
+            "date": "Dec 23, 2026",
+            "timestamp": 1798024965,
+            "changes": [
+                "adjusted weather info (uv + chance of rain)"
+            ]
+        },
+        {
+            "id": "zenith",
             "version": "1.1.0",
             "date": "Dec 23, 2026",
             "timestamp": 1798013536,
