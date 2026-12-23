@@ -1,6 +1,15 @@
 {
     "updates": [
         {
+            "id": "zenith",
+            "version": "1.1.0",
+            "date": "Dec 23, 2026",
+            "timestamp": 1798013536,
+            "changes": [
+                "replaced extended weather info toggle with weather info list configuration (condition + uv + chance of rain, condition, uv + change of rain)"
+            ]
+        },
+        {
             "id": "utility",
             "version": "1.0.5",
             "date": "Dec 20, 2026",
