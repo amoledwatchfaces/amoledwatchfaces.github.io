@@ -1941,7 +1941,7 @@
         "releaseDate": "Oct 3, 2023",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "2nd edition of our React design. Modern, battery friendly and customizable!",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797983999,
         "version": "1.1.7"
@@ -1961,9 +1961,9 @@
         "releaseDate": "Sep 24, 2023",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Modular design. Optional time font settings. Battery friendly & pixel perfect.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1792799999,
+        "onSale": true,
+        "discount": 0.4,
+        "saleEndTime": 1798675199,
         "version": "1.1.8"
     },
     {
@@ -2101,7 +2101,7 @@
         "releaseDate": "Jul 2, 2023",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Pride Month watch face. With LGBTQ+ Rainbow Flags and Symbols. Battery friendly.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1797983999,
         "version": "1.0.10"
@@ -2141,9 +2141,9 @@
         "releaseDate": "Jun 5, 2023",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "2nd edition of Material You watch face. /W two progress bars & mesh backgrounds.",
-        "onSale": false,
+        "onSale": true,
         "discount": 0.4,
-        "saleEndTime": 1792799999,
+        "saleEndTime": 1798675199,
         "version": "1.1.10"
     },
     {
