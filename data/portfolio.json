@@ -288,14 +288,14 @@
         "hasWeather": true,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "iQBYaocqSwkTLHKrzzcLxkwFtQL27fnDA3a5/vF3ECs=:MS4wLjA=",
+        "pushToken": "4/3XRlHg6w/x+nwibS7E0ohnccu9MO7x5o3SqH/U2HA=:MS4wLjA=",
         "releaseDate": "Jun 10, 2026",
         "lastUpdated": "Dec 23, 2026",
         "shortDescription": "7 custom complication slots, weather, gradient progress bars and more.",
         "onSale": false,
         "discount": 0.4,
         "saleEndTime": 1795651199,
-        "version": "1.1.0"
+        "version": "1.1.1"
     },
     {
         "id": "gravity",
