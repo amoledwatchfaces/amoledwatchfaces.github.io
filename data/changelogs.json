@@ -2,6 +2,15 @@
     "updates": [
         {
             "id": "landscapes",
+            "version": "1.0.4",
+            "date": "Dec 24, 2026",
+            "timestamp": 1798140908,
+            "changes": [
+                "dual batteries layout fix 3"
+            ]
+        },
+        {
+            "id": "landscapes",
             "version": "1.0.3",
             "date": "Dec 24, 2026",
             "timestamp": 1798140835,
