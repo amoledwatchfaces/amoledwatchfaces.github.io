@@ -4,7 +4,7 @@
             "id": "landscapes",
             "version": "1.0.3",
             "date": "Dec 24, 2026",
-            "timestamp": 1798106924,
+            "timestamp": 1798106937,
             "changes": [
                 "fixed wrong icon scaling in combined batteries layout (Phone Battery Complication)"
             ]
