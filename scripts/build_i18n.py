@@ -35,9 +35,9 @@ PAGES = [
 PAGE_METADATA = {
     "index.html": {
         "en": {
-            "title": "amoledwatchfaces™ | 210+ Watch Faces for Wear OS",
+            "title": "amoledwatchfaces™ | Watch Faces for Wear OS",
             "desc": "Discover 210+ high-resolution, battery-friendly Wear OS watch faces built with Watch Face Format. Try free for 30 min or unlock all with Watch Face Catalog & All-Access Pass.",
-            "og_title": "amoledwatchfaces™ | 210+ Watch Faces for Wear OS",
+            "og_title": "amoledwatchfaces™ | Watch Faces for Wear OS",
             "og_desc": "Discover 210+ high-resolution, battery-friendly Wear OS watch faces built with Watch Face Format. Try free for 30 min or unlock all with Watch Face Catalog & All-Access Pass."
         },
         "de": {
