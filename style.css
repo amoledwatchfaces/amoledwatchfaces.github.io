@@ -3822,34 +3822,29 @@ a.giveaway-icon-wrap:hover {
   line-height: 1.6;
 }
 
-.btn-try-catalog {
+.wf-trial-chip {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   gap: 5px;
-  height: 40px;
-  padding: 0 13px;
-  border-radius: 8px;
-  background: var(--surface-container-high);
-  border: 1px solid var(--outline-variant);
-  color: var(--on-surface);
-  font-size: 0.85rem;
-  font-weight: 600;
+  padding-left: 5px;
   text-decoration: none;
-  white-space: nowrap;
-  transition: border-color 0.2s var(--ease), background 0.2s var(--ease), color 0.2s var(--ease), transform 0.2s var(--ease);
+  cursor: pointer;
+  transition: transform 0.18s var(--ease), filter 0.18s var(--ease);
 }
 
-.btn-try-catalog svg {
-  color: var(--primary);
+.wf-trial-chip-icon {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
 }
 
-.btn-try-catalog:hover {
-  border-color: var(--primary);
-  background: color-mix(in srgb, var(--primary-container) 35%, var(--surface-container-high));
-  color: var(--on-surface);
-  text-decoration: none;
+.wf-trial-chip:hover {
   transform: translateY(-1px);
+  filter: brightness(1.12);
+  text-decoration: none;
 }
 
 @media (max-width: 860px) {
