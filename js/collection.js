@@ -161,6 +161,15 @@ function createCardElement(item) {
           <img src="/assets/google-play-badge.svg" alt="Get it on Google Play" width="135" height="40" loading="lazy" decoding="async" />
         </a>`.trim());
   }
+  if (item.isTrialEnabled && item.isWatchFace !== false) {
+    const tryLabel = window.i18n ? window.i18n.t('catalog_page.try_btn', 'Try') : 'Try';
+    const tryTitle = window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App';
+    badgesList.push(`
+        <a href="catalog?wf=${encodeURIComponent(item.id)}" class="btn-try-catalog" title="${tryTitle}" aria-label="${tryTitle}">
+          <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="16px" fill="currentColor" aria-hidden="true"><path d="M320-200v-560l440 280-440 280Z"/></svg>
+          <span>${tryLabel}</span>
+        </a>`.trim());
+  }
   if (isGithub) {
     badgesList.push(`
         <a href="${escapeHtml(item.githubLink)}" target="_blank" rel="noopener" class="github-badge">
@@ -170,9 +179,6 @@ function createCardElement(item) {
 
   const openSourceHtml = item.isOpenSource
     ? `<span class="badge-pill badge-opensource">${window.i18n ? window.i18n.t('apps_page.badge_opensource', 'Open Source') : 'Open Source'}</span>`
-    : '';
-  const trialLinkHtml = item.isTrialEnabled && item.isWatchFace !== false
-    ? `<a href="catalog?wf=${encodeURIComponent(item.id)}" class="badge-pill wf-trial-link" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}">${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</a>`
     : '';
 
   card.innerHTML = `
@@ -187,7 +193,6 @@ function createCardElement(item) {
           </a>
         </h3>
         <div class="collection-badges">
-          ${trialLinkHtml}
           ${openSourceHtml}
           ${item.isFree
             ? `<span class="badge-pill">${window.i18n ? window.i18n.t('apps_page.badge_free', 'Free') : 'Free'}</span>`

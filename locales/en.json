@@ -330,6 +330,7 @@
     "faq4_q": "Are Wear OS complication apps included in All-Access Pass?",
     "faq4_a": "All-Access Pass covers all 210+ paid amoledwatchfaces™ watch faces and future watch face releases. Standalone Wear OS complication apps (like Weather Complications or Health Services Plugin) are sold separately on Google Play.",
     "faq5_q": "My watch runs Wear OS 4 or 5 — can I still use Watch Face Catalog?",
-    "faq5_a": "Yes! You can use the phone app to browse the entire collection, filter by style, track live sales and BOGO deals, and open any watch face directly on Google Play to install it the standard way."
+    "faq5_a": "Yes! You can use the phone app to browse the entire collection, filter by style, track live sales and BOGO deals, and open any watch face directly on Google Play to install it the standard way.",
+    "try_btn": "Try"
   }
 }
