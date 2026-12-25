@@ -137,6 +137,141 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://amoledwatchfaces.com/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/de/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/es/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/fr/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/it/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/ko/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/pl/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/pt/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://amoledwatchfaces.com/sk/catalog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/catalog" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://amoledwatchfaces.com/de/catalog" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://amoledwatchfaces.com/es/catalog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://amoledwatchfaces.com/fr/catalog" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://amoledwatchfaces.com/it/catalog" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://amoledwatchfaces.com/ko/catalog" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://amoledwatchfaces.com/pl/catalog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://amoledwatchfaces.com/pt/catalog" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://amoledwatchfaces.com/sk/catalog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://amoledwatchfaces.com/apps</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://amoledwatchfaces.com/apps" />
     <xhtml:link rel="alternate" hreflang="en" href="https://amoledwatchfaces.com/apps" />

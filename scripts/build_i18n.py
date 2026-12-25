@@ -22,6 +22,7 @@ TARGET_LANGUAGES = ["de", "es", "fr", "it", "ko", "pl", "pt", "sk"]
 
 PAGES = [
     {"file": "index.html", "slug": ""},
+    {"file": "catalog.html", "slug": "catalog"},
     {"file": "apps.html", "slug": "apps"},
     {"file": "bogo.html", "slug": "bogo"},
     {"file": "giveaways.html", "slug": "giveaways"},
@@ -34,10 +35,10 @@ PAGES = [
 PAGE_METADATA = {
     "index.html": {
         "en": {
-            "title": "amoledwatchfaces™ | Watch Faces for Wear OS",
-            "desc": "Discover high-resolution, battery-friendly Wear OS watch faces. Built in Android Studio using Watch Face Format with customizable complications.",
-            "og_title": "amoledwatchfaces™ | Watch Faces for Wear OS",
-            "og_desc": "Discover high-resolution, battery-friendly Wear OS watch faces. Built in Android Studio using Watch Face Format with customizable complications."
+            "title": "amoledwatchfaces™ | 210+ Watch Faces for Wear OS",
+            "desc": "Discover 210+ high-resolution, battery-friendly Wear OS watch faces built with Watch Face Format. Try free for 30 min or unlock all with Watch Face Catalog & All-Access Pass.",
+            "og_title": "amoledwatchfaces™ | 210+ Watch Faces for Wear OS",
+            "og_desc": "Discover 210+ high-resolution, battery-friendly Wear OS watch faces built with Watch Face Format. Try free for 30 min or unlock all with Watch Face Catalog & All-Access Pass."
         },
         "de": {
             "title": "amoledwatchfaces™ | Zifferblätter für Wear OS",
@@ -86,6 +87,62 @@ PAGE_METADATA = {
             "desc": "Ciferníky pre Wear OS s vysokým rozlíšením a šetrnosťou k batérii. Vytvorené v Android Studio s použitím Watch Face Format s prispôsobiteľnými komplikáciami.",
             "og_title": "amoledwatchfaces™ | Ciferníky pre Wear OS",
             "og_desc": "Ciferníky pre Wear OS s vysokým rozlíšením a šetrnosťou k batérii. Vytvorené v Android Studio s použitím Watch Face Format s prispôsobiteľnými komplikáciami."
+        }
+    },
+    "catalog.html": {
+        "en": {
+            "title": "Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor | amoledwatchfaces™",
+            "desc": "Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors, complications & shareable presets with the built-in Watch Face Editor.",
+            "og_title": "Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor",
+            "og_desc": "Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors & presets with the built-in Editor."
+        },
+        "de": {
+            "title": "Watch Face Catalog für Wear OS 6+ — Tests, All-Access Pass & Editor | amoledwatchfaces™",
+            "desc": "Teste 210+ Wear OS Zifferblätter 30 Min. kostenlos, schalte alle mit dem All-Access Pass frei oder gestalte Farben, Komplikationen & Presets im integrierten Editor.",
+            "og_title": "Watch Face Catalog für Wear OS 6+ — Tests, All-Access Pass & Editor",
+            "og_desc": "Teste 210+ Wear OS Zifferblätter 30 Min. kostenlos, schalte alle mit dem All-Access Pass frei oder gestalte Farben & Presets im Editor."
+        },
+        "es": {
+            "title": "Watch Face Catalog para Wear OS 6+ — Pruebas, All-Access Pass y Editor | amoledwatchfaces™",
+            "desc": "Prueba 210+ esferas Wear OS gratis durante 30 minutos, desbloquea todo con All-Access Pass o personaliza colores, complicaciones y presets en el Editor integrado.",
+            "og_title": "Watch Face Catalog para Wear OS 6+ — Pruebas, All-Access Pass y Editor",
+            "og_desc": "Prueba 210+ esferas Wear OS gratis durante 30 min, desbloquea todo con All-Access Pass o personaliza colores y presets en el Editor."
+        },
+        "fr": {
+            "title": "Watch Face Catalog pour Wear OS 6+ — Essais, All-Access Pass & Éditeur | amoledwatchfaces™",
+            "desc": "Essayez 210+ cadrans Wear OS 30 minutes gratuitement, débloquez tout avec All-Access Pass ou personnalisez couleurs, complications et presets dans l'Éditeur.",
+            "og_title": "Watch Face Catalog pour Wear OS 6+ — Essais, All-Access Pass & Éditeur",
+            "og_desc": "Essayez 210+ cadrans Wear OS 30 min gratuitement, débloquez tout avec All-Access Pass ou personnalisez couleurs et presets dans l'Éditeur."
+        },
+        "it": {
+            "title": "Watch Face Catalog per Wear OS 6+ — Prove, All-Access Pass ed Editor | amoledwatchfaces™",
+            "desc": "Prova 210+ quadranti Wear OS gratis per 30 minuti, sblocca tutto con All-Access Pass o personalizza colori, complicazioni e preset nell'Editor integrato.",
+            "og_title": "Watch Face Catalog per Wear OS 6+ — Prove, All-Access Pass ed Editor",
+            "og_desc": "Prova 210+ quadranti Wear OS gratis per 30 min, sblocca tutto con All-Access Pass o personalizza colori e preset nell'Editor."
+        },
+        "ko": {
+            "title": "Wear OS 6+ Watch Face Catalog — 30분 무료 체험, All-Access Pass 및 에디터 | amoledwatchfaces™",
+            "desc": "210개 이상의 Wear OS 워치 페이스를 30분 무료 체험하고 All-Access Pass로 모두 잠금 해제하거나 내장 에디터로 색상·컴플리케이션·프리셋을 맞춤 설정하세요.",
+            "og_title": "Wear OS 6+ Watch Face Catalog — 무료 체험, All-Access Pass 및 에디터",
+            "og_desc": "210+ Wear OS 워치 페이스 30분 무료 체험, All-Access Pass 및 커스텀 에디터."
+        },
+        "pl": {
+            "title": "Watch Face Catalog dla Wear OS 6+ — Testy, All-Access Pass i Edytor | amoledwatchfaces™",
+            "desc": "Testuj 210+ tarcz Wear OS przez 30 minut za darmo, odblokuj wszystko z All-Access Pass lub personalizuj kolory, komplikacje i presety w Edytorze.",
+            "og_title": "Watch Face Catalog dla Wear OS 6+ — Testy, All-Access Pass i Edytor",
+            "og_desc": "Testuj 210+ tarcz Wear OS przez 30 min za darmo, odblokuj wszystko z All-Access Pass lub twórz własne presety w Edytorze."
+        },
+        "pt": {
+            "title": "Watch Face Catalog para Wear OS 6+ — Testes, All-Access Pass e Editor | amoledwatchfaces™",
+            "desc": "Teste 210+ mostradores Wear OS grátis por 30 minutos, desbloqueie tudo com o All-Access Pass ou personalize cores, complicações e presets no Editor integrado.",
+            "og_title": "Watch Face Catalog para Wear OS 6+ — Testes, All-Access Pass e Editor",
+            "og_desc": "Teste 210+ mostradores Wear OS grátis por 30 min, desbloqueie tudo com o All-Access Pass ou personalize cores e presets no Editor."
+        },
+        "sk": {
+            "title": "Watch Face Catalog pre Wear OS 6+ — Trialy, All-Access Pass a Editor | amoledwatchfaces™",
+            "desc": "Vyskúšaj 210+ Wear OS ciferníkov na 30 minút zadarmo, odomkni celú kolekciu s All-Access Pass alebo uprav farby, komplikácie a presety vo vstavanom Editore.",
+            "og_title": "Watch Face Catalog pre Wear OS 6+ — Trialy, All-Access Pass a Editor",
+            "og_desc": "Vyskúšaj 210+ Wear OS ciferníkov na 30 minút zadarmo, odomkni všetko s All-Access Pass alebo uprav farby a presety v Editore."
         }
     },
     "apps.html": {
@@ -506,6 +563,62 @@ PAGE_KEYWORDS = {
         "pt": "mostrador de relógio, watchface, wear os, mostradores amoled, pixel watch, galaxy watch",
         "sk": "ciferník, watchface, wear os, amoled ciferníky, pixel watch, galaxy watch",
     },
+    "catalog.html": {
+        "en": {
+            "title": "Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor | amoledwatchfaces™",
+            "desc": "Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors, complications & shareable presets with the built-in Watch Face Editor.",
+            "og_title": "Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor",
+            "og_desc": "Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors & presets with the built-in Editor."
+        },
+        "de": {
+            "title": "Watch Face Catalog für Wear OS 6+ — Tests, All-Access Pass & Editor | amoledwatchfaces™",
+            "desc": "Teste 210+ Wear OS Zifferblätter 30 Min. kostenlos, schalte alle mit dem All-Access Pass frei oder gestalte Farben, Komplikationen & Presets im integrierten Editor.",
+            "og_title": "Watch Face Catalog für Wear OS 6+ — Tests, All-Access Pass & Editor",
+            "og_desc": "Teste 210+ Wear OS Zifferblätter 30 Min. kostenlos, schalte alle mit dem All-Access Pass frei oder gestalte Farben & Presets im Editor."
+        },
+        "es": {
+            "title": "Watch Face Catalog para Wear OS 6+ — Pruebas, All-Access Pass y Editor | amoledwatchfaces™",
+            "desc": "Prueba 210+ esferas Wear OS gratis durante 30 minutos, desbloquea todo con All-Access Pass o personaliza colores, complicaciones y presets en el Editor integrado.",
+            "og_title": "Watch Face Catalog para Wear OS 6+ — Pruebas, All-Access Pass y Editor",
+            "og_desc": "Prueba 210+ esferas Wear OS gratis durante 30 min, desbloquea todo con All-Access Pass o personaliza colores y presets en el Editor."
+        },
+        "fr": {
+            "title": "Watch Face Catalog pour Wear OS 6+ — Essais, All-Access Pass & Éditeur | amoledwatchfaces™",
+            "desc": "Essayez 210+ cadrans Wear OS 30 minutes gratuitement, débloquez tout avec All-Access Pass ou personnalisez couleurs, complications et presets dans l'Éditeur.",
+            "og_title": "Watch Face Catalog pour Wear OS 6+ — Essais, All-Access Pass & Éditeur",
+            "og_desc": "Essayez 210+ cadrans Wear OS 30 min gratuitement, débloquez tout avec All-Access Pass ou personnalisez couleurs et presets dans l'Éditeur."
+        },
+        "it": {
+            "title": "Watch Face Catalog per Wear OS 6+ — Prove, All-Access Pass ed Editor | amoledwatchfaces™",
+            "desc": "Prova 210+ quadranti Wear OS gratis per 30 minuti, sblocca tutto con All-Access Pass o personalizza colori, complicazioni e preset nell'Editor integrato.",
+            "og_title": "Watch Face Catalog per Wear OS 6+ — Prove, All-Access Pass ed Editor",
+            "og_desc": "Prova 210+ quadranti Wear OS gratis per 30 min, sblocca tutto con All-Access Pass o personalizza colori e preset nell'Editor."
+        },
+        "ko": {
+            "title": "Wear OS 6+ Watch Face Catalog — 30분 무료 체험, All-Access Pass 및 에디터 | amoledwatchfaces™",
+            "desc": "210개 이상의 Wear OS 워치 페이스를 30분 무료 체험하고 All-Access Pass로 모두 잠금 해제하거나 내장 에디터로 색상·컴플리케이션·프리셋을 맞춤 설정하세요.",
+            "og_title": "Wear OS 6+ Watch Face Catalog — 무료 체험, All-Access Pass 및 에디터",
+            "og_desc": "210+ Wear OS 워치 페이스 30분 무료 체험, All-Access Pass 및 커스텀 에디터."
+        },
+        "pl": {
+            "title": "Watch Face Catalog dla Wear OS 6+ — Testy, All-Access Pass i Edytor | amoledwatchfaces™",
+            "desc": "Testuj 210+ tarcz Wear OS przez 30 minut za darmo, odblokuj wszystko z All-Access Pass lub personalizuj kolory, komplikacje i presety w Edytorze.",
+            "og_title": "Watch Face Catalog dla Wear OS 6+ — Testy, All-Access Pass i Edytor",
+            "og_desc": "Testuj 210+ tarcz Wear OS przez 30 min za darmo, odblokuj wszystko z All-Access Pass lub twórz własne presety w Edytorze."
+        },
+        "pt": {
+            "title": "Watch Face Catalog para Wear OS 6+ — Testes, All-Access Pass e Editor | amoledwatchfaces™",
+            "desc": "Teste 210+ mostradores Wear OS grátis por 30 minutos, desbloqueie tudo com o All-Access Pass ou personalize cores, complicações e presets no Editor integrado.",
+            "og_title": "Watch Face Catalog para Wear OS 6+ — Testes, All-Access Pass e Editor",
+            "og_desc": "Teste 210+ mostradores Wear OS grátis por 30 min, desbloqueie tudo com o All-Access Pass ou personalize cores e presets no Editor."
+        },
+        "sk": {
+            "title": "Watch Face Catalog pre Wear OS 6+ — Trialy, All-Access Pass a Editor | amoledwatchfaces™",
+            "desc": "Vyskúšaj 210+ Wear OS ciferníkov na 30 minút zadarmo, odomkni celú kolekciu s All-Access Pass alebo uprav farby, komplikácie a presety vo vstavanom Editore.",
+            "og_title": "Watch Face Catalog pre Wear OS 6+ — Trialy, All-Access Pass a Editor",
+            "og_desc": "Vyskúšaj 210+ Wear OS ciferníkov na 30 minút zadarmo, odomkni všetko s All-Access Pass alebo uprav farby a presety v Editore."
+        }
+    },
     "apps.html": {
         "en": "wear os apps, wear os complications, watch face complications, weather complications, phone battery complication, favorite apps tile",
         "de": "wear os apps, wear os komplikationen, zifferblatt komplikationen, wetter komplikationen, handy akku komplikation, lieblings apps kachel",
@@ -716,6 +829,10 @@ FAQ_ITEMS = {
 }
 
 BREADCRUMB_NAMES = {
+    "catalog": {
+        "en": "Watch Face Catalog", "de": "Watch Face Catalog", "es": "Watch Face Catalog", "fr": "Watch Face Catalog",
+        "it": "Watch Face Catalog", "ko": "Watch Face Catalog", "pl": "Watch Face Catalog", "pt": "Watch Face Catalog", "sk": "Watch Face Catalog"
+    },
     "apps": {
         "en": "Apps", "de": "Apps", "es": "Aplicaciones", "fr": "Applications",
         "it": "Applicazioni", "ko": "애플리케이션", "pl": "Aplikacje", "pt": "Aplicações", "sk": "Aplikácie"
@@ -796,7 +913,55 @@ def generate_jsonld(slug, lang):
             ]
         })
 
-    if slug == "guide":
+    if slug == "catalog":
+        graph.append({
+            "@type": "SoftwareApplication",
+            "@id": f"{curr_url}#app",
+            "name": "Watch Face Catalog",
+            "operatingSystem": "Android, Wear OS 6+",
+            "applicationCategory": "PersonalizationApplication",
+            "url": curr_url,
+            "downloadUrl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog",
+            "image": f"{domain}/assets/catalog/og_banner.webp",
+            "description": PAGE_METADATA.get("catalog.html", {}).get(lang, {}).get("desc", ""),
+            "author": {"@id": f"{domain}/#organization"},
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD",
+                "description": "Free download with 30-minute Watch Face Push trials; optional All-Access Pass subscription."
+            },
+            "featureList": [
+                "30-minute free Wear OS 6+ Watch Face Push trials (up to 15/day)",
+                "All-Access Pass unlocking 210+ paid watch faces and early access releases",
+                "Custom Watch Face Editor with Color Wheel, Active & AOD preview, and persistent saved presets",
+                "Shareable .awfpreset.json preset files and minified battery-friendly WFF builds",
+                "Offline Recents cache of last 10 watch faces directly on Wear OS watch",
+                "Live Play Store sales, BOGO deals, favorites, and update notifications"
+            ]
+        })
+        try:
+            with open(LOCALES_DIR / f"{lang}.json", encoding="utf-8") as lf:
+                cp = json.load(lf).get("catalog_page", {})
+            cat_faqs = []
+            for idx in range(1, 6):
+                q = cp.get(f"faq{idx}_q")
+                a = cp.get(f"faq{idx}_a")
+                if q and a:
+                    cat_faqs.append({
+                        "@type": "Question",
+                        "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a}
+                    })
+            if cat_faqs:
+                graph.append({
+                    "@type": "FAQPage",
+                    "@id": f"{curr_url}#faq",
+                    "mainEntity": cat_faqs
+                })
+        except Exception:
+            pass
+    elif slug == "guide":
         faqs = FAQ_ITEMS.get(lang, FAQ_ITEMS["en"])
         faq_entities = []
         for item in faqs:
@@ -1281,6 +1446,7 @@ def build_sitemap():
 
     core_pages = [
         {"slug": "", "changefreq": "daily", "priority_en": "1.0", "priority_i18n": "0.9"},
+        {"slug": "catalog", "changefreq": "weekly", "priority_en": "0.95", "priority_i18n": "0.85"},
         {"slug": "apps", "changefreq": "weekly", "priority_en": "0.9", "priority_i18n": "0.8"},
         {"slug": "bogo", "changefreq": "weekly", "priority_en": "0.8", "priority_i18n": "0.7"},
         {"slug": "giveaways", "changefreq": "daily", "priority_en": "0.9", "priority_i18n": "0.8"},

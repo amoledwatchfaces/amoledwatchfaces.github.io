@@ -171,6 +171,9 @@ function createCardElement(item) {
   const openSourceHtml = item.isOpenSource
     ? `<span class="badge-pill badge-opensource">${window.i18n ? window.i18n.t('apps_page.badge_opensource', 'Open Source') : 'Open Source'}</span>`
     : '';
+  const trialLinkHtml = item.isTrialEnabled && item.isWatchFace !== false
+    ? `<a href="catalog?wf=${encodeURIComponent(item.id)}" class="badge-pill wf-trial-link" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}">${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</a>`
+    : '';
 
   card.innerHTML = `
     <a href="${primaryUrl}" target="_blank" rel="noopener" class="watch-preview-link" aria-label="${primaryAria}">
@@ -184,6 +187,7 @@ function createCardElement(item) {
           </a>
         </h3>
         <div class="collection-badges">
+          ${trialLinkHtml}
           ${openSourceHtml}
           ${item.isFree
             ? `<span class="badge-pill">${window.i18n ? window.i18n.t('apps_page.badge_free', 'Free') : 'Free'}</span>`
