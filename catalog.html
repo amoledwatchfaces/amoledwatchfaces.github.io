@@ -55,7 +55,7 @@
   <meta name="twitter:description" content="Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors & presets with the built-in Editor." />
   <meta name="twitter:image" content="https://amoledwatchfaces.com/assets/catalog/og_banner.webp" />
 
-  <link rel="stylesheet" href="/style.css?v=4.0" />
+  <link rel="stylesheet" href="/style.css?v=4.2" />
   <script>
     (function () {
       const savedTheme = localStorage.getItem('theme');
@@ -312,10 +312,12 @@
   <main class="catalog-main">
     <!-- Dynamic Deep-Link Target Card (shown when opened with ?wf=<id>) -->
     <div id="catalog-deeplink-card" class="card catalog-deeplink-card" style="display: none;">
-      <img id="deeplink-wf-icon" src="" alt="" width="76" height="76" class="deeplink-wf-icon" />
+      <img id="deeplink-wf-icon" src="" alt="" width="140" height="140" class="deeplink-wf-icon" />
       <div class="deeplink-wf-body">
-        <span class="badge-pill" data-i18n="catalog_page.deeplink_badge">Selected Watch Face</span>
-        <h2 id="deeplink-wf-name"></h2>
+        <div class="deeplink-wf-header">
+          <h2 id="deeplink-wf-name"></h2>
+          <span class="badge-pill" data-i18n="catalog_page.deeplink_badge">Selected Watch Face</span>
+        </div>
         <p id="deeplink-wf-desc"></p>
         <div class="links">
           <a id="deeplink-open-app" href="#" class="btn-primary-catalog" data-i18n="catalog_page.open_in_app">Open in Catalog App</a>

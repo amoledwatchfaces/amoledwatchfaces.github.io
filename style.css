@@ -3500,14 +3500,26 @@ a.giveaway-icon-wrap:hover {
 }
 
 .deeplink-wf-icon {
+  width: 140px;
+  height: 140px;
   border-radius: 50%;
+  border: 1px solid var(--outline);
+  object-fit: cover;
   flex-shrink: 0;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 8px 24px color-mix(in srgb, #000 24%, transparent);
+}
+
+.deeplink-wf-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
 }
 
 .deeplink-wf-body h2 {
-  margin: 6px 0 6px;
-  font-size: 1.35rem;
+  margin: 0;
+  font-size: 1.4rem;
 }
 
 .deeplink-wf-body p {
