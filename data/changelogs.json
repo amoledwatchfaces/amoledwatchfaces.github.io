@@ -4,7 +4,7 @@
             "id": "landscapes",
             "version": "1.0.5",
             "date": "Dec 26, 2026",
-            "timestamp": 1798302989,
+            "timestamp": 1798303005,
             "changes": [
                 "added localized strings.xml files"
             ]
