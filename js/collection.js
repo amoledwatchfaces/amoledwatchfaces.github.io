@@ -241,13 +241,21 @@ function render(isAppend = false) {
     const emptyTitle = window.i18n ? window.i18n.t('collection.empty_title', 'No watch faces found') : 'No watch faces found';
     let emptyDesc = `No results matching "<strong>${escapeHtml(searchQuery)}</strong>". Try checking for typos or clear your search.`;
     if (lang === 'sk') {
-      emptyDesc = `Žiadne výsledky pre výraz "<strong>${escapeHtml(searchQuery)}</strong>". Skúste skontrolovať preklepy alebo vymazať vyhľadávanie.`;
+      emptyDesc = `Žiadne výsledky pre výraz „<strong>${escapeHtml(searchQuery)}</strong>“. Skúste skontrolovať preklepy alebo vymazať vyhľadávanie.`;
     } else if (lang === 'de') {
       emptyDesc = `Keine Ergebnisse für „<strong>${escapeHtml(searchQuery)}</strong>“. Bitte überprüfe die Schreibweise oder setze die Suche zurück.`;
     } else if (lang === 'es') {
       emptyDesc = `No hay resultados para «<strong>${escapeHtml(searchQuery)}</strong>». Comprueba la ortografía o restablece la búsqueda.`;
+    } else if (lang === 'fr') {
+      emptyDesc = `Aucun résultat pour « <strong>${escapeHtml(searchQuery)}</strong> ». Vérifiez l'orthographe ou réinitialisez la recherche.`;
+    } else if (lang === 'it') {
+      emptyDesc = `Nessun risultato per «<strong>${escapeHtml(searchQuery)}</strong>». Controlla l'ortografia o azzera la ricerca.`;
+    } else if (lang === 'ko') {
+      emptyDesc = `“<strong>${escapeHtml(searchQuery)}</strong>”에 대한 검색 결과가 없습니다. 오타를 확인하거나 검색을 초기화해 주세요.`;
     } else if (lang === 'pl') {
       emptyDesc = `Brak wyników dla „<strong>${escapeHtml(searchQuery)}</strong>”. Sprawdź pisownię lub zresetuj wyszukiwanie.`;
+    } else if (lang === 'pt') {
+      emptyDesc = `Nenhum resultado para “<strong>${escapeHtml(searchQuery)}</strong>”. Verifique a ortografia ou limpe a busca.`;
     }
     const clearBtnText = window.i18n ? window.i18n.t('collection.clear_search', 'Clear search') : 'Clear search';
 
@@ -265,7 +273,11 @@ function render(isAppend = false) {
       if (lang === 'sk') countEl.textContent = '0 nájdených ciferníkov';
       else if (lang === 'de') countEl.textContent = '0 Zifferblätter gefunden';
       else if (lang === 'es') countEl.textContent = '0 esferas encontradas';
+      else if (lang === 'fr') countEl.textContent = '0 cadran trouvé';
+      else if (lang === 'it') countEl.textContent = '0 quadranti trovati';
+      else if (lang === 'ko') countEl.textContent = '검색된 워치 페이스 0개';
       else if (lang === 'pl') countEl.textContent = '0 znalezionych tarcz';
+      else if (lang === 'pt') countEl.textContent = '0 mostradores encontrados';
       else countEl.textContent = '0 watch faces found';
     }
     if (actionsContainer) {
@@ -327,8 +339,16 @@ function render(isAppend = false) {
       countEl.textContent = `${targetCount} von ${total} Zifferblättern angezeigt`;
     } else if (lang === 'es') {
       countEl.textContent = `Mostrando ${targetCount} de ${total} esferas`;
+    } else if (lang === 'fr') {
+      countEl.textContent = `Affichage de ${targetCount} sur ${total} cadrans`;
+    } else if (lang === 'it') {
+      countEl.textContent = `Visualizzati ${targetCount} di ${total} quadranti`;
+    } else if (lang === 'ko') {
+      countEl.textContent = `${total}개 중 ${targetCount}개 워치 페이스 표시 중`;
     } else if (lang === 'pl') {
       countEl.textContent = `Wyświetlanie ${targetCount} z ${total} tarcz`;
+    } else if (lang === 'pt') {
+      countEl.textContent = `Mostrando ${targetCount} de ${total} mostradores`;
     } else {
       countEl.textContent = `Showing ${targetCount} of ${total} watch faces`;
     }
