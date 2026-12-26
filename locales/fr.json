@@ -128,7 +128,20 @@
     "thanks_desc": "Votre soutien permet de continuer à développer des cadrans et utilitaires Wear OS performants et respectueux de la vie privée.",
     "developer_profile": "Profil développeur",
     "send_email": "Envoyer un e-mail",
-    "claim_email": "Réclamer l'offre par e-mail"
+    "claim_email": "Réclamer l'offre par e-mail",
+    "form_title": "Assistant rapide de demande BOGO",
+    "form_desc": "Sélectionnez votre achat et le cadran gratuit souhaité pour préparer un e-mail prérempli (joignez simplement votre reçu et envoyez).",
+    "label_purchased": "Cadran ou application acheté(e)",
+    "placeholder_purchased": "Sélectionnez votre achat...",
+    "label_free_choice": "Cadran gratuit souhaité",
+    "placeholder_free_choice": "Sélectionnez votre cadran gratuit...",
+    "label_order_id": "N° de commande Google Play (optionnel)",
+    "placeholder_order_id": "ex. GPA.1234-5678-9012-34567",
+    "excluded_note": "Remarque : {name} est la dernière sortie et n'est pas encore éligible au BOGO.",
+    "btn_open_email": "Ouvrir l'e-mail BOGO prérempli",
+    "btn_copy_email": "Copier le texte",
+    "btn_copied_email": "Copié !",
+    "error_select_both": "Veuillez sélectionner votre achat ainsi que le cadran gratuit souhaité."
   },
   "giveaways": {
     "title": "Codes Promo Gratuits (Giveaways)",
@@ -156,7 +169,10 @@
     "empty_badge": "Aucune promotion en cours",
     "empty_title": "Restez à l'écoute !",
     "empty_desc": "Aucune distribution de codes active pour le moment. Revenez bientôt pour découvrir de nouvelles offres !",
-    "btn_explore": "Découvrir les cadrans"
+    "btn_explore": "Découvrir les cadrans",
+    "post_claim_title": "Envie d'autres cadeaux et essais de 30 min ?",
+    "post_claim_catalog": "225+ cadrans dans Catalog App",
+    "post_claim_notify": "Activer les alertes concours"
   },
   "guide": {
     "title": "Comment installer les cadrans Wear OS",

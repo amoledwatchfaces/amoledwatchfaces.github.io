@@ -193,6 +193,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const copyBtnText = window.i18n ? window.i18n.t('giveaways.btn_copy', 'Copy Code') : 'Copy Code';
     const redeemBtnText = window.i18n ? window.i18n.t('giveaways.btn_redeem', 'Redeem on Google Play') : 'Redeem on Google Play';
     const claimNoteText = window.i18n ? window.i18n.t('giveaways.claim_note', 'Tap the button above to automatically apply this code on Google Play, or copy and paste it in the Play Store.') : 'Tap the button above to automatically apply this code on Google Play, or copy and paste it in the Play Store.';
+    const postClaimTitle = window.i18n ? window.i18n.t('giveaways.post_claim_title', 'Want more freebies & 30-min trials?') : 'Want more freebies & 30-min trials?';
+    const postClaimCatalog = window.i18n ? window.i18n.t('giveaways.post_claim_catalog', 'Try 225+ faces in Catalog App') : 'Try 225+ faces in Catalog App';
+    const postClaimNotify = window.i18n ? window.i18n.t('giveaways.post_claim_notify', 'Enable Giveaway Alerts') : 'Enable Giveaway Alerts';
+    const catalogUpsellUrl = 'https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog&referrer=utm_source%3Dwebsite%26utm_medium%3Dgiveaways_post_claim%26utm_campaign%3Dcatalog_app';
 
     const rawWatchFaceUrl = (giveaway.playStoreUrl && giveaway.playStoreUrl.includes('details?id='))
       ? giveaway.playStoreUrl
@@ -262,6 +266,22 @@ document.addEventListener('DOMContentLoaded', () => {
         </a>
 
         <p class="claim-note" data-i18n="giveaways.claim_note">${claimNoteText}</p>
+
+        <div class="giveaway-post-claim-cta">
+          <p class="giveaway-post-claim-title">${postClaimTitle}</p>
+          <div class="giveaway-post-claim-actions">
+            <a href="${catalogUpsellUrl}" target="_blank" rel="noopener" class="btn-post-claim-primary">
+              <img src="/assets/appIcons/catalog.webp" alt="" width="18" height="18" loading="lazy" decoding="async" />
+              <span>${postClaimCatalog}</span>
+            </a>
+            <button type="button" class="btn-post-claim-secondary js-enable-giveaway-alerts">
+              <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="16px" fill="currentColor" aria-hidden="true">
+                <path d="M160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v28q80 20 130 84.5T720-560v280h80v80H160Zm320-300Zm0 420q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80ZM320-280h320v-280q0-66-47-113t-113-47q-66 0-113 47t-47 113v280Z"/>
+              </svg>
+              <span>${postClaimNotify}</span>
+            </button>
+          </div>
+        </div>
       </div>
     `;
 
@@ -274,6 +294,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const redeemBtn = card.querySelector(`#btn-redeem-${giveaway.id}`);
     const invCount = card.querySelector(`#inventory-${giveaway.id}`);
     const badgeEl = card.querySelector(`#badge-${giveaway.id}`);
+    const alertsBtn = card.querySelector('.js-enable-giveaway-alerts');
+
+    if (alertsBtn) {
+      alertsBtn.addEventListener('click', () => {
+        const navNotifyBtn = document.getElementById('notify-toggle');
+        if (navNotifyBtn) navNotifyBtn.click();
+      });
+    }
 
     function renderRevealed(code, redeemUrl) {
       claimArea.style.display = 'none';

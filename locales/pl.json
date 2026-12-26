@@ -129,7 +129,20 @@
     "thanks_desc": "Twoje wsparcie umożliwia dalszy rozwój dbających o prywatność, wydajnych tarcz i narzędzi dla Wear OS.",
     "developer_profile": "Profil programisty",
     "send_email": "Wyślij e-mail",
-    "claim_email": "Odbierz BOGO przez e-mail"
+    "claim_email": "Odbierz BOGO przez e-mail",
+    "form_title": "Szybki kreator zgłoszenia BOGO",
+    "form_desc": "Wybierz zakupioną i wybraną darmową tarczę, aby utworzyć gotowego e-maila (wystarczy załączyć potwierdzenie zakupu i wysłać).",
+    "label_purchased": "Zakupiona tarcza lub aplikacja",
+    "placeholder_purchased": "Wybierz zakupiony produkt...",
+    "label_free_choice": "Wybrana darmowa tarcza",
+    "placeholder_free_choice": "Wybierz darmową tarczę...",
+    "label_order_id": "Numer zamówienia Google Play (opcjonalnie)",
+    "placeholder_order_id": "np. GPA.1234-5678-9012-34567",
+    "excluded_note": "Uwaga: {name} to najnowsza premiera i nie kwalifikuje się jeszcze do BOGO.",
+    "btn_open_email": "Otwórz gotowego e-maila BOGO",
+    "btn_copy_email": "Kopiuj treść e-maila",
+    "btn_copied_email": "Skopiowano!",
+    "error_select_both": "Wybierz zarówno zakupiony produkt, jak i wybraną darmową tarczę."
   },
   "giveaways": {
     "title": "Kody promocyjne na tarcze",
@@ -157,7 +170,10 @@
     "empty_badge": "Brak aktywnych rozdań",
     "empty_title": "Bądź na bieżąco!",
     "empty_desc": "W tej chwili nie ma aktywnych rozdań kodów. Wróć wkrótce po nowe promocje!",
-    "btn_explore": "Przeglądaj tarcze zegarka"
+    "btn_explore": "Przeglądaj tarcze zegarka",
+    "post_claim_title": "Chcesz więcej kodów i 30-min testów?",
+    "post_claim_catalog": "Testuj 225+ tarcz w Catalog App",
+    "post_claim_notify": "Włącz powiadomienia o kodach"
   },
   "guide": {
     "title": "Jak zainstalować tarcze Wear OS",

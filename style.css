@@ -3876,3 +3876,143 @@ a.giveaway-icon-wrap:hover {
     align-items: flex-start;
   }
 }
+
+/* =========================================================
+   D4 Conversion Upgrades (Sale Chip, Giveaway CTA, BOGO Form)
+   ========================================================= */
+.filter-chip-sale {
+  border-color: color-mix(in srgb, #f59e0b 45%, var(--outline));
+  color: #f59e0b;
+}
+
+.filter-chip-sale:hover,
+.filter-chip-sale.active {
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #111111;
+}
+
+.giveaway-post-claim-cta {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--primary-container) 25%, var(--surface-container));
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--outline));
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.giveaway-post-claim-title {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  text-align: center;
+}
+
+.giveaway-post-claim-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-post-claim-primary,
+.btn-post-claim-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.16s var(--ease), filter 0.16s var(--ease), border-color 0.16s var(--ease);
+}
+
+.btn-post-claim-primary {
+  background: var(--primary);
+  color: var(--on-primary);
+  border: 1px solid transparent;
+}
+
+.btn-post-claim-primary img {
+  border-radius: 50%;
+  display: block;
+}
+
+.btn-post-claim-secondary {
+  background: transparent;
+  color: var(--on-surface);
+  border: 1px solid var(--outline);
+}
+
+.btn-post-claim-primary:hover,
+.btn-post-claim-secondary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  text-decoration: none;
+}
+
+.btn-post-claim-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.bogo-form-card {
+  margin: 24px 0;
+}
+
+.bogo-form-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+}
+
+.bogo-excluded-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--on-surface-variant);
+}
+
+.bogo-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn-bogo-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--outline);
+  background: transparent;
+  color: var(--on-surface);
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.18s var(--ease), color 0.18s var(--ease), transform 0.18s var(--ease);
+}
+
+.btn-bogo-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .bogo-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

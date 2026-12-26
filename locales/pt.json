@@ -128,7 +128,20 @@
     "thanks_desc": "Seu apoio torna possível continuar desenvolvendo mostradores e utilitários Wear OS de alto desempenho e que respeitam sua privacidade.",
     "developer_profile": "Perfil do desenvolvedor",
     "send_email": "Enviar E-mail",
-    "claim_email": "Solicitar Promoção por E-mail"
+    "claim_email": "Solicitar Promoção por E-mail",
+    "form_title": "Assistente rápido de pedido BOGO",
+    "form_desc": "Selecione sua compra e o mostrador grátis desejado para gerar um e-mail preenchido (basta anexar o recibo e enviar).",
+    "label_purchased": "Mostrador ou app comprado",
+    "placeholder_purchased": "Selecione o que você comprou...",
+    "label_free_choice": "Mostrador grátis desejado",
+    "placeholder_free_choice": "Selecione seu mostrador grátis...",
+    "label_order_id": "ID do pedido Google Play (opcional)",
+    "placeholder_order_id": "ex.: GPA.1234-5678-9012-34567",
+    "excluded_note": "Nota: {name} é o lançamento mais recente e ainda não participa do BOGO.",
+    "btn_open_email": "Abrir e-mail BOGO preenchido",
+    "btn_copy_email": "Copiar texto do e-mail",
+    "btn_copied_email": "Copiado!",
+    "error_select_both": "Selecione tanto o item comprado quanto o mostrador grátis desejado."
   },
   "giveaways": {
     "title": "Códigos Promocionais Grátis (Giveaways)",
@@ -156,7 +169,10 @@
     "empty_badge": "Nenhuma promoção ativa",
     "empty_title": "Fique Ligado!",
     "empty_desc": "Não há promoções ativas no momento. Volte em breve para novos códigos gratuitos!",
-    "btn_explore": "Explorar Mostradores"
+    "btn_explore": "Explorar Mostradores",
+    "post_claim_title": "Quer mais códigos grátis e testes de 30 min?",
+    "post_claim_catalog": "Teste 225+ mostradores no Catalog App",
+    "post_claim_notify": "Ativar alertas de sorteios"
   },
   "guide": {
     "title": "Como Instalar Mostradores Wear OS",

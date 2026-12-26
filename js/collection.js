@@ -82,6 +82,19 @@ function parseDate(dateStr) {
   return isNaN(timestamp) ? 0 : timestamp;
 }
 
+// Helper: check whether an item currently has an active sale
+function isActiveSale(item) {
+  if (!item || item.onSale !== true) return false;
+  if (item.saleEndTime && item.saleEndTime * 1000 <= Date.now()) return false;
+  return true;
+}
+
+function getCatalogTrialUrl(itemId) {
+  const lang = window.i18n ? window.i18n.getLanguage() : 'en';
+  const prefix = lang && lang !== 'en' ? `/${lang}` : '';
+  return `${prefix}/catalog?wf=${encodeURIComponent(itemId)}`;
+}
+
 // Get filtered and sorted list
 function getProcessedList() {
   const items = getPortfolio();
@@ -93,6 +106,7 @@ function getProcessedList() {
     // Only show available items if isAvailable is defined (or available on GitHub)
     if (item.isAvailable === false && !item.isAvailableOnGithub) return false;
 
+    if (currentFilter === 'sale' && !isActiveSale(item)) return false;
     if (currentFilter === 'free' && !item.isFree) return false;
     if (currentFilter === 'analog' && !item.isAnalog) return false;
     if (currentFilter === 'digital' && item.isAnalog) return false;
@@ -172,8 +186,18 @@ function createCardElement(item) {
     ? `<span class="badge-pill badge-opensource">${window.i18n ? window.i18n.t('apps_page.badge_opensource', 'Open Source') : 'Open Source'}</span>`
     : '';
   const trialChipHtml = item.isTrialEnabled && item.isWatchFace !== false
-    ? `<a href="catalog?wf=${encodeURIComponent(item.id)}" class="badge-pill wf-trial-chip" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}"><img src="/assets/appIcons/catalog.webp" alt="" width="14" height="14" class="wf-trial-chip-icon" loading="lazy" decoding="async" /><span>${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</span></a>`
+    ? `<a href="${getCatalogTrialUrl(item.id)}" class="badge-pill wf-trial-chip" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}"><img src="/assets/appIcons/catalog.webp" alt="" width="14" height="14" class="wf-trial-chip-icon" loading="lazy" decoding="async" /><span>${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</span></a>`
     : '';
+  let saleBadgeHtml = '';
+  if (isActiveSale(item)) {
+    if (item.discount === 1.0) {
+      saleBadgeHtml = `<span class="badge-pill badge-sale-free">${window.i18n ? window.i18n.t('featured_deals.badge_free', '100% OFF') : '100% OFF'}</span>`;
+    } else if (typeof item.discount === 'number' && item.discount > 0) {
+      saleBadgeHtml = `<span class="badge-pill badge-sale-discount">-${Math.round(item.discount * 100)}%</span>`;
+    } else {
+      saleBadgeHtml = `<span class="badge-pill badge-sale-discount">${window.i18n ? window.i18n.t('featured_deals.badge_sale', 'Sale') : 'Sale'}</span>`;
+    }
+  }
 
   card.innerHTML = `
     <a href="${primaryUrl}" target="_blank" rel="noopener" class="watch-preview-link" aria-label="${primaryAria}">
@@ -187,6 +211,7 @@ function createCardElement(item) {
           </a>
         </h3>
         <div class="collection-badges">
+          ${saleBadgeHtml}
           ${trialChipHtml}
           ${openSourceHtml}
           ${item.isFree
@@ -412,6 +437,21 @@ async function initCollection() {
     });
   }
 
+  // Populate Sale filter chip count (show only when active deals exist)
+  const saleChip = document.getElementById('filter-sale-chip');
+  if (saleChip) {
+    const activeSalesCount = getPortfolio().filter(
+      (item) => item.isWatchFace !== false && item.isAvailable !== false && isActiveSale(item)
+    ).length;
+    if (activeSalesCount > 0) {
+      const saleLabel = window.i18n ? window.i18n.t('collection.filter_sale', 'Sale') : 'Sale';
+      saleChip.textContent = `${saleLabel} (${activeSalesCount})`;
+      saleChip.style.display = 'inline-flex';
+    } else {
+      saleChip.style.display = 'none';
+    }
+  }
+
   // Filter chips
   const chips = document.querySelectorAll('.filter-chip');
   chips.forEach((chip) => {
@@ -548,6 +588,10 @@ function initLatestRelease() {
     ? `<span class="badge-pill badge-opensource">${window.i18n ? window.i18n.t('apps_page.badge_opensource', 'Open Source') : 'Open Source'}</span>`
     : '';
 
+  const latestTrialChipHtml = latest.isTrialEnabled && latest.isWatchFace !== false
+    ? `<a href="${getCatalogTrialUrl(latest.id)}" class="badge-pill wf-trial-chip" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}"><img src="/assets/appIcons/catalog.webp" alt="" width="14" height="14" class="wf-trial-chip-icon" loading="lazy" decoding="async" /><span>${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</span></a>`
+    : '';
+
   const playBadgeHtml = isAvail
     ? `<a href="${playStoreUrl}" target="_blank" rel="noopener" class="play-store-badge">
         <img src="/assets/google-play-badge.svg" alt="Get it on Google Play" />
@@ -595,6 +639,7 @@ function initLatestRelease() {
       <div class="latest-release-content">
         <div class="latest-release-badge-row">
           ${badgeStatusHtml}
+          ${latestTrialChipHtml}
           ${badgePriceHtml}
           ${badgeOpenSourceHtml}
           ${latest.releaseDate ? `<span class="latest-release-date">${releasePrefix}: ${latest.releaseDate}</span>` : ''}
@@ -867,6 +912,10 @@ function initFeaturedSales() {
         </span>`
       : '';
 
+    const dealTrialHtml = item.isTrialEnabled && item.isWatchFace !== false
+      ? `<a href="${getCatalogTrialUrl(item.id)}" class="badge-pill wf-trial-chip" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}"><img src="/assets/appIcons/catalog.webp" alt="" width="14" height="14" class="wf-trial-chip-icon" loading="lazy" decoding="async" /><span>${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</span></a>`
+      : '';
+
     return `
       <div class="featured-sale-card ${isFreePromo ? 'is-free-promo' : ''}">
         <div class="sale-card-visual">
@@ -877,6 +926,7 @@ function initFeaturedSales() {
         <div class="sale-card-content">
           <div class="sale-card-badge-row">
             ${discountBadgeHtml}
+            ${dealTrialHtml}
             ${timerHtml}
           </div>
           <h4 class="sale-card-title">

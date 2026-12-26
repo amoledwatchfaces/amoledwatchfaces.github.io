@@ -128,7 +128,20 @@
     "thanks_desc": "여러분의 소중한 관심과 구매는 개인정보를 보호하는 고성능 Wear OS 제품을 지속적으로 개발하는 큰 힘이 됩니다.",
     "developer_profile": "개발자 프로필",
     "send_email": "이메일 보내기",
-    "claim_email": "이메일로 1+1 신청하기"
+    "claim_email": "이메일로 1+1 신청하기",
+    "form_title": "빠른 BOGO 신청 도우미",
+    "form_desc": "구매한 항목과 원하는 무료 워치 페이스를 선택하면 이메일이 자동 작성됩니다(영수증 스크린샷만 첨부해 보내세요).",
+    "label_purchased": "구매한 워치 페이스 또는 앱",
+    "placeholder_purchased": "구매한 항목 선택...",
+    "label_free_choice": "원하는 무료 워치 페이스",
+    "placeholder_free_choice": "무료 워치 페이스 선택...",
+    "label_order_id": "Google Play 주문 번호 (선택)",
+    "placeholder_order_id": "예: GPA.1234-5678-9012-34567",
+    "excluded_note": "참고: {name}은(는) 최신 출시작으로 아직 BOGO 대상이 아닙니다.",
+    "btn_open_email": "자동 작성된 BOGO 이메일 열기",
+    "btn_copy_email": "이메일 내용 복사",
+    "btn_copied_email": "복사됨!",
+    "error_select_both": "구매한 항목과 원하는 무료 워치 페이스를 모두 선택해 주세요."
   },
   "giveaways": {
     "title": "워치페이스 무료 프로모션 코드",
@@ -156,7 +169,10 @@
     "empty_badge": "진행 중인 이벤트 없음",
     "empty_title": "다음 이벤트를 기대해 주세요!",
     "empty_desc": "현재 진행 중인 프로모션이 없습니다. 새로운 워치페이스 이벤트가 곧 진행될 예정이니 다시 방문해 주세요!",
-    "btn_explore": "워치페이스 둘러보기"
+    "btn_explore": "워치페이스 둘러보기",
+    "post_claim_title": "더 많은 이벤트와 30분 무료 체험을 원하시나요?",
+    "post_claim_catalog": "Catalog App에서 225+ 워치 페이스 체험",
+    "post_claim_notify": "이벤트 알림 받기"
   },
   "guide": {
     "title": "Wear OS 워치페이스 설치 가이드",

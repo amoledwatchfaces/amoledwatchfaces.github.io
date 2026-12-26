@@ -55,7 +55,7 @@
   <meta name="twitter:description" content="Buy a watch face or app from our portfolio and receive another watch face of your choice for free." />
   <meta name="twitter:image" content="https://amoledwatchfaces.com/assets/banner_bogo.webp" />
 
-  <link rel="stylesheet" href="/style.css?v=4.0" />
+  <link rel="stylesheet" href="/style.css?v=4.3" />
   <link rel="preload" as="image" href="/assets/banner_bogo_mobile.webp" media="(max-width: 899px)" fetchpriority="high" />
   <script>
     (function () {
@@ -285,6 +285,51 @@
         <p data-i18n="bogo.delivery_note">And that's it! You'll receive a promo code for the selected watch face within three days.</p>
       </div>
 
+      <div class="card bogo-form-card" id="claim-form">
+        <h3 data-i18n="bogo.form_title">Quick BOGO Claim Helper</h3>
+        <p class="contact-form-desc" data-i18n="bogo.form_desc">Select your purchase and desired free watch face below to generate a pre-filled email (just attach your receipt screenshot and hit Send).</p>
+
+        <form id="bogo-helper-form" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bogo-purchased" data-i18n="bogo.label_purchased">Purchased Watch Face or App</label>
+              <select id="bogo-purchased" required>
+                <option value="" data-i18n="bogo.placeholder_purchased">Select what you bought...</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bogo-free-choice" data-i18n="bogo.label_free_choice">Desired Free Watch Face</label>
+              <select id="bogo-free-choice" required>
+                <option value="" data-i18n="bogo.placeholder_free_choice">Select your free watch face...</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bogo-order-id" data-i18n="bogo.label_order_id">Google Play Order ID (optional)</label>
+            <input id="bogo-order-id" type="text" placeholder="e.g. GPA.1234-5678-9012-34567" data-i18n-placeholder="bogo.placeholder_order_id" autocomplete="off" />
+          </div>
+
+          <p id="bogo-excluded-note" class="bogo-excluded-note" style="display: none;"></p>
+          <div id="bogo-form-status" class="contact-status-message" role="alert"></div>
+
+          <div class="bogo-form-actions">
+            <button type="submit" class="btn-submit-contact">
+              <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px" fill="currentColor" aria-hidden="true">
+                <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200Z"/>
+              </svg>
+              <span data-i18n="bogo.btn_open_email">Open Pre-filled BOGO Email</span>
+            </button>
+            <button type="button" id="bogo-copy-btn" class="btn-bogo-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" height="17px" viewBox="0 -960 960 960" width="17px" fill="currentColor" aria-hidden="true">
+                <path d="M360-240q-33 0-56.5-23.5T280-320v-480q0-33 23.5-56.5T360-880h360q33 0 56.5 23.5T800-800v480q0 33-23.5 56.5T720-240H360Zm0-80h360v-480H360v480ZM200-80q-33 0-56.5-23.5T120-160v-560h80v560h440v80H200Z"/>
+              </svg>
+              <span data-i18n="bogo.btn_copy_email">Copy Email Text</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
       <div class="bogo-disclaimer" id="terms">
         <h3 data-i18n="bogo.terms_title">Promotion Terms & Disclaimer</h3>
         <p data-i18n="bogo.terms_desc">Only purchase receipts not older than 10 days are valid. The most recent watch face release is not eligible to be received as part of the BOGO promotion.</p>
@@ -348,7 +393,8 @@
 
   <script src="/js/particles.js?v=1.8" defer></script>
   <script src="/theme.js" defer></script>
-  <script src="/js/i18n.js?v=1.3" defer></script>
+  <script src="/js/i18n.js?v=1.4" defer></script>
+  <script src="/js/bogo.js?v=1.0" defer></script>
   <script type="module" src="/js/notifications.js"></script>
 </body>
 

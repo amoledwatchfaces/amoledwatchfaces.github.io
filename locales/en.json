@@ -128,7 +128,20 @@
     "thanks_desc": "Your support makes it possible to continue developing privacy-respecting, high-performance Wear OS watch faces and utilities.",
     "developer_profile": "Developer profile",
     "send_email": "Send Email",
-    "claim_email": "Claim BOGO via email"
+    "claim_email": "Claim BOGO via email",
+    "form_title": "Quick BOGO Claim Helper",
+    "form_desc": "Select your purchase and desired free watch face below to generate a pre-filled email (just attach your receipt screenshot and hit Send).",
+    "label_purchased": "Purchased Watch Face or App",
+    "placeholder_purchased": "Select what you bought...",
+    "label_free_choice": "Desired Free Watch Face",
+    "placeholder_free_choice": "Select your free watch face...",
+    "label_order_id": "Google Play Order ID (optional)",
+    "placeholder_order_id": "e.g. GPA.1234-5678-9012-34567",
+    "excluded_note": "Note: {name} is the newest release and is not eligible for BOGO yet.",
+    "btn_open_email": "Open Pre-filled BOGO Email",
+    "btn_copy_email": "Copy Email Text",
+    "btn_copied_email": "Copied!",
+    "error_select_both": "Please select both your purchased item and your desired free watch face."
   },
   "giveaways": {
     "title": "Watch Face Giveaways",
@@ -156,7 +169,10 @@
     "empty_badge": "No Active Giveaways",
     "empty_title": "Stay Tuned!",
     "empty_desc": "No active giveaways at the moment. Check back soon for new watch face promotions!",
-    "btn_explore": "Explore Watch Faces"
+    "btn_explore": "Explore Watch Faces",
+    "post_claim_title": "Want more freebies & 30-min trials?",
+    "post_claim_catalog": "Try 225+ faces in Catalog App",
+    "post_claim_notify": "Enable Giveaway Alerts"
   },
   "guide": {
     "title": "How to Install Wear OS Watch Faces",

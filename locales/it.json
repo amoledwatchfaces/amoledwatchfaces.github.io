@@ -128,7 +128,20 @@
     "thanks_desc": "Il tuo sostegno rende possibile continuare a sviluppare quadranti e utility per Wear OS ad alte prestazioni e rispettosi della privacy.",
     "developer_profile": "Profilo sviluppatore",
     "send_email": "Invia email",
-    "claim_email": "Richiedi BOGO via email"
+    "claim_email": "Richiedi BOGO via email",
+    "form_title": "Assistente rapido richiesta BOGO",
+    "form_desc": "Seleziona il tuo acquisto e il quadrante gratuito desiderato per generare un'email precompilata (allega la ricevuta e invia).",
+    "label_purchased": "Quadrante o app acquistata",
+    "placeholder_purchased": "Seleziona cosa hai acquistato...",
+    "label_free_choice": "Quadrante gratuito desiderato",
+    "placeholder_free_choice": "Seleziona il quadrante gratuito...",
+    "label_order_id": "ID ordine Google Play (opzionale)",
+    "placeholder_order_id": "es. GPA.1234-5678-9012-34567",
+    "excluded_note": "Nota: {name} è l'ultima uscita e non è ancora idoneo per il BOGO.",
+    "btn_open_email": "Apri email BOGO precompilata",
+    "btn_copy_email": "Copia testo email",
+    "btn_copied_email": "Copiato!",
+    "error_select_both": "Seleziona sia l'articolo acquistato sia il quadrante gratuito desiderato."
   },
   "giveaways": {
     "title": "Codici Promozionali Gratuiti (Giveaways)",
@@ -156,7 +169,10 @@
     "empty_badge": "Nessuna promozione attiva",
     "empty_title": "Resta sintonizzato!",
     "empty_desc": "Al momento non ci sono promozioni attive. Torna presto per nuovi codici promozionali!",
-    "btn_explore": "Esplora i quadranti"
+    "btn_explore": "Esplora i quadranti",
+    "post_claim_title": "Vuoi altri codici gratis e prove da 30 min?",
+    "post_claim_catalog": "Prova 225+ quadranti in Catalog App",
+    "post_claim_notify": "Attiva avvisi Giveaway"
   },
   "guide": {
     "title": "Come installare i quadranti Wear OS",

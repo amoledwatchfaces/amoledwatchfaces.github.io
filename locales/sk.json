@@ -129,7 +129,20 @@
     "thanks_desc": "Vaša podpora umožňuje pokračovať vo vývoji vysoko výkonných ciferníkov a nástrojov pre Wear OS, ktoré rešpektujú súkromie.",
     "developer_profile": "Profil vývojára",
     "send_email": "Poslať e-mail",
-    "claim_email": "Požiadať o BOGO e-mailom"
+    "claim_email": "Požiadať o BOGO e-mailom",
+    "form_title": "Rýchly pomocník pre BOGO žiadosť",
+    "form_desc": "Vyber si zakúpený produkt a želaný ciferník zadarmo – vygenerujeme predvyplnený e-mail (stačí priložiť doklad a odoslať).",
+    "label_purchased": "Zakúpený ciferník alebo aplikácia",
+    "placeholder_purchased": "Vyber, čo si si kúpil...",
+    "label_free_choice": "Želaný ciferník zadarmo",
+    "placeholder_free_choice": "Vyber ciferník zadarmo...",
+    "label_order_id": "Číslo objednávky Google Play (voliteľné)",
+    "placeholder_order_id": "napr. GPA.1234-5678-9012-34567",
+    "excluded_note": "Poznámka: {name} je najnovší vydaný ciferník a ešte nie je zaradený do BOGO.",
+    "btn_open_email": "Otvoriť predvyplnený BOGO e-mail",
+    "btn_copy_email": "Skopírovať text e-mailu",
+    "btn_copied_email": "Skopírované!",
+    "error_select_both": "Prosím, vyber zakúpený produkt aj želaný ciferník zadarmo."
   },
   "giveaways": {
     "title": "Súťaže o ciferníky",
@@ -157,7 +170,10 @@
     "empty_badge": "Žiadne aktívne súťaže",
     "empty_title": "Zostaňte naladení!",
     "empty_desc": "Momentálne neprebiehajú žiadne aktívne súťaže. Skontrolujte to znova čoskoro pre nové akcie na ciferníky!",
-    "btn_explore": "Preskúmať ciferníky"
+    "btn_explore": "Preskúmať ciferníky",
+    "post_claim_title": "Chceš ďalšie kódy zadarmo a 30-min trialy?",
+    "post_claim_catalog": "Vyskúšaj 225+ ciferníkov v Catalog App",
+    "post_claim_notify": "Zapnúť upozornenia na kódy"
   },
   "guide": {
     "title": "Ako nainštalovať ciferníky pre Wear OS",

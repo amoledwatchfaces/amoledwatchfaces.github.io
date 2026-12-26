@@ -128,7 +128,20 @@
     "thanks_desc": "Tu apoyo hace posible seguir desarrollando esferas y utilidades para Wear OS de alto rendimiento y respetuosas con la privacidad.",
     "developer_profile": "Perfil de desarrollador",
     "claim_email": "Solicitar BOGO por correo",
-    "send_email": "Enviar correo"
+    "send_email": "Enviar correo",
+    "form_title": "Asistente rápido de solicitud BOGO",
+    "form_desc": "Selecciona tu compra y la esfera gratis que deseas para generar un correo prellenado (solo adjunta tu recibo y envía).",
+    "label_purchased": "Esfera o app comprada",
+    "placeholder_purchased": "Selecciona lo que compraste...",
+    "label_free_choice": "Esfera gratis deseada",
+    "placeholder_free_choice": "Selecciona tu esfera gratis...",
+    "label_order_id": "ID de pedido de Google Play (opcional)",
+    "placeholder_order_id": "ej. GPA.1234-5678-9012-34567",
+    "excluded_note": "Nota: {name} es el lanzamiento más reciente y aún no aplica para BOGO.",
+    "btn_open_email": "Abrir correo BOGO prellenado",
+    "btn_copy_email": "Copiar texto del correo",
+    "btn_copied_email": "¡Copiado!",
+    "error_select_both": "Por favor, selecciona tanto tu compra como la esfera gratis deseada."
   },
   "giveaways": {
     "title": "Sorteos de esferas de reloj",
@@ -156,7 +169,10 @@
     "step2_title": "Copia el código",
     "step2_desc": "Copia el código revelado en el portapapeles de tu dispositivo.",
     "step3_title": "Canjea en Google Play",
-    "step3_desc": "Abre Google Play, selecciona «Canjear código» e instala tu nueva esfera de reloj."
+    "step3_desc": "Abre Google Play, selecciona «Canjear código» e instala tu nueva esfera de reloj.",
+    "post_claim_title": "¿Quieres más sorteos y pruebas de 30 min?",
+    "post_claim_catalog": "Prueba 225+ esferas en Catalog App",
+    "post_claim_notify": "Activar alertas de sorteos"
   },
   "guide": {
     "title": "Guía de instalación",

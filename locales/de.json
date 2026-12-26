@@ -128,7 +128,20 @@
     "thanks_desc": "Deine Unterstützung ermöglicht es mir, weiterhin datenschutzfreundliche, performante Wear OS Zifferblätter und Tools zu entwickeln.",
     "developer_profile": "Entwicklerprofil",
     "claim_email": "BOGO per E-Mail anfordern",
-    "send_email": "E-Mail senden"
+    "send_email": "E-Mail senden",
+    "form_title": "Schneller BOGO-Assistent",
+    "form_desc": "Wähle deinen Kauf und dein Wunsch-Zifferblatt aus, um eine vorausgefüllte E-Mail zu erstellen (einfach Beleg anhängen und absenden).",
+    "label_purchased": "Gekauftes Zifferblatt oder App",
+    "placeholder_purchased": "Wähle deinen Kauf...",
+    "label_free_choice": "Gewünschtes Gratis-Zifferblatt",
+    "placeholder_free_choice": "Wähle dein Gratis-Zifferblatt...",
+    "label_order_id": "Google Play Bestellnummer (optional)",
+    "placeholder_order_id": "z. B. GPA.1234-5678-9012-34567",
+    "excluded_note": "Hinweis: {name} ist die neueste Veröffentlichung und noch nicht für BOGO verfügbar.",
+    "btn_open_email": "Vorausgefüllte BOGO-E-Mail öffnen",
+    "btn_copy_email": "E-Mail-Text kopieren",
+    "btn_copied_email": "Kopiert!",
+    "error_select_both": "Bitte wähle sowohl deinen Kauf als auch dein gewünschtes Gratis-Zifferblatt aus."
   },
   "giveaways": {
     "title": "Zifferblatt-Gewinnspiele",
@@ -156,7 +169,10 @@
     "step2_title": "Code kopieren",
     "step2_desc": "Kopiere den angezeigten Code in die Zwischenablage deines Geräts.",
     "step3_title": "Im Play Store einlösen",
-    "step3_desc": "Öffne Google Play, wähle „Code einlösen“ und lade dein kostenloses Zifferblatt herunter!"
+    "step3_desc": "Öffne Google Play, wähle „Code einlösen“ und lade dein kostenloses Zifferblatt herunter!",
+    "post_claim_title": "Lust auf mehr Aktionen & 30-Min.-Tests?",
+    "post_claim_catalog": "225+ Zifferblätter in der Catalog App",
+    "post_claim_notify": "Giveaway-Alerts aktivieren"
   },
   "guide": {
     "title": "Installationsanleitung",
