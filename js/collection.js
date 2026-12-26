@@ -89,6 +89,14 @@ function isActiveSale(item) {
   return true;
 }
 
+// Helper: show Trial chip only for paid watch faces that are NOT currently 100% OFF
+function shouldShowTrialChip(item) {
+  if (!item || !item.isTrialEnabled || item.isWatchFace === false) return false;
+  if (item.isFree) return false;
+  if (isActiveSale(item) && item.discount === 1.0) return false;
+  return true;
+}
+
 function getCatalogTrialUrl(itemId) {
   const lang = window.i18n ? window.i18n.getLanguage() : 'en';
   const prefix = lang && lang !== 'en' ? `/${lang}` : '';
@@ -185,7 +193,7 @@ function createCardElement(item) {
   const openSourceHtml = item.isOpenSource
     ? `<span class="badge-pill badge-opensource">${window.i18n ? window.i18n.t('apps_page.badge_opensource', 'Open Source') : 'Open Source'}</span>`
     : '';
-  const trialChipHtml = item.isTrialEnabled && item.isWatchFace !== false
+  const trialChipHtml = shouldShowTrialChip(item)
     ? `<a href="${getCatalogTrialUrl(item.id)}" class="badge-pill wf-trial-chip" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}"><img src="/assets/appIcons/catalog.webp" alt="" width="14" height="14" class="wf-trial-chip-icon" loading="lazy" decoding="async" /><span>${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</span></a>`
     : '';
   let saleBadgeHtml = '';
@@ -588,7 +596,7 @@ function initLatestRelease() {
     ? `<span class="badge-pill badge-opensource">${window.i18n ? window.i18n.t('apps_page.badge_opensource', 'Open Source') : 'Open Source'}</span>`
     : '';
 
-  const latestTrialChipHtml = latest.isTrialEnabled && latest.isWatchFace !== false
+  const latestTrialChipHtml = shouldShowTrialChip(latest)
     ? `<a href="${getCatalogTrialUrl(latest.id)}" class="badge-pill wf-trial-chip" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}"><img src="/assets/appIcons/catalog.webp" alt="" width="14" height="14" class="wf-trial-chip-icon" loading="lazy" decoding="async" /><span>${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</span></a>`
     : '';
 
@@ -912,7 +920,7 @@ function initFeaturedSales() {
         </span>`
       : '';
 
-    const dealTrialHtml = item.isTrialEnabled && item.isWatchFace !== false
+    const dealTrialHtml = shouldShowTrialChip(item)
       ? `<a href="${getCatalogTrialUrl(item.id)}" class="badge-pill wf-trial-chip" title="${window.i18n ? window.i18n.t('catalog_page.try_in_catalog', 'Try free in Catalog App') : 'Try free in Catalog App'}"><img src="/assets/appIcons/catalog.webp" alt="" width="14" height="14" class="wf-trial-chip-icon" loading="lazy" decoding="async" /><span>${window.i18n ? window.i18n.t('collection.badge_trial', 'Trial') : 'Trial'}</span></a>`
       : '';
 
@@ -927,8 +935,8 @@ function initFeaturedSales() {
           <div class="sale-card-badge-row">
             ${discountBadgeHtml}
             ${dealTrialHtml}
-            ${timerHtml}
           </div>
+          ${timerHtml}
           <h4 class="sale-card-title">
             <a href="${playStoreUrl}" target="_blank" rel="noopener" class="sale-card-title-link">${item.appName}</a>
           </h4>
