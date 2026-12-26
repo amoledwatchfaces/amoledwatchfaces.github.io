@@ -1,6 +1,15 @@
 {
     "updates": [
         {
+            "id": "awfwave",
+            "version": "1.9.0",
+            "date": "Dec 26, 2026",
+            "timestamp": 1798303294,
+            "changes": [
+                "added localized strings.xml files"
+            ]
+        },
+        {
             "id": "landscapes",
             "version": "1.0.5",
             "date": "Dec 26, 2026",
