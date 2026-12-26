@@ -1,6 +1,15 @@
 {
     "updates": [
         {
+            "id": "simpledigital",
+            "version": "1.6.2",
+            "date": "Dec 26, 2026",
+            "timestamp": 1798307802,
+            "changes": [
+                "added localized strings.xml files"
+            ]
+        },
+        {
             "id": "awfwave",
             "version": "1.9.0",
             "date": "Dec 26, 2026",
