@@ -142,7 +142,7 @@ def main():
 
     if i18n_affected:
         urls.add(f'{domain}/data/portfolio.json')
-        all_pages = ['', 'apps', 'bogo', 'giveaways', 'guide', 'contact', 'privacy', '404.html']
+        all_pages = ['', 'catalog', 'apps', 'bogo', 'giveaways', 'guide', 'contact', 'privacy', '404.html']
         for p in all_pages:
             if p == '':
                 urls.add(f'{domain}/')

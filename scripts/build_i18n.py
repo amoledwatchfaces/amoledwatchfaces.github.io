@@ -564,60 +564,15 @@ PAGE_KEYWORDS = {
         "sk": "ciferník, watchface, wear os, amoled ciferníky, pixel watch, galaxy watch",
     },
     "catalog.html": {
-        "en": {
-            "title": "Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor | amoledwatchfaces™",
-            "desc": "Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors, complications & shareable presets with the built-in Watch Face Editor.",
-            "og_title": "Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor",
-            "og_desc": "Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors & presets with the built-in Editor."
-        },
-        "de": {
-            "title": "Watch Face Catalog für Wear OS 6+ — Tests, All-Access Pass & Editor | amoledwatchfaces™",
-            "desc": "Teste 210+ Wear OS Zifferblätter 30 Min. kostenlos, schalte alle mit dem All-Access Pass frei oder gestalte Farben, Komplikationen & Presets im integrierten Editor.",
-            "og_title": "Watch Face Catalog für Wear OS 6+ — Tests, All-Access Pass & Editor",
-            "og_desc": "Teste 210+ Wear OS Zifferblätter 30 Min. kostenlos, schalte alle mit dem All-Access Pass frei oder gestalte Farben & Presets im Editor."
-        },
-        "es": {
-            "title": "Watch Face Catalog para Wear OS 6+ — Pruebas, All-Access Pass y Editor | amoledwatchfaces™",
-            "desc": "Prueba 210+ esferas Wear OS gratis durante 30 minutos, desbloquea todo con All-Access Pass o personaliza colores, complicaciones y presets en el Editor integrado.",
-            "og_title": "Watch Face Catalog para Wear OS 6+ — Pruebas, All-Access Pass y Editor",
-            "og_desc": "Prueba 210+ esferas Wear OS gratis durante 30 min, desbloquea todo con All-Access Pass o personaliza colores y presets en el Editor."
-        },
-        "fr": {
-            "title": "Watch Face Catalog pour Wear OS 6+ — Essais, All-Access Pass & Éditeur | amoledwatchfaces™",
-            "desc": "Essayez 210+ cadrans Wear OS 30 minutes gratuitement, débloquez tout avec All-Access Pass ou personnalisez couleurs, complications et presets dans l'Éditeur.",
-            "og_title": "Watch Face Catalog pour Wear OS 6+ — Essais, All-Access Pass & Éditeur",
-            "og_desc": "Essayez 210+ cadrans Wear OS 30 min gratuitement, débloquez tout avec All-Access Pass ou personnalisez couleurs et presets dans l'Éditeur."
-        },
-        "it": {
-            "title": "Watch Face Catalog per Wear OS 6+ — Prove, All-Access Pass ed Editor | amoledwatchfaces™",
-            "desc": "Prova 210+ quadranti Wear OS gratis per 30 minuti, sblocca tutto con All-Access Pass o personalizza colori, complicazioni e preset nell'Editor integrato.",
-            "og_title": "Watch Face Catalog per Wear OS 6+ — Prove, All-Access Pass ed Editor",
-            "og_desc": "Prova 210+ quadranti Wear OS gratis per 30 min, sblocca tutto con All-Access Pass o personalizza colori e preset nell'Editor."
-        },
-        "ko": {
-            "title": "Wear OS 6+ Watch Face Catalog — 30분 무료 체험, All-Access Pass 및 에디터 | amoledwatchfaces™",
-            "desc": "210개 이상의 Wear OS 워치 페이스를 30분 무료 체험하고 All-Access Pass로 모두 잠금 해제하거나 내장 에디터로 색상·컴플리케이션·프리셋을 맞춤 설정하세요.",
-            "og_title": "Wear OS 6+ Watch Face Catalog — 무료 체험, All-Access Pass 및 에디터",
-            "og_desc": "210+ Wear OS 워치 페이스 30분 무료 체험, All-Access Pass 및 커스텀 에디터."
-        },
-        "pl": {
-            "title": "Watch Face Catalog dla Wear OS 6+ — Testy, All-Access Pass i Edytor | amoledwatchfaces™",
-            "desc": "Testuj 210+ tarcz Wear OS przez 30 minut za darmo, odblokuj wszystko z All-Access Pass lub personalizuj kolory, komplikacje i presety w Edytorze.",
-            "og_title": "Watch Face Catalog dla Wear OS 6+ — Testy, All-Access Pass i Edytor",
-            "og_desc": "Testuj 210+ tarcz Wear OS przez 30 min za darmo, odblokuj wszystko z All-Access Pass lub twórz własne presety w Edytorze."
-        },
-        "pt": {
-            "title": "Watch Face Catalog para Wear OS 6+ — Testes, All-Access Pass e Editor | amoledwatchfaces™",
-            "desc": "Teste 210+ mostradores Wear OS grátis por 30 minutos, desbloqueie tudo com o All-Access Pass ou personalize cores, complicações e presets no Editor integrado.",
-            "og_title": "Watch Face Catalog para Wear OS 6+ — Testes, All-Access Pass e Editor",
-            "og_desc": "Teste 210+ mostradores Wear OS grátis por 30 min, desbloqueie tudo com o All-Access Pass ou personalize cores e presets no Editor."
-        },
-        "sk": {
-            "title": "Watch Face Catalog pre Wear OS 6+ — Trialy, All-Access Pass a Editor | amoledwatchfaces™",
-            "desc": "Vyskúšaj 210+ Wear OS ciferníkov na 30 minút zadarmo, odomkni celú kolekciu s All-Access Pass alebo uprav farby, komplikácie a presety vo vstavanom Editore.",
-            "og_title": "Watch Face Catalog pre Wear OS 6+ — Trialy, All-Access Pass a Editor",
-            "og_desc": "Vyskúšaj 210+ Wear OS ciferníkov na 30 minút zadarmo, odomkni všetko s All-Access Pass alebo uprav farby a presety v Editore."
-        }
+        "en": "watch face catalog, wear os 6 watch faces, watch face push, all-access pass, watch face editor, wear os trials, galaxy watch, pixel watch",
+        "de": "watch face catalog, wear os 6 zifferblätter, watch face push, all-access pass, zifferblatt editor, galaxy watch, pixel watch",
+        "es": "watch face catalog, esferas wear os 6, watch face push, all-access pass, editor de esferas, galaxy watch, pixel watch",
+        "fr": "watch face catalog, cadrans wear os 6, watch face push, all-access pass, éditeur de cadrans, galaxy watch, pixel watch",
+        "it": "watch face catalog, quadranti wear os 6, watch face push, all-access pass, editor quadranti, galaxy watch, pixel watch",
+        "ko": "워치 페이스 카탈로그, wear os 6 워치 페이스, watch face push, 올액세스 패스, 워치 페이스 에디터, 갤럭시 워치, 픽셀 워치",
+        "pl": "watch face catalog, tarcze wear os 6, watch face push, all-access pass, edytor tarcz, galaxy watch, pixel watch",
+        "pt": "watch face catalog, mostradores wear os 6, watch face push, all-access pass, editor de mostradores, galaxy watch, pixel watch",
+        "sk": "watch face catalog, ciferníky wear os 6, watch face push, all-access pass, editor ciferníkov, galaxy watch, pixel watch"
     },
     "apps.html": {
         "en": "wear os apps, wear os complications, watch face complications, weather complications, phone battery complication, favorite apps tile",
@@ -884,7 +839,7 @@ def generate_jsonld(slug, lang):
             "logo": f"{domain}/assets/favicon/favicon-96x96.png",
             "sameAs": [
                 "https://play.google.com/store/apps/dev?id=5591589606735981545",
-                "https://twitter.com/amoledwatchface",
+                "https://x.com/amoledwfs",
                 "https://www.instagram.com/amoledwatchfaces/",
                 "https://www.facebook.com/amoledwatchfaces",
                 "https://www.reddit.com/r/amoledwatchfaces/",
@@ -922,7 +877,7 @@ def generate_jsonld(slug, lang):
             "applicationCategory": "PersonalizationApplication",
             "url": curr_url,
             "downloadUrl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog",
-            "image": f"{domain}/assets/catalog/og_banner.webp",
+            "image": f"{domain}/assets/banner.webp",
             "description": PAGE_METADATA.get("catalog.html", {}).get(lang, {}).get("desc", ""),
             "author": {"@id": f"{domain}/#organization"},
             "offers": {
@@ -988,7 +943,7 @@ def generate_jsonld(slug, lang):
                     "name": "Weather Complications",
                     "operatingSystem": "Wear OS",
                     "applicationCategory": "UtilityApplication",
-                    "url": "https://play.google.com/store/apps/details?id=com.weartools.weathercomplications&utm_source=website&utm_medium=apps_page&utm_campaign=weathercomplications"
+                    "url": "https://play.google.com/store/apps/details?id=com.weartools.weathercomplications&referrer=utm_source%3Dwebsite%26utm_medium%3Dapps_page%26utm_campaign%3Dweathercomplications"
                 }
             },
             {
@@ -1000,7 +955,7 @@ def generate_jsonld(slug, lang):
                     "operatingSystem": "Wear OS",
                     "applicationCategory": "UtilityApplication",
                     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-                    "url": "https://play.google.com/store/apps/details?id=com.weartools.phonebattcomp&utm_source=website&utm_medium=apps_page&utm_campaign=phonebattcomp"
+                    "url": "https://play.google.com/store/apps/details?id=com.weartools.phonebattcomp&referrer=utm_source%3Dwebsite%26utm_medium%3Dapps_page%26utm_campaign%3Dphonebattcomp"
                 }
             },
             {
@@ -1012,7 +967,7 @@ def generate_jsonld(slug, lang):
                     "operatingSystem": "Wear OS",
                     "applicationCategory": "UtilityApplication",
                     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-                    "url": "https://play.google.com/store/apps/details?id=com.weartools.weekdayutccomp&utm_source=website&utm_medium=apps_page&utm_campaign=weekdayutccomp"
+                    "url": "https://play.google.com/store/apps/details?id=com.weartools.weekdayutccomp&referrer=utm_source%3Dwebsite%26utm_medium%3Dapps_page%26utm_campaign%3Dweekdayutccomp"
                 }
             },
             {
@@ -1023,7 +978,7 @@ def generate_jsonld(slug, lang):
                     "name": "Favorite Apps Tile",
                     "operatingSystem": "Wear OS",
                     "applicationCategory": "UtilityApplication",
-                    "url": "https://play.google.com/store/apps/details?id=com.weartools.favoriteappstile&utm_source=website&utm_medium=apps_page&utm_campaign=favoriteappstile"
+                    "url": "https://play.google.com/store/apps/details?id=com.weartools.favoriteappstile&referrer=utm_source%3Dwebsite%26utm_medium%3Dapps_page%26utm_campaign%3Dfavoriteappstile"
                 }
             },
             {
@@ -1034,7 +989,7 @@ def generate_jsonld(slug, lang):
                     "name": "Health Services Plugin",
                     "operatingSystem": "Wear OS",
                     "applicationCategory": "UtilityApplication",
-                    "url": "https://play.google.com/store/apps/details?id=com.weartools.hscomplications&utm_source=website&utm_medium=apps_page&utm_campaign=hscomplications"
+                    "url": "https://play.google.com/store/apps/details?id=com.weartools.hscomplications&referrer=utm_source%3Dwebsite%26utm_medium%3Dapps_page%26utm_campaign%3Dhscomplications"
                 }
             },
             {
@@ -1045,7 +1000,7 @@ def generate_jsonld(slug, lang):
                     "name": "Photo Complication",
                     "operatingSystem": "Wear OS",
                     "applicationCategory": "UtilityApplication",
-                    "url": "https://play.google.com/store/apps/details?id=com.weartools.photocomplication&utm_source=website&utm_medium=apps_page&utm_campaign=photocomplication"
+                    "url": "https://play.google.com/store/apps/details?id=com.weartools.photocomplication&referrer=utm_source%3Dwebsite%26utm_medium%3Dapps_page%26utm_campaign%3Dphotocomplication"
                 }
             }
         ]
@@ -1117,7 +1072,7 @@ def generate_prerendered_catalog(lang, translations):
         is_github = bool(item.get("isAvailableOnGithub") and item.get("githubLink"))
         github_url = html.escape(item.get("githubLink", ""))
 
-        play_url = f"https://play.google.com/store/apps/details?id={pkg}&amp;utm_source=website&amp;utm_medium=catalog&amp;utm_campaign=collection"
+        play_url = f"https://play.google.com/store/apps/details?id={pkg}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcatalog%26utm_campaign%3Dcollection"
         primary_url = play_url if is_avail else (github_url if is_github else play_url)
         primary_aria = f"{app_name} on Google Play" if is_avail else (f"{app_name} on GitHub" if is_github else app_name)
 
@@ -1187,11 +1142,11 @@ def generate_prerendered_catalog(lang, translations):
         is_avail = item.get("isAvailable") is not False
         is_github = bool(item.get("isAvailableOnGithub") and item.get("githubLink"))
         if is_avail:
-            p_url = f"https://play.google.com/store/apps/details?id={pkg}&amp;utm_source=website&amp;utm_medium=catalog&amp;utm_campaign=noscript"
+            p_url = f"https://play.google.com/store/apps/details?id={pkg}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcatalog%26utm_campaign%3Dnoscript"
         elif is_github:
             p_url = html.escape(item.get("githubLink", ""))
         else:
-            p_url = f"https://play.google.com/store/apps/details?id={pkg}&amp;utm_source=website&amp;utm_medium=catalog&amp;utm_campaign=noscript"
+            p_url = f"https://play.google.com/store/apps/details?id={pkg}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcatalog%26utm_campaign%3Dnoscript"
         noscript_links.append(f'          <li><a href="{p_url}" target="_blank" rel="noopener"><strong>{name}</strong></a> — {item_desc}</li>')
 
     noscript_joined = "\n".join(noscript_links)
@@ -1392,7 +1347,7 @@ def translate_html(content, lang, page_name, slug, translations):
         content = re.sub(r'<a\s+class="brand"\s+href="[^"]*"', f'<a class="brand" href="/{lang}/"', content)
         content = re.sub(r'\bhref="(?:\./|/)"', f'href="/{lang}/"', content)
         # Main nav & page links
-        for p in ["apps", "bogo", "giveaways", "guide", "contact", "privacy"]:
+        for p in ["catalog", "apps", "bogo", "giveaways", "guide", "contact", "privacy"]:
             content = re.sub(rf'\bhref="(?:/?){p}"', f'href="/{lang}/{p}"', content)
 
     # 11. Language picker menu
@@ -1462,6 +1417,7 @@ def build_sitemap():
         "healthplugin",
         "phonebatterycomplication",
         "photocomplication",
+        "solarpath",
         "weathercomplications",
     ]
 

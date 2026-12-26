@@ -135,7 +135,7 @@ function createCardElement(item) {
   const isAvail = item.isAvailable !== false;
   const isGithub = Boolean(item.isAvailableOnGithub && item.githubLink);
 
-  const playStoreUrl = `https://play.google.com/store/apps/details?id=${encodeURIComponent(item.packageName)}&utm_source=website&utm_medium=catalog&utm_campaign=collection`;
+  const playStoreUrl = `https://play.google.com/store/apps/details?id=${encodeURIComponent(item.packageName)}&referrer=utm_source%3Dwebsite%26utm_medium%3Dcatalog%26utm_campaign%3Dcollection`;
   const primaryUrl = isAvail ? playStoreUrl : (isGithub ? item.githubLink : playStoreUrl);
   const primaryAria = isAvail
     ? `${escapeHtml(item.appName)} on Google Play`
@@ -482,7 +482,7 @@ function initLatestRelease() {
 
   const isAvail = latest.isAvailable !== false;
   const isGithub = Boolean(latest.isAvailableOnGithub && latest.githubLink);
-  const playStoreUrl = `https://play.google.com/store/apps/details?id=${encodeURIComponent(latest.packageName)}`;
+  const playStoreUrl = `https://play.google.com/store/apps/details?id=${encodeURIComponent(latest.packageName)}&referrer=utm_source%3Dwebsite%26utm_medium%3Dlatest_release%26utm_campaign%3D${encodeURIComponent(latest.id)}`;
   const primaryUrl = isAvail ? playStoreUrl : (isGithub ? latest.githubLink : playStoreUrl);
   const primaryAria = isAvail
     ? `View ${latest.appName} on Google Play`
@@ -843,7 +843,7 @@ function initFeaturedSales() {
 
   function renderDealCard(item) {
     const isFreePromo = item.discount === 1.0;
-    const playStoreUrl = `https://play.google.com/store/apps/details?id=${encodeURIComponent(item.packageName)}`;
+    const playStoreUrl = `https://play.google.com/store/apps/details?id=${encodeURIComponent(item.packageName)}&referrer=utm_source%3Dwebsite%26utm_medium%3Dfeatured_deals%26utm_campaign%3D${encodeURIComponent(item.id)}`;
     const iconSrc = `/assets/icons/${item.id}.webp`;
 
     let discountBadgeHtml = '';

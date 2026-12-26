@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor | amoledwatchfaces™</title>
   <meta name="description" content="Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors, complications & shareable presets with the built-in Watch Face Editor." />
-  <meta name="keywords" content="{'title': 'Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor | amoledwatchfaces™', 'desc': 'Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors, complications & shareable presets with the built-in Watch Face Editor.', 'og_title': 'Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor', 'og_desc': 'Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors & presets with the built-in Editor.'}" />
+  <meta name="keywords" content="watch face catalog, wear os 6 watch faces, watch face push, all-access pass, watch face editor, wear os trials, galaxy watch, pixel watch" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0d0e12" />
 
@@ -44,16 +44,16 @@
   <meta property="og:locale:alternate" content="pt_BR" />
   <meta property="og:locale:alternate" content="sk_SK" />
   <meta property="og:description" content="Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors & presets with the built-in Editor." />
-  <meta property="og:image" content="https://amoledwatchfaces.com/assets/catalog/og_banner.webp" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="500" />
+  <meta property="og:image" content="https://amoledwatchfaces.com/assets/banner.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://amoledwatchfaces.com/catalog" />
   <meta name="twitter:title" content="Watch Face Catalog for Wear OS 6+ — Trials, All-Access Pass & Editor" />
   <meta name="twitter:description" content="Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors & presets with the built-in Editor." />
-  <meta name="twitter:image" content="https://amoledwatchfaces.com/assets/catalog/og_banner.webp" />
+  <meta name="twitter:image" content="https://amoledwatchfaces.com/assets/banner.webp" />
 
   <link rel="stylesheet" href="/style.css?v=4.2" />
   <script>
@@ -117,7 +117,7 @@
       "applicationCategory": "PersonalizationApplication",
       "url": "https://amoledwatchfaces.com/catalog",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog",
-      "image": "https://amoledwatchfaces.com/assets/catalog/og_banner.webp",
+      "image": "https://amoledwatchfaces.com/assets/banner.webp",
       "description": "Try 210+ Wear OS watch faces for 30 minutes free, unlock every design with All-Access Pass, or customize colors, complications & shareable presets with the built-in Watch Face Editor.",
       "author": {
         "@id": "https://amoledwatchfaces.com/#organization"
@@ -340,7 +340,7 @@
         <h1 data-i18n="catalog_page.hero_title">Try, Customize & Unlock 210+ Wear OS Watch Faces</h1>
         <p class="catalog-hero-lead" data-i18n="catalog_page.hero_desc">Browse the entire amoledwatchfaces™ collection in one Material 3 Expressive app. Test watch faces directly on your Wear OS 6+ watch for 30 minutes free, unlock everything with All-Access Pass, and personalize colors, complications & shareable presets with the built-in Watch Face Editor.</p>
         <div class="links catalog-hero-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog&amp;utm_source=website&amp;utm_medium=catalog_page&amp;utm_campaign=catalog_app"
+          <a href="https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcatalog_page%26utm_campaign%3Dcatalog_app"
             target="_blank" rel="noopener" class="play-store-badge">
             <img src="/assets/google-play-badge.svg" alt="Get it on Google Play" width="150" height="44" />
           </a>
@@ -471,7 +471,7 @@
         </div>
         <div class="catalog-table-footer">
           <span data-i18n="catalog_page.cancel_note">Flexible monthly or yearly plans via Google Play — cancel anytime.</span>
-          <a href="apps/privacy/catalogapp" class="btn-secondary" data-i18n="apps_page.privacy_policy">Privacy Policy</a>
+          <a href="/apps/privacy/catalogapp" class="btn-secondary" data-i18n="apps_page.privacy_policy">Privacy Policy</a>
         </div>
       </div>
     </section>
@@ -588,7 +588,7 @@
   <script>
     (function () {
       const isAndroid = /Android/i.test(navigator.userAgent);
-      const playUrl = 'https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog&utm_source=website&utm_medium=catalog_deeplink&utm_campaign=catalog_app';
+      const playUrl = 'https://play.google.com/store/apps/details?id=com.amoledwatchfaces.catalog&referrer=utm_source%3Dwebsite%26utm_medium%3Dcatalog_deeplink%26utm_campaign%3Dcatalog_app';
       const openBtn = document.getElementById('catalog-open-app-btn');
       if (openBtn && !isAndroid) {
         openBtn.style.display = 'none';
@@ -616,7 +616,7 @@
           name.textContent = item.appName;
           desc.textContent = item.shortDescription || '';
 
-          const wfPlay = `https://play.google.com/store/apps/details?id=${encodeURIComponent(item.packageName)}`;
+          const wfPlay = `https://play.google.com/store/apps/details?id=${encodeURIComponent(item.packageName)}&referrer=utm_source%3Dwebsite%26utm_medium%3Dcatalog_deeplink%26utm_campaign%3D${encodeURIComponent(item.id)}`;
           storeBtn.href = wfPlay;
 
           if (isAndroid) {

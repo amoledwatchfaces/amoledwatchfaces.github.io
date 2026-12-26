@@ -194,11 +194,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const redeemBtnText = window.i18n ? window.i18n.t('giveaways.btn_redeem', 'Redeem on Google Play') : 'Redeem on Google Play';
     const claimNoteText = window.i18n ? window.i18n.t('giveaways.claim_note', 'Tap the button above to automatically apply this code on Google Play, or copy and paste it in the Play Store.') : 'Tap the button above to automatically apply this code on Google Play, or copy and paste it in the Play Store.';
 
-    const watchFaceUrl = (giveaway.playStoreUrl && giveaway.playStoreUrl.includes('details?id='))
+    const rawWatchFaceUrl = (giveaway.playStoreUrl && giveaway.playStoreUrl.includes('details?id='))
       ? giveaway.playStoreUrl
       : (giveaway.packageName
         ? `https://play.google.com/store/apps/details?id=${encodeURIComponent(giveaway.packageName)}`
         : 'https://play.google.com/store/apps/dev?id=5591589606735981545');
+    const watchFaceUrl = (rawWatchFaceUrl.includes('details?id=') && !rawWatchFaceUrl.includes('referrer='))
+      ? `${rawWatchFaceUrl}&referrer=utm_source%3Dwebsite%26utm_medium%3Dgiveaways%26utm_campaign%3Dgiveaway`
+      : rawWatchFaceUrl;
 
     card.innerHTML = `
       <div id="badge-${giveaway.id}" class="giveaway-badge-top ${isAvailable ? '' : 'out-of-codes'}">
