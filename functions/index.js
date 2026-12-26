@@ -7,6 +7,36 @@ const db = admin.firestore();
 
 // Admin secret strictly from private Google Cloud environment variable (never exposed on GitHub)
 const ADMIN_SECRET = process.env.GIVEAWAY_ADMIN_SECRET;
+const IP_HASH_SALT = process.env.IP_HASH_SALT || ADMIN_SECRET || "awf-giveaway-salt-v1";
+const ALLOWED_TOPICS = new Set(["announcements", "deals", "giveaways"]);
+
+/**
+ * Constant-time secret check to prevent timing attacks
+ */
+function isValidAdminSecret(provided) {
+  if (!ADMIN_SECRET || typeof provided !== "string" || !provided) return false;
+  const a = Buffer.from(provided, "utf8");
+  const b = Buffer.from(ADMIN_SECRET, "utf8");
+  if (a.length !== b.length) return false;
+  return crypto.timingSafeEqual(a, b);
+}
+
+/**
+ * Deletes all documents matching a Firestore query in safe batches of 400
+ */
+async function deleteQueryInBatches(queryRef, batchSize = 400) {
+  let totalDeleted = 0;
+  while (true) {
+    const snap = await queryRef.limit(batchSize).get();
+    if (snap.empty) break;
+    const batch = db.batch();
+    snap.docs.forEach((doc) => batch.delete(doc.ref));
+    await batch.commit();
+    totalDeleted += snap.size;
+    if (snap.size < batchSize) break;
+  }
+  return totalDeleted;
+}
 
 /**
  * Helper to apply CORS headers
@@ -24,7 +54,7 @@ function setCorsHeaders(req, res) {
   if (allowedOrigins.includes(origin)) {
     res.set("Access-Control-Allow-Origin", origin);
   } else {
-    res.set("Access-Control-Allow-Origin", "https://amoledwatchfaces.github.io");
+    res.set("Access-Control-Allow-Origin", "https://amoledwatchfaces.com");
   }
 
   res.set("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
@@ -33,7 +63,7 @@ function setCorsHeaders(req, res) {
 
 /**
  * 1. Endpoint: subscribetoannouncements
- * Subscribes / unsubscribes a Web Push FCM token to/from 'announcements' topic.
+ * Subscribes / unsubscribes a Web Push FCM token to/from an allowlisted topic.
  */
 exports.subscribetoannouncements = functions.https.onRequest(async (req, res) => {
   setCorsHeaders(req, res);
@@ -50,6 +80,14 @@ exports.subscribetoannouncements = functions.https.onRequest(async (req, res) =>
 
   if (!token || typeof token !== "string") {
     return res.status(400).json({ error: "Valid FCM token is required" });
+  }
+
+  if (typeof topic !== "string" || !ALLOWED_TOPICS.has(topic)) {
+    return res.status(400).json({ error: "Unsupported notification topic" });
+  }
+
+  if (action !== "subscribe" && action !== "unsubscribe") {
+    return res.status(400).json({ error: "Invalid action" });
   }
 
   try {
@@ -87,9 +125,10 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
 
   const action = req.query.action || req.body?.action || (req.method === "GET" ? "get" : "claim");
 
-  // Client IP hashing for rate-limiting
+  // Salted client IP hashing for rate-limiting
   const rawIp = req.headers["x-forwarded-for"] || req.connection.remoteAddress || "anonymous";
-  const ipHash = crypto.createHash("sha256").update(String(rawIp).split(",")[0].trim()).digest("hex");
+  const clientIp = String(rawIp).split(",")[0].trim();
+  const ipHash = crypto.createHash("sha256").update(`${IP_HASH_SALT}:${clientIp}`).digest("hex");
 
   try {
     // ACTION: GET ALL ACTIVE GIVEAWAYS
@@ -167,32 +206,26 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
 
       const targetGiveawayId = req.body?.giveawayId || req.query.giveawayId || "active";
       const giveawayRef = db.collection("giveaways").doc(targetGiveawayId);
-
-      const giveawaySnap = await giveawayRef.get();
-      if (!giveawaySnap.exists) {
-        return res.status(404).json({ error: "Giveaway not found." });
-      }
-
-      const giveawayData = giveawaySnap.data();
       const currentGiveawayId = targetGiveawayId;
       const claimRef = db.collection("giveaway_claims").doc(`${ipHash}_${currentGiveawayId}`);
 
-      // Check Rate-Limit: 1 claim per IP per giveaway
-      const existingClaim = await claimRef.get();
-      if (existingClaim.exists) {
-        const claimData = existingClaim.data();
-        return res.status(429).json({
-          error: "You have already claimed a promo code for this giveaway.",
-          code: claimData.code,
-          redeemUrl: `https://play.google.com/redeem?code=${encodeURIComponent(claimData.code)}`
-        });
-      }
-
-      // Execute atomic transaction to claim 1 unclaimed code
+      // Execute atomic transaction: check existing claim AND allocate 1 unclaimed code together
+      // (prevents concurrent double-claims from burning multiple promo codes)
       const result = await db.runTransaction(async (transaction) => {
         const freshGiveawaySnap = await transaction.get(giveawayRef);
         if (!freshGiveawaySnap.exists) {
-          throw new Error("Giveaway not found.");
+          const err = new Error("Giveaway not found.");
+          err.statusCode = 404;
+          throw err;
+        }
+
+        const existingClaim = await transaction.get(claimRef);
+        if (existingClaim.exists) {
+          const claimData = existingClaim.data();
+          return {
+            alreadyClaimed: true,
+            code: claimData.code
+          };
         }
 
         const freshData = freshGiveawaySnap.data();
@@ -240,11 +273,20 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
         });
 
         return {
+          alreadyClaimed: false,
           code: codeValue,
           remainingCodes: newRemaining,
           packageName: freshData.packageName
         };
       });
+
+      if (result.alreadyClaimed) {
+        return res.status(429).json({
+          error: "You have already claimed a promo code for this giveaway.",
+          code: result.code,
+          redeemUrl: `https://play.google.com/redeem?code=${encodeURIComponent(result.code)}`
+        });
+      }
 
       return res.status(200).json({
         success: true,
@@ -262,7 +304,7 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
       }
 
       const providedSecret = req.headers["x-admin-secret"] || req.body?.adminSecret;
-      if (!ADMIN_SECRET || !providedSecret || providedSecret !== ADMIN_SECRET) {
+      if (!isValidAdminSecret(providedSecret)) {
         return res.status(401).json({ error: "Unauthorized. Invalid admin secret." });
       }
 
@@ -300,13 +342,8 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
       const giveawayRef = db.collection("giveaways").doc(giveawayId);
       const codesCol = giveawayRef.collection("codes");
 
-      // Purge any existing codes in this specific giveaway
-      const existingCodesSnap = await codesCol.limit(500).get();
-      if (!existingCodesSnap.empty) {
-        const deleteBatch = db.batch();
-        existingCodesSnap.docs.forEach(doc => deleteBatch.delete(doc.ref));
-        await deleteBatch.commit();
-      }
+      // Purge ALL existing codes in this specific giveaway (paginated beyond 500)
+      await deleteQueryInBatches(codesCol);
 
       // Save main giveaway metadata
       await giveawayRef.set({
@@ -354,7 +391,7 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
       }
 
       const providedSecret = req.headers["x-admin-secret"] || req.body?.adminSecret;
-      if (!ADMIN_SECRET || !providedSecret || providedSecret !== ADMIN_SECRET) {
+      if (!isValidAdminSecret(providedSecret)) {
         return res.status(401).json({ error: "Unauthorized. Invalid admin secret." });
       }
 
@@ -367,25 +404,13 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
       const codesCol = giveawayRef.collection("codes");
 
       if (action === "delete") {
-        // 1. Purge all codes in subcollection
-        const codesSnap = await codesCol.limit(500).get();
-        if (!codesSnap.empty) {
-          const batch = db.batch();
-          codesSnap.docs.forEach(doc => batch.delete(doc.ref));
-          await batch.commit();
-        }
+        // 1. Purge all codes in subcollection (paginated beyond 500)
+        await deleteQueryInBatches(codesCol);
 
-        // 2. Purge all associated claims for this giveaway from giveaway_claims
-        const claimsSnap = await db.collection("giveaway_claims")
-          .where("giveawayId", "==", targetId)
-          .limit(500)
-          .get();
-
-        if (!claimsSnap.empty) {
-          const batch = db.batch();
-          claimsSnap.docs.forEach(doc => batch.delete(doc.ref));
-          await batch.commit();
-        }
+        // 2. Purge all associated claims for this giveaway (paginated beyond 500)
+        await deleteQueryInBatches(
+          db.collection("giveaway_claims").where("giveawayId", "==", targetId)
+        );
 
         // 3. Delete the main giveaway document
         await giveawayRef.delete();
@@ -402,6 +427,9 @@ exports.giveawayapi = functions.https.onRequest(async (req, res) => {
     return res.status(400).json({ error: `Unknown action: ${action}` });
 
   } catch (error) {
+    if (error.statusCode === 404) {
+      return res.status(404).json({ error: error.message });
+    }
     if (error.message === "OUT_OF_CODES") {
       return res.status(410).json({
         error: "All promo codes for this giveaway have been claimed!",
