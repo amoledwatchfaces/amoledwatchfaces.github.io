@@ -4,7 +4,7 @@
             "id": "simpledigital",
             "version": "1.6.2",
             "date": "Dec 26, 2026",
-            "timestamp": 1798307802,
+            "timestamp": 1798307814,
             "changes": [
                 "added localized strings.xml files"
             ]
