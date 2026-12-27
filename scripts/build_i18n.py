@@ -887,7 +887,7 @@ def generate_jsonld(slug, lang):
                 "description": "Free download with 30-minute Watch Face Push trials; optional All-Access Pass subscription."
             },
             "featureList": [
-                "30-minute free Wear OS 6+ Watch Face Push trials (up to 15/day)",
+                "30-minute free Wear OS 6+ Watch Face Push trials (up to 5/day)",
                 "All-Access Pass unlocking 210+ paid watch faces and early access releases",
                 "Custom Watch Face Editor with Color Wheel, Active & AOD preview, and persistent saved presets",
                 "Shareable .awfpreset.json preset files and minified battery-friendly WFF builds",
