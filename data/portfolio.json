@@ -130,7 +130,7 @@
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Celebrate Halloween on Wear OS with Creepy, an animated pumpkin watch face!",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799107199,
         "version": "1.0.0",
         "pushTokenWff5": "slJ2H5sxS6J1GQ/VvYWYMTZyyPaGvA5LZBmh+hQTqMs=:MS4wLjA="
@@ -1495,14 +1495,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "95Zz+Hc3+aya0BPUnqhanJC/tFj90LTr406fsLn2diU=:MS4wLjA=",
+        "pushToken": "ZD4SowsVThkNPyxbct3ezj9fO2N+iFUtEudfFhg0OPA=:MS4wLjA=",
         "releaseDate": "Apr 22, 2024",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 28, 2026",
         "shortDescription": "Customizable Outlined Fonts. Watch Face Format. Battery friendly Digital Clock.",
         "onSale": false,
         "discount": 0.5,
         "saleEndTime": 1797206399,
-        "version": "1.3.3"
+        "version": "1.3.4"
     },
     {
         "id": "classicm3",
@@ -2094,7 +2094,7 @@
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Rugged & rough, BIG digital watch face with many custom complications slots.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799020799,
         "version": "1.2.3"
     },
@@ -2546,7 +2546,7 @@
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "A unique Wear OS watch face with time represented by progress bars.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799020799,
         "version": "1.1.5"
     },
@@ -3437,7 +3437,7 @@
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Special OLED edition watch face. Fit series variant. 30 colors. Customizable.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799020799,
         "version": "1.2.3"
     },
@@ -4490,7 +4490,7 @@
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "True black background, fitness and battery friendly watch face for Wear OS.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799020799,
         "version": "1.8.4"
     },
