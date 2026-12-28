@@ -1,6 +1,17 @@
 {
     "updates": [
         {
+            "id": "outlined",
+            "version": "1.3.4",
+            "date": "Dec 28, 2026",
+            "timestamp": 1798454244,
+            "changes": [
+                "reworked Gradient Slot configurations",
+                "added 20 new gradient options",
+                "adjusted for better customization in Watch Face Catalog"
+            ]
+        },
+        {
             "id": "simpledigital",
             "version": "1.6.2",
             "date": "Dec 26, 2026",
