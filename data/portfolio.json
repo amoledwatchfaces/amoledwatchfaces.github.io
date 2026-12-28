@@ -129,9 +129,9 @@
         "releaseDate": "Oct 24, 2026",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Celebrate Halloween on Wear OS with Creepy, an animated pumpkin watch face!",
-        "onSale": false,
-        "discount": 0.3,
-        "saleEndTime": 1793491199,
+        "onSale": true,
+        "discount": 1.0,
+        "saleEndTime": 1799107199,
         "version": "1.0.0",
         "pushTokenWff5": "slJ2H5sxS6J1GQ/VvYWYMTZyyPaGvA5LZBmh+hQTqMs=:MS4wLjA="
     },
@@ -1479,9 +1479,9 @@
         "releaseDate": "May 3, 2024",
         "lastUpdated": "Dec 14, 2026",
         "shortDescription": "Battery friendly digital design. Customizable & powered by Watch Face Format.",
-        "onSale": false,
-        "discount": 0.5,
-        "saleEndTime": 1793491199,
+        "onSale": true,
+        "discount": 0.7,
+        "saleEndTime": 1799107199,
         "version": "1.0.6"
     },
     {
@@ -2801,7 +2801,7 @@
         "releaseDate": "Sep 30, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Wear OS watch face with a large weather complication and big digital clock.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1798415999,
         "version": "1.1.9"
@@ -2841,7 +2841,7 @@
         "releaseDate": "Aug 28, 2022",
         "lastUpdated": "Dec 15, 2026",
         "shortDescription": "Fitness oriented watch face for wearable devices with Wear OS. Battery friendly.",
-        "onSale": true,
+        "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1798415999,
         "version": "1.1.7"
