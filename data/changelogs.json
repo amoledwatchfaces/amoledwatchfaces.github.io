@@ -2,6 +2,15 @@
     "updates": [
         {
             "id": "compact",
+            "version": "1.1.1",
+            "date": "Dec 30, 2026",
+            "timestamp": 1798626269,
+            "changes": [
+                "Hollow AOD is now only AOD style so watch face can pass wff validator OPR checks"
+            ]
+        },
+        {
+            "id": "compact",
             "version": "1.1.0",
             "date": "Dec 30, 2026",
             "timestamp": 1798624626,
