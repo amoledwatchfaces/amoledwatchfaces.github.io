@@ -635,14 +635,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "Xh05xeW2eS92HKmCb//5Yx5Vj49IZdSLZ5hdg3H7Ek8=:MS4wLjA=",
+        "pushToken": "KbIP3xsv3OwZZQBiTieAY84DiYuWA3O8GD4dHGYljKA=:MS4wLjA=",
         "releaseDate": "Aug 10, 2025",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 30, 2026",
         "shortDescription": "Material Expressive design watch face with many configurations and theme colors.",
         "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1796947199,
-        "version": "1.0.3"
+        "version": "1.0.4"
     },
     {
         "id": "auroraAnalog",
