@@ -1,6 +1,16 @@
 {
     "updates": [
         {
+            "id": "expressive",
+            "version": "1.0.4",
+            "date": "Dec 30, 2026",
+            "timestamp": 1798627551,
+            "changes": [
+                "removed Hollow AOD configuration",
+                "AOD now render only with Hollow (Outlined) font to pass wff validator OPR checks"
+            ]
+        },
+        {
             "id": "glide",
             "version": "1.0.4",
             "date": "Dec 30, 2026",
