@@ -1,6 +1,15 @@
 {
     "updates": [
         {
+            "id": "glide",
+            "version": "1.0.4",
+            "date": "Dec 30, 2026",
+            "timestamp": 1798626923,
+            "changes": [
+                "removed AOD styles so there is only one style - time only with outlined numbers, so watch face can pass wff validator OPR checks"
+            ]
+        },
+        {
             "id": "compact",
             "version": "1.1.1",
             "date": "Dec 30, 2026",
