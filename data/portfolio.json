@@ -935,14 +935,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "qey25DFw1fy1HgmQuoWemmLyF5XAln/UkAbqct3TVs4=:MS4wLjA=",
+        "pushToken": "ATipOX10HmmMg60dHq8EefFvjZbwI/jHo9gZdDAkTv0=:MS4wLjA=",
         "releaseDate": "Mar 4, 2025",
-        "lastUpdated": "Dec 14, 2026",
+        "lastUpdated": "Dec 30, 2026",
         "shortDescription": "Sleek, modern watch face with 8 custom complications, optional fonts and themes.",
         "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1795391999,
-        "version": "1.0.9"
+        "version": "1.1.0"
     },
     {
         "id": "soft",
@@ -2175,7 +2175,7 @@
         "lastUpdated": "Dec 27, 2026",
         "shortDescription": "Digital watch face design. Modern looking, hi-res & battery friendly.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799279999,
         "version": "1.1.3"
     },
@@ -2447,7 +2447,7 @@
         "lastUpdated": "Dec 27, 2026",
         "shortDescription": "Truly minimal Wear OS watch face. Battery friendly and customizable.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799020799,
         "version": "1.1.4"
     },
@@ -2763,7 +2763,7 @@
         "lastUpdated": "Dec 27, 2026",
         "shortDescription": "8x custom complication. Battery friendly and customizable Wear OS watch face.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799279999,
         "version": "1.2.1"
     },
@@ -2943,7 +2943,7 @@
         "lastUpdated": "Dec 27, 2026",
         "shortDescription": "Customizable Wear OS Watch face with tactical look & camouflage backgrounds",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799279999,
         "version": "1.1.9"
     },
@@ -3218,7 +3218,7 @@
         "lastUpdated": "Dec 27, 2026",
         "shortDescription": "Analog Wear OS Watch face with massive watch hands. Tactical look. True blacks.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799279999,
         "version": "1.2.4"
     },
