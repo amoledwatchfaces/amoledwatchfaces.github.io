@@ -935,14 +935,14 @@
         "hasWeather": false,
         "isTrialEnabled": true,
         "hasAltImages": true,
-        "pushToken": "ATipOX10HmmMg60dHq8EefFvjZbwI/jHo9gZdDAkTv0=:MS4wLjA=",
+        "pushToken": "mkKYkepRAbzI64RU9/pRtjcAtRWG2GiKQ/Ca/w5H5Dc=:MS4wLjA=",
         "releaseDate": "Mar 4, 2025",
         "lastUpdated": "Dec 30, 2026",
         "shortDescription": "Sleek, modern watch face with 8 custom complications, optional fonts and themes.",
         "onSale": false,
         "discount": 0.7,
         "saleEndTime": 1795391999,
-        "version": "1.1.0"
+        "version": "1.1.1"
     },
     {
         "id": "soft",
