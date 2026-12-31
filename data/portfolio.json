@@ -1879,7 +1879,7 @@
         "lastUpdated": "Jul 13, 2026",
         "shortDescription": "Enough scrolling through the list of apps. Use Tile to launch favorite apps!",
         "onSale": false,
-        "version": "1.3.2"
+        "version": "1.3.4"
     },
     {
         "id": "lucid",
@@ -1917,7 +1917,7 @@
         "lastUpdated": "Dec 16, 2026",
         "shortDescription": "Weather related custom complications for Wear OS. UV, Hi-Lo, AQI and more!",
         "onSale": false,
-        "version": "2.9.7"
+        "version": "2.9.10"
     },
     {
         "id": "chrono",
@@ -2349,7 +2349,7 @@
         "lastUpdated": "Dec 27, 2026",
         "shortDescription": "Photo Image Complication for watch faces. Choose any image from Gallery.",
         "onSale": false,
-        "version": "] as String\n\n        versionNameSuffix ="
+        "version": "1.6.3"
     },
     {
         "id": "nitrous",
@@ -2447,7 +2447,7 @@
         "lastUpdated": "Dec 27, 2026",
         "shortDescription": "Truly minimal Wear OS watch face. Battery friendly and customizable.",
         "onSale": true,
-        "discount": 1.0,
+        "discount": 1,
         "saleEndTime": 1799279999,
         "version": "1.1.4"
     },
@@ -3082,7 +3082,7 @@
         "lastUpdated": "Sep 5, 2026",
         "shortDescription": "Distance, Floors, Calories, Steps & Heart Rate custom complications.",
         "onSale": false,
-        "version": "3.7.6"
+        "version": "3.7.8"
     },
     {
         "id": "weekdayutccomp",
@@ -3090,6 +3090,9 @@
         "packageName": "com.weartools.weekdayutccomp",
         "isWatchFace": false,
         "isAvailable": true,
+        "isAvailableOnGithub": true,
+        "isOpenSource": true,
+        "githubLink": "https://github.com/amoledwatchfaces/Complications-Suite-Wear-OS",
         "isFree": true,
         "isAnalog": false,
         "hasWeather": false,
@@ -3100,7 +3103,7 @@
         "lastUpdated": "Oct 26, 2026",
         "shortDescription": "A set of useful custom complications for Wear OS watch faces.",
         "onSale": false,
-        "version": "4.1.3"
+        "version": "4.1.7"
     },
     {
         "id": "tactone",
@@ -4225,6 +4228,9 @@
         "packageName": "com.weartools.phonebattcomp",
         "isWatchFace": false,
         "isAvailable": true,
+        "isAvailableOnGithub": true,
+        "isOpenSource": true,
+        "githubLink": "https://github.com/amoledwatchfaces/Phone-Battery-Complication",
         "isFree": true,
         "isAnalog": false,
         "hasWeather": false,
@@ -4235,7 +4241,7 @@
         "lastUpdated": "Dec 16, 2026",
         "shortDescription": "Wear OS custom complication for Phone Battery level (%). Add to any Watch face!",
         "onSale": false,
-        "version": "] as String\n\n        buildConfigField("
+        "version": "6.0.8"
     },
     {
         "id": "awfladiesrun",
