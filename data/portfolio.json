@@ -1,5 +1,26 @@
 [
     {
+        "id": "moire",
+        "appName": "Moiré Shift",
+        "packageName": "com.amoledwatchfaces.moire",
+        "isWatchFace": true,
+        "isAvailable": false,
+        "isAvailableOnGithub": false,
+        "isOpenSource": false,
+        "isFree": false,
+        "isAnalog": false,
+        "hasWeather": false,
+        "isTrialEnabled": false,
+        "hasAltImages": true,
+        "pushToken": "",
+        "pushTokenWff5": "",
+        "releaseDate": "Dec 31, 2026",
+        "lastUpdated": "Dec 31, 2026",
+        "shortDescription": "Minimalist digital Wear OS watch face with optical moiré motion & 10 custom fonts.",
+        "onSale": false,
+        "version": "1.0.0"
+    },
+    {
         "id": "landscapes",
         "appName": "Landscapes",
         "packageName": "com.amoledwatchfaces.landscapes",
