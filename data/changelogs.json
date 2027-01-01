@@ -2,6 +2,15 @@
     "updates": [
         {
             "id": "moire",
+            "version": "1.0.3",
+            "date": "Jan 1, 2027",
+            "timestamp": 1798786704,
+            "changes": [
+                "added Am-Pm Badge and Seconds Badge configurations"
+            ]
+        },
+        {
+            "id": "moire",
             "version": "1.0.2",
             "date": "Dec 31, 2026",
             "timestamp": 1798721751,
