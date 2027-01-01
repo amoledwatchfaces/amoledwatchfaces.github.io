@@ -177,7 +177,8 @@
         "shortDescription": "Astronomical 24-hour solar watch face tracking sun and twilight phases.",
         "onSale": false,
         "discount": 0.3,
-        "saleEndTime": 1794182399
+        "saleEndTime": 1794182399,
+        "version": "1.3.9"
     },
     {
         "id": "omni",
