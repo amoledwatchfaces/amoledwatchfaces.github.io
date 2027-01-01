@@ -12,13 +12,13 @@
         "hasWeather": false,
         "isTrialEnabled": false,
         "hasAltImages": true,
-        "pushToken": "MZ2aEf3JYWpMjD4o4FiV+AxA/PZjZoT6ONSZijivstg=:MS4wLjA=",
+        "pushToken": "YIsJ8eILoYWulvCi4LOuPe6xBDIhlASdzUgMr134Qus=:MS4wLjA=",
         "pushTokenWff5": "jO5c1INffLJHrP3vNJ+C8pnzXVIzJqGbIkHApzGvpCE=:MS4wLjA=",
         "releaseDate": "Dec 31, 2026",
-        "lastUpdated": "Dec 31, 2026",
+        "lastUpdated": "Jan 1, 2027",
         "shortDescription": "Minimalist digital Wear OS watch face with optical moiré motion & 10 custom fonts.",
         "onSale": false,
-        "version": "1.0.2"
+        "version": "1.0.3"
     },
     {
         "id": "landscapes",
